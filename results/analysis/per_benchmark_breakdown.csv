@@ -1,0 +1,5 @@
+benchmark,group,em,f1
+hotpotqa,A,0.106,0.18398008658008658
+longbench_multidoc,A,0.08545454545454545,0.15206955520384366
+longbench_singledoc,D,0.035,0.11091454118411756
+needle-in-haystack,B,0.0,

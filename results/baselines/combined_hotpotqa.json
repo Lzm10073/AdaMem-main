@@ -1,0 +1,17 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B",
+  "benchmark": "hotpotqa",
+  "baselines": [
+    {
+      "baseline": "rag_bm25",
+      "benchmark": "hotpotqa",
+      "n_samples": 500,
+      "metrics": {
+        "f1": 0.1925642196845977,
+        "em": 0.088,
+        "n": 500.0
+      },
+      "elapsed_seconds": 338.9
+    }
+  ]
+}

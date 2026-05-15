@@ -1,0 +1,4962 @@
+{
+  "benchmark": "longbench_multidoc",
+  "n_samples": 550,
+  "metrics": {
+    "f1": 0.15770234235039382,
+    "em": 0.1,
+    "n": 550.0
+  },
+  "elapsed_seconds": 167.5,
+  "per_sample": [
+    {
+      "index": 0,
+      "question": "How is the ground truth for fake news established?",
+      "reference": "Ground truth is not established in the paper",
+      "prediction": "By the use of a large number of people who are not aware of the fake news.",
+      "f1": 0.09523809523809523,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 1,
+      "question": "What is the GhostVLAD approach?",
+      "reference": "extension of the NetVLAD, adds Ghost clusters along with the NetVLAD clusters",
+      "prediction": "The GhostVLAD approach is a method of creating a virtual reality environment that is designed to simulate the experience of a real-life environment.",
+      "f1": 0.07142857142857142,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 2,
+      "question": "By how much does their model outperform the state of the art results?",
+      "reference": "the attention model, MDREA, also outperforms the best existing research results (WAP 0.690 to 0.688)",
+      "prediction": "100%",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 3,
+      "question": "What additional features and context are proposed?",
+      "reference": "using tweets that one has replied or quoted to as contextual information",
+      "prediction": "The addition of a new section on the history of the game, the introduction of a new section on the game's development, and the addition of a new section on the game's history.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 4,
+      "question": "Which Facebook pages did they look at?",
+      "reference": "FoxNews, CNN, ESPN, New York Times, Time magazine, Huffington Post Weird News, The Guardian, Cartoon Network, Cooking Light, Home Cooking Adventure, Justin Bieber, Nickelodeon, Spongebob, Disney",
+      "prediction": "The Facebook page of the President of the United States",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 5,
+      "question": "Do the hashtag and SemEval datasets contain only English data?",
+      "reference": "Yes",
+      "prediction": "no",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 6,
+      "question": "What type of evaluation is proposed for this task?",
+      "reference": "Answer with content missing: (Evaluation Metrics section) Precision, Recall, F1-scores, Strict match, METEOR, ROUGE-2",
+      "prediction": "A performance evaluation",
+      "f1": 0.125,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 7,
+      "question": "What are the datasets used for evaluation?",
+      "reference": "CNN/DailyMail news highlights, New York Times Annotated Corpus, XSum",
+      "prediction": "The dataset used for evaluation is the dataset used for training.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 8,
+      "question": "How does this approach compare to other WSD approaches employing word embeddings?",
+      "reference": "GM$\\_$KL achieves better correlation than existing approaches for various metrics on SCWS dataset.",
+      "prediction": "It is more accurate than other approaches.",
+      "f1": 0.2,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 9,
+      "question": "How does their ensemble method work?",
+      "reference": "simply averaging the predictions from the constituent single models",
+      "prediction": "They use a combination of different instruments to create a sound.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 10,
+      "question": "What are the sources of the datasets?",
+      "reference": "Friends TV sitcom, Facebook messenger chats",
+      "prediction": "The data is collected from the 2010 census.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 11,
+      "question": "what language does this paper focus on?",
+      "reference": "English",
+      "prediction": "English",
+      "f1": 1.0,
+      "em": 1.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 12,
+      "question": "What sentiment analysis dataset is used?",
+      "reference": "IMDb dataset of movie reviews",
+      "prediction": "Sentiment Analysis",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 13,
+      "question": "What accuracy does the proposed system achieve?",
+      "reference": "F1 scores of 85.99 on the DL-PS data,  75.15 on the EC-MT data and 71.53 on the EC-UQ data ",
+      "prediction": "It is accurate to 1000th of a second.",
+      "f1": 0.08695652173913043,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 14,
+      "question": "Did they experiment with this new dataset?",
+      "reference": "No",
+      "prediction": "no",
+      "f1": 1.0,
+      "em": 1.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 15,
+      "question": "What datasets are used?",
+      "reference": "Custom dataset with user questions; set of documents, twitter posts and news articles, all related to finance.",
+      "prediction": "The data from the 2010 census",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 16,
+      "question": "Which stock market sector achieved the best performance?",
+      "reference": "Energy with accuracy of 0.538",
+      "prediction": "Technology",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 17,
+      "question": "what NMT models did they compare with?",
+      "reference": "RNN-based NMT model, Transformer-NMT",
+      "prediction": "the 1960s",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 18,
+      "question": "What are the three regularization terms?",
+      "reference": "a regularization term associated with neutral features, the maximum entropy of class distribution regularization term, the KL divergence between reference and predicted class distribution",
+      "prediction": "L1, L2, and L0",
+      "f1": 0.08,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 19,
+      "question": "What are the baselines?",
+      "reference": "SVM with unigram, bigram, and trigram features, SVM with average word embedding, SVM with average transformed word embeddings, CNN, ecurrent Convolutional Neural Networks, SVM and deep learning models with comment information",
+      "prediction": "The baseline is the line of the river that runs through the city.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 20,
+      "question": "By how much did they improve?",
+      "reference": "They decrease MAE in 0.34",
+      "prediction": "100%",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 21,
+      "question": "How does their model improve interpretability compared to softmax transformers?",
+      "reference": "the attention heads in the proposed adaptively sparse Transformer can specialize more and with higher confidence",
+      "prediction": "It is more interpretable.",
+      "f1": 0.11111111111111112,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 22,
+      "question": "what was the baseline?",
+      "reference": " MT system on the data released by BIBREF11",
+      "prediction": "1000",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 23,
+      "question": "What metrics are used for evaluation?",
+      "reference": "translation probabilities, Labeled Attachment Scores (LAS)",
+      "prediction": "The number of votes, the number of comments, the number of likes, the number of shares, the number of shares, the number of shares, the number of shares, the number of shares, the number of shares, the number of shares, the number of shares, the number of shares, the number of shares, the number of shares, the number of shares, the number of shares, the number of shares, the number of shares, the number of shares, the number of shares, the number of shares, the number of shares, the number of shares, the number of shares, the number of shares, the number of shares, the number of shares, the number of shares, the number of shares, the number of shares, the number of shares, the number of shares, the number of shares, the number of shares, the number of shares, the number of shares, the number of shares, the number of shares, the number of shares, the number of shares, the number of shares, the number of shares, the number of shares, the number of shares, the number of shares, the number of shares, the number of shares, the number of shares, the number of shares, the number of shares, the number of shares, the",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 24,
+      "question": "What is the attention module pretrained on?",
+      "reference": "the model is pre-trained on CTC-based ASR task and MT task in the pre-training stage.",
+      "prediction": "The attention module is pretrained on the attention mechanism.",
+      "f1": 0.3,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 25,
+      "question": "What kind of stylistic features are obtained?",
+      "reference": "Unanswerable",
+      "prediction": "The use of a variety of materials, such as wood, metal, and glass.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 26,
+      "question": "What architecture does the encoder have?",
+      "reference": "LSTM",
+      "prediction": "a 19th-century building",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 27,
+      "question": "Is WordNet useful for taxonomic reasoning for this task?",
+      "reference": "Unanswerable",
+      "prediction": "no",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 28,
+      "question": "what were the baselines?",
+      "reference": "Unanswerable",
+      "prediction": "the 1990s",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 29,
+      "question": "How many users do they look at?",
+      "reference": "22,880 users",
+      "prediction": "1000",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 30,
+      "question": "What metrics are used for evaluation?",
+      "reference": "Byte-Pair Encoding perplexity  (BPE PPL),\nBLEU-1,\nBLEU-4,\nROUGE-L,\npercentage of distinct unigram (D-1),\npercentage of distinct bigrams(D-2),\nuser matching accuracy(UMA),\nMean Reciprocal Rank(MRR)\nPairwise preference over baseline(PP)",
+      "prediction": "A weighted average of the number of votes received by each candidate.",
+      "f1": 0.10810810810810811,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 31,
+      "question": "What labels do they create on their dataset?",
+      "reference": "(1) the time the patient has been experiencing the symptom, (2) activities that trigger the symptom (to occur or worsen), (3) the extent of seriousness, (4) the frequency occurrence of the symptom, and (5) the location of symptom, No Answer",
+      "prediction": "labels",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 32,
+      "question": "How much data is needed to train the task-specific encoder?",
+      "reference": "57,505 sentences",
+      "prediction": "1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 33,
+      "question": "What tasks are used for evaluation?",
+      "reference": "four machine translation tasks: German -> English, Japanese -> English, Romanian -> English, English -> German",
+      "prediction": "The 1000 most common words in the English language",
+      "f1": 0.10526315789473685,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 34,
+      "question": "What is the improvement in performance for Estonian in the NER task?",
+      "reference": "5 percent points.",
+      "prediction": "The NER task was improved by 10%",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 35,
+      "question": "What background do they have?",
+      "reference": "Unanswerable",
+      "prediction": "They are from a wealthy family.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 36,
+      "question": "LDA is an unsupervised method; is this paper introducing an unsupervised approach to spam detection?",
+      "reference": "No",
+      "prediction": "yes",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 37,
+      "question": "Which languages are similar to each other?",
+      "reference": "Nguni languages (zul, xho, nbl, ssw), Sotho languages (nso, sot, tsn)",
+      "prediction": "English, French, Spanish, Italian, German, Portuguese, and Arabic",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 38,
+      "question": "which lstm models did they compare with?",
+      "reference": "Unidirectional LSTM networks with 2, 6, 7, 8, and  9 layers.",
+      "prediction": "LSTM",
+      "f1": 0.16666666666666669,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 39,
+      "question": "How large is their data set?",
+      "reference": "a sample of  29,794 wikipedia articles and 2,794 arXiv papers ",
+      "prediction": "100 million",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 40,
+      "question": "How were the human judgements assembled?",
+      "reference": "50 human annotators ranked a random sample of 100 translations by Adequacy, Fluency and overall ranking on a 5-point scale.",
+      "prediction": "by a committee of experts",
+      "f1": 0.1818181818181818,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 41,
+      "question": "Do they test their framework performance on commonly used language pairs, such as English-to-German?",
+      "reference": "Yes",
+      "prediction": "no",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 42,
+      "question": "How are models evaluated in this human-machine communication game?",
+      "reference": "by training an autocomplete system on 500K randomly sampled sentences from Yelp reviews",
+      "prediction": "The model is evaluated based on the number of correct answers.",
+      "f1": 0.09523809523809525,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 43,
+      "question": "What evaluation metrics are looked at for classification tasks?",
+      "reference": "Precision, Recall, F-measure, accuracy",
+      "prediction": "Accuracy, Precision, Recall, F1 score, and AUC",
+      "f1": 0.5454545454545454,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 44,
+      "question": "What are the source and target domains?",
+      "reference": "Book, electronics, beauty, music, IMDB, Yelp, cell phone, baby, DVDs, kitchen",
+      "prediction": "source domain is the domain name of the website and target domain is the domain name of the website's target audience.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 45,
+      "question": "what previous RNN models do they compare with?",
+      "reference": "Variational LSTM, CharCNN, Pointer Sentinel-LSTM, RHN, NAS Cell, SRU, QRNN, RAN, 4-layer skip-connection LSTM, AWD-LSTM, Quantized LSTM",
+      "prediction": "RNN models from the 1990s",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 46,
+      "question": "What neural network modules are included in NeuronBlocks?",
+      "reference": "Embedding Layer, Neural Network Layers, Loss Function, Metrics",
+      "prediction": "NeuronBlocks include a neural network module that is a combination of a convolutional neural network and a recurrent neural network.",
+      "f1": 0.16666666666666666,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 47,
+      "question": "what datasets did they use?",
+      "reference": "the Carnegie Mellon Pronouncing Dictionary BIBREF12, the multilingual pronunciation corpus collected by deri2016grapheme , ranscriptions extracted from Wiktionary",
+      "prediction": "the 2000 census",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 48,
+      "question": "What were the baselines?",
+      "reference": "varied from Maximum Entropy Classifiers (BIBREF4) to Support Vector Machines (BIBREF5,BIBREF6,BIBREF7,BIBREF8), Recursive Neural Networks (BIBREF9,BIBREF10), Convolutional Neural Networks (BIBREF11) and most recently transfer learning-based architectures like Bidirectional Encoder Representation from Transformers (BERT) (BIBREF12)",
+      "prediction": "1960s",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 49,
+      "question": "What are the languages they use in their experiment?",
+      "reference": "English\nFrench\nSpanish\nGerman\nGreek\nBulgarian\nRussian\nTurkish\nArabic\nVietnamese\nThai\nChinese\nHindi\nSwahili\nUrdu\nFinnish",
+      "prediction": "English, French, and Spanish.",
+      "f1": 0.3,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 50,
+      "question": "What other tasks do they test their method on?",
+      "reference": "None",
+      "prediction": "The method of the day",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 51,
+      "question": "Do they use pretrained embeddings?",
+      "reference": "Yes",
+      "prediction": "Yes",
+      "f1": 1.0,
+      "em": 1.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 52,
+      "question": "Was PolyReponse evaluated against some baseline?",
+      "reference": "No",
+      "prediction": "No",
+      "f1": 1.0,
+      "em": 1.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 53,
+      "question": "How do they obtain psychological dimensions of people?",
+      "reference": "using the Meaning Extraction Method",
+      "prediction": "They use the psychological dimensions of people to determine their personality.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 54,
+      "question": "What argument components do the ML methods aim to identify?",
+      "reference": "claim, premise, backing, rebuttal, and refutation",
+      "prediction": "The argument components are the arguments that are used to support the conclusion.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 55,
+      "question": "Ngrams of which length are aligned using PARENT?",
+      "reference": "Unanswerable",
+      "prediction": "1000",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 56,
+      "question": "How large is the Twitter dataset?",
+      "reference": "1,873 Twitter conversation threads, roughly 14k tweets",
+      "prediction": "100 million tweets",
+      "f1": 0.2,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 57,
+      "question": "What are the 12 languages covered?",
+      "reference": "Chinese Mandarin, Welsh, English, Estonian, Finnish, French, Hebrew, Polish, Russian, Spanish, Kiswahili, Yue Chinese",
+      "prediction": "Arabic, Bengali, Chinese, English, French, Gujarati, Hindi, Indonesian, Kannada, Malayalam, Marathi, Nepali, Oriya, Punjabi, Tamil, Telugu, Urdu, and Telugu",
+      "f1": 0.18181818181818182,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 58,
+      "question": "What are two datasets model is applied to?",
+      "reference": " `Conversations Gone Awry' dataset, subreddit ChangeMyView",
+      "prediction": "The dataset of the 1990s",
+      "f1": 0.2222222222222222,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 59,
+      "question": "Were any of the pipeline components based on deep learning models?",
+      "reference": "No",
+      "prediction": "no",
+      "f1": 1.0,
+      "em": 1.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 60,
+      "question": "How is the quality of the data empirically evaluated? ",
+      "reference": "Validated transcripts were sent to professional translators., various sanity checks to the translations,  sanity check the overlaps of train, development and test sets",
+      "prediction": "the quality of the data is empirically evaluated by the data scientist.",
+      "f1": 0.06666666666666667,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 61,
+      "question": "How do they combine audio and text sequences in their RNN?",
+      "reference": "combines the information from these sources using a feed-forward neural model",
+      "prediction": "They combine audio and text sequences in their RNN by using a recurrent neural network (RNN) to process the audio and text sequences.",
+      "f1": 0.13333333333333333,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 62,
+      "question": "by how much did their model improve?",
+      "reference": "For the WikiLarge dataset, the improvement over baseline NMT is 2.11 BLEU, 1.7 FKGL and 1.07 SARI.\nFor the WikiSmall dataset, the improvement over baseline NMT is  8.37 BLEU.",
+      "prediction": "100%",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 63,
+      "question": "how many humans evaluated the results?",
+      "reference": "Unanswerable",
+      "prediction": "1000",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 64,
+      "question": "What is their definition of tweets going viral?",
+      "reference": "Viral tweets are the ones that are retweeted more than 1000 times",
+      "prediction": "They are tweets that are shared by millions of people.",
+      "f1": 0.380952380952381,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 65,
+      "question": "Which basic neural architecture perform best by itself?",
+      "reference": "BERT",
+      "prediction": "neural networks",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 66,
+      "question": "what is the source of the data?",
+      "reference": "Android application",
+      "prediction": "the data is collected by the National Oceanic and Atmospheric Administration",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 67,
+      "question": "What machine learning and deep learning methods are used for RQE?",
+      "reference": "Logistic Regression, neural networks",
+      "prediction": "Deep learning",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 68,
+      "question": "What is the benchmark dataset and is its quality high?",
+      "reference": "Social Honeypot dataset (public) and Weibo dataset (self-collected); yes",
+      "prediction": "The UCI Machine Learning Repository",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 69,
+      "question": "What architecture does the decoder have?",
+      "reference": "LSTM",
+      "prediction": "a 19th-century building",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 70,
+      "question": "Do they report results only on English data?",
+      "reference": "Unanswerable",
+      "prediction": "no",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 71,
+      "question": "What is best performing model among author's submissions, what performance it had?",
+      "reference": "For SLC task, the \"ltuorp\" team  has the best performing  model (0.6323/0.6028/0.6649 for F1/P/R  respectively) and for FLC task the \"newspeak\" team  has the best performing  model (0.2488/0.2863/0.2201 for F1/P/R respectively).",
+      "prediction": "Best performing model among author's submissions, it had a performance of 10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "f1": 0.15789473684210525,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 72,
+      "question": "what was the baseline?",
+      "reference": "pivot-based translation relying on a helping language BIBREF10, nduction of phrase tables from monolingual data BIBREF14 , attentional RNN-based model (RNMT) BIBREF2, Transformer model BIBREF18, bi-directional model BIBREF11, multi-to-multi (M2M) model BIBREF8, back-translation BIBREF17",
+      "prediction": "1000",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 73,
+      "question": "What was their highest recall score?",
+      "reference": "0.7033",
+      "prediction": "9.99",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 74,
+      "question": "What embedding techniques are explored in the paper?",
+      "reference": "Skip\u2013gram, CBOW",
+      "prediction": "Embedding techniques are explored in the paper.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 75,
+      "question": "How do they match words before reordering them?",
+      "reference": "Unanswerable",
+      "prediction": "They match the words in the order they appear in the sentence.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 76,
+      "question": "Does the paper explore extraction from electronic health records?",
+      "reference": "Yes",
+      "prediction": "Yes",
+      "f1": 1.0,
+      "em": 1.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 77,
+      "question": "Who were the experts used for annotation?",
+      "reference": "Individuals with legal training",
+      "prediction": "The National Archives",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 78,
+      "question": "What models are used for painting embedding and what for language style transfer?",
+      "reference": "generating a poem from images we use an existing actor-critic architecture, various types of sequence to sequence models",
+      "prediction": "Painting embedding uses the model \"GPT-3.5\" and language style transfer uses the model \"GPT-3.5\"",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 79,
+      "question": "On top of BERT does the RNN layer work better or the transformer layer?",
+      "reference": "Transformer over BERT (ToBERT)",
+      "prediction": "the RNN layer",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 80,
+      "question": "Do the authors hypothesize that humans' robustness to noise is due to their general knowledge?",
+      "reference": "Yes",
+      "prediction": "yes",
+      "f1": 1.0,
+      "em": 1.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 81,
+      "question": "What cyberbulling topics did they address?",
+      "reference": "personal attack, racism, and sexism",
+      "prediction": "The Internet, the Internet of Things, and the Internet of Things.",
+      "f1": 0.15384615384615385,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 82,
+      "question": "How do they obtain the new context represetation?",
+      "reference": "They use two independent convolutional and max-pooling layers on (1) a combination of the left context, the left entity and the middle context; and (2) a combination of the middle context, the right entity and the right context. They concatenated the two results after pooling to get the new context representation.",
+      "prediction": "by the use of a computer",
+      "f1": 0.08888888888888888,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 83,
+      "question": "How many different types of entities exist in the dataset?",
+      "reference": "OurNepali contains 3 different types of entities, ILPRL contains 4 different types of entities",
+      "prediction": "100",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 84,
+      "question": "How much higher quality is the resulting annotated data?",
+      "reference": "improvement when the difficult subset with expert annotations is mixed with the remaining crowd annotation is 3.5 F1 score, much larger than when a random set of expert annotations are added",
+      "prediction": "The annotated data is more accurate.",
+      "f1": 0.06060606060606061,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 85,
+      "question": "How big is imbalance in analyzed corpora?",
+      "reference": "Women represent 33.16% of the speakers",
+      "prediction": "1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 86,
+      "question": "What dataset does this approach achieve state of the art results on?",
+      "reference": "the English-German dataset",
+      "prediction": "Deep Learning",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 87,
+      "question": "What are strong baselines model is compared to?",
+      "reference": "Baseline models are:\n- Chen et al., 2015a\n- Chen et al., 2015b\n- Liu et al., 2016\n- Cai and Zhao, 2016\n- Cai et al., 2017\n- Zhou et al., 2017\n- Ma et al., 2018\n- Wang et al., 2019",
+      "prediction": "A model of the human brain",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 88,
+      "question": "What type of classifiers are used?",
+      "reference": "probabilistic model",
+      "prediction": "Classifiers",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 89,
+      "question": "Which toolkits do they use?",
+      "reference": "BIBREF17, BIBREF18, TensiStrength BIBREF13, TwitterNLP BIBREF6, BIBREF19, CogComp-NLP BIBREF20, Stanford NLP NER BIBREF21",
+      "prediction": "The 1970s and 1980s",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 90,
+      "question": "On what datasets are experiments performed?",
+      "reference": "SQuAD",
+      "prediction": "The National Institute of Standards and Technology",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 91,
+      "question": "what are the existing approaches?",
+      "reference": "BOW-Tags, BOW-KL(Tags), BOW-All, GloVe",
+      "prediction": "the old approach",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 92,
+      "question": "Do they use attention?",
+      "reference": "Yes",
+      "prediction": "yes",
+      "f1": 1.0,
+      "em": 1.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 93,
+      "question": "What datasets did they use for evaluation?",
+      "reference": "CSAT dataset, 20 newsgroups, Fisher Phase 1 corpus",
+      "prediction": "The 2010 Census",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 94,
+      "question": "What sentiment classification dataset is used?",
+      "reference": "the IMDb movie review dataset BIBREF17",
+      "prediction": "Sentiment Classification",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 95,
+      "question": "Were any of these tasks evaluated in any previous work?",
+      "reference": "Yes",
+      "prediction": "No",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 96,
+      "question": "Is datasets for sentiment analysis balanced?",
+      "reference": "No",
+      "prediction": "no",
+      "f1": 1.0,
+      "em": 1.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 97,
+      "question": "What is the invertibility condition?",
+      "reference": "The neural projector must be invertible.",
+      "prediction": "The matrix is invertible if and only if the determinant of the matrix is not zero.",
+      "f1": 0.1111111111111111,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 98,
+      "question": "How does proposed qualitative annotation schema looks like?",
+      "reference": "The resulting taxonomy of the framework is shown in Figure FIGREF10",
+      "prediction": "It is a set of rules that are used to annotate the text.",
+      "f1": 0.19999999999999998,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 99,
+      "question": "what are the sizes of both datasets?",
+      "reference": "training set has 89,042 sentence pairs, and the test set has 100 pairs, training set contains 296,402, 2,000 for development and 359 for testing",
+      "prediction": "1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 100,
+      "question": "What are the baselines?",
+      "reference": "Vanilla ST baseline, encoder pre-training, in which the ST encoder is initialized from an ASR model, decoder pre-training, in which the ST decoder is initialized from an MT model, encoder-decoder pre-training, where both the encoder and decoder are pre-trained, many-to-many multi-task model where the encoders and decoders are derived from pre-trained ASR and MT models, Triangle+pre-train: BIBREF18 DBLP:conf/naacl/AnastasopoulosC18 proposed a triangle multi-task strategy for speech translation",
+      "prediction": "The baseline is the line of the river that runs through the city.",
+      "f1": 0.0588235294117647,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 101,
+      "question": "Which natural language(s) are studied in this paper?",
+      "reference": "Unanswerable",
+      "prediction": "English, French, Spanish, and German.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 102,
+      "question": "What models are used in the experiment?",
+      "reference": "linear SVM, bidirectional Long Short-Term-Memory (BiLSTM), Convolutional Neural Network (CNN)",
+      "prediction": "Astronauts",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 103,
+      "question": "Do the answered questions measure for the usefulness of the answer?",
+      "reference": "No",
+      "prediction": "no",
+      "f1": 1.0,
+      "em": 1.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 104,
+      "question": "what pretrained word embeddings were used?",
+      "reference": "Pretrained word embeddings  were not used",
+      "prediction": "Word2Vec",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 105,
+      "question": "What were their results on the new dataset?",
+      "reference": "average recipe-level coherence scores of 1.78-1.82, human evaluators preferred personalized model outputs to baseline 63% of the time",
+      "prediction": "They were ranked 1st in the world.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 106,
+      "question": "What is the combination of rewards for reinforcement learning?",
+      "reference": "irony accuracy, sentiment preservation",
+      "prediction": "A reward of 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 107,
+      "question": "What limitations do the authors demnostrate of their model?",
+      "reference": "Since we do not have an end-to-end dataset, the generated English poem may not work well with Shakespeare style transfer",
+      "prediction": "The authors are unable to prove that the model is a good model.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 108,
+      "question": "Which existing benchmarks did they compare to?",
+      "reference": "Affective Text, Fairy Tales, ISEAR",
+      "prediction": "The 1990s",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 109,
+      "question": "What were their distribution results?",
+      "reference": "Distributions of Followers, Friends and URLs are significantly different between the set of tweets containing fake news and those non containing them, but for Favourites, Mentions, Media, Retweets and Hashtags they are not significantly different",
+      "prediction": "They were 1st in the world.",
+      "f1": 0.05128205128205128,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 110,
+      "question": "How is the dataset of hashtags sourced?",
+      "reference": "1,268 randomly selected tweets in the Stanford Sentiment Analysis Dataset BIBREF36, all 12,594 unique English hashtags and their associated tweets from the same Stanford dataset",
+      "prediction": "from the Twitter API",
+      "f1": 0.07692307692307691,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 111,
+      "question": "what accents are present in the corpus?",
+      "reference": "Unanswerable",
+      "prediction": "English, French, German, Spanish, Italian, Portuguese, and Russian",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 112,
+      "question": "What can word subspace represent?",
+      "reference": "Word vectors, usually in the context of others within the same class",
+      "prediction": "A space that is not a part of the universe",
+      "f1": 0.11764705882352941,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 113,
+      "question": "What baseline model is used?",
+      "reference": "For Article-Entity placement, they consider two baselines: the first one using only salience-based features, and the second baseline checks if the entity appears in the title of the article. \n\nFor Article-Section Placement, they consider two baselines: the first picks the section with the highest lexical similarity to the article, and the second one picks the most frequent section.",
+      "prediction": "The 1990 model",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 114,
+      "question": "Is SemCor3.0 reflective of English language data in general?",
+      "reference": "Yes",
+      "prediction": "no",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 115,
+      "question": "How big is Augmented LibriSpeech dataset?",
+      "reference": "Unanswerable",
+      "prediction": "1.2 million",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 116,
+      "question": "What dataset did they use?",
+      "reference": " high-quality datasets  from SemEval-2016 \u201cSentiment Analysis in Twitter\u201d task",
+      "prediction": "The 1990 census",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 117,
+      "question": "Do they use large or small BERT?",
+      "reference": "small BERT",
+      "prediction": "large",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 118,
+      "question": "Are the automatically constructed datasets subject to quality control?",
+      "reference": "No",
+      "prediction": "no",
+      "f1": 1.0,
+      "em": 1.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 119,
+      "question": "Are the images from a specific domain?",
+      "reference": "Yes",
+      "prediction": "No",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 120,
+      "question": "What was their performance on emotion detection?",
+      "reference": "Answer with content missing: (Table 3) Best author's model B-M average micro f-score is 0.409, 0.459, 0.411 on Affective, Fairy Tales and ISEAR datasets respectively. ",
+      "prediction": "They were able to detect emotions in a person's facial expressions.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 121,
+      "question": "What is the tagging scheme employed?",
+      "reference": "A new tagging scheme that tags the words before and after the pun as well as the pun words.",
+      "prediction": "Tagging scheme",
+      "f1": 0.23529411764705882,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 122,
+      "question": "Is Arabic one of the 11 languages in CoVost?",
+      "reference": "No",
+      "prediction": "no",
+      "f1": 1.0,
+      "em": 1.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 123,
+      "question": "How do they define robustness of a model?",
+      "reference": "ability to accurately classify texts even when the amount of prior knowledge for different classes is unbalanced, and when the class distribution of the dataset is unbalanced",
+      "prediction": "The model is robust to the presence of outliers.",
+      "f1": 0.19354838709677416,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 124,
+      "question": "What other sentence embeddings methods are evaluated?",
+      "reference": "GloVe, BERT, Universal Sentence Encoder, TF-IDF, InferSent",
+      "prediction": "LSTM",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 125,
+      "question": "What are method's improvements of F1 for NER task for English and Chinese datasets?",
+      "reference": "English datasets including CoNLL2003 and OntoNotes5.0, our proposed method outperforms BERT-MRCBIBREF38 by +0.29 and +0.96 respectively, Chinese datasets, achieving F1 improvements by +0.97 and +2.36 on MSRA and OntoNotes4.0, respectively",
+      "prediction": "Ner",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 126,
+      "question": "On which tasks do they test their conflict method?",
+      "reference": "Task 1: Quora Duplicate Question Pair Detection, Task 2: Ranking questions",
+      "prediction": "The task of the conflict method is to test the ability of the student to work with others.",
+      "f1": 0.08,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 127,
+      "question": "Which baselines did they compare against?",
+      "reference": "Various tree structured neural networks including variants of Tree-LSTM, Tree-based CNN, RNTN, and non-tree models including variants of LSTMs, CNNs, residual, and self-attention based networks",
+      "prediction": "The 1990s",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 128,
+      "question": "What is te core component for KBQA?",
+      "reference": "answer questions by obtaining information from KB tuples ",
+      "prediction": "A computer",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 129,
+      "question": "What are the baseline models?",
+      "reference": "name-based Nearest-Neighbor model (NN), Encoder-Decoder baseline with ingredient attention (Enc-Dec)",
+      "prediction": "The 1990s",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 130,
+      "question": "Which methods are considered to find examples of biases and unwarranted inferences??",
+      "reference": "spot patterns by just looking at a collection of images, tag all descriptions with part-of-speech information, I applied Louvain clustering",
+      "prediction": "The method of the \"double-blind\"",
+      "f1": 0.09090909090909091,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 131,
+      "question": "What language do they explore?",
+      "reference": "English, French, German ",
+      "prediction": "English",
+      "f1": 0.5,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 132,
+      "question": "Which models did they experiment with?",
+      "reference": "Stacked LSTMs, Cell-aware Stacked LSTMs, Sentence Encoders, Top-layer Classifiers",
+      "prediction": "The 1960s and 1970s",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 133,
+      "question": "Do they report results only on English data?",
+      "reference": "Yes",
+      "prediction": "No",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 134,
+      "question": "What summarization algorithms did the authors experiment with?",
+      "reference": "LSA, TextRank, LexRank and ILP-based summary.",
+      "prediction": "Neural networks",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 135,
+      "question": "What was the previous state of the art for this task?",
+      "reference": "hLSTM",
+      "prediction": "The 19th century",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 136,
+      "question": "Which component is the least impactful?",
+      "reference": "Based on table results provided changing directed to undirected edges had least impact - max abs difference of 0.33 points on all three datasets.",
+      "prediction": "The engine",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 137,
+      "question": "What is the corpus used for the task?",
+      "reference": "DTA18, DTA19",
+      "prediction": "The Corpus of Contemporary American English",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 138,
+      "question": "Which 7 Indian languages do they experiment with?",
+      "reference": "Hindi, English, Kannada, Telugu, Assamese, Bengali and Malayalam",
+      "prediction": "Bengali",
+      "f1": 0.2222222222222222,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 139,
+      "question": "What is the model performance on target language reading comprehension?",
+      "reference": "Table TABREF6, Table TABREF8",
+      "prediction": "100%",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 140,
+      "question": "How big is the difference in performance between proposed model and baselines?",
+      "reference": "Metric difference between Aloha and best baseline score:\nHits@1/20: +0.061 (0.3642 vs 0.3032)\nMRR: +0.0572(0.5114 vs 0.4542)\nF1: -0.0484 (0.3901 vs 0.4385)\nBLEU: +0.0474 (0.2867 vs 0.2393)",
+      "prediction": "10%",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 141,
+      "question": "How much improvement is gained from Adversarial Reward Augmented Maximum Likelihood (ARAML)?",
+      "reference": "ARAM has achieved improvement over all baseline methods using reverese perplexity and  slef-BLEU metric.  The maximum reverse perplexity improvement 936,16 is gained for EMNLP2017  WMT  dataset and  48,44 for COCO dataset.",
+      "prediction": "100%",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 142,
+      "question": "What evidence do the authors present that the model can capture some biases in data annotation and collection?",
+      "reference": "The authors showed few tweets where neither and implicit hatred content exist but the model was able to discriminate",
+      "prediction": "The authors present evidence that the model can capture some biases in data annotation and collection.",
+      "f1": 0.1935483870967742,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 143,
+      "question": "Were other baselines tested to compare with the neural baseline?",
+      "reference": "SVM, No-Answer Baseline (NA) , Word Count Baseline, Human Performance",
+      "prediction": "no",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 144,
+      "question": "What is the size of the dataset?",
+      "reference": "Dataset contains 3606 total sentences and 79087 total entities.",
+      "prediction": "100 million",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 145,
+      "question": "What are method improvements of F1 for paraphrase identification?",
+      "reference": "Using DSC loss improves the F1 score by +0.58 for MRPC and +0.73 for QQP",
+      "prediction": "F1 method",
+      "f1": 0.125,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 146,
+      "question": "What datasets are used?",
+      "reference": "Answer with content missing: (Whole Method and Results sections) The primary dataset we use is the ERP data collected and computed by Frank et al. (2015), and we also use behavioral data (eye-tracking data and self-paced reading times) from Frank et al. (2013) which were collected on the same set of 205 sentences.\nSelect:\n- ERP data collected and computed by Frank et al. (2015)\n- behavioral data (eye-tracking data and self-paced reading times) from Frank et al. (2013)",
+      "prediction": "The data from the 2010 census",
+      "f1": 0.05128205128205129,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 147,
+      "question": "What data was presented to the subjects to elicit event-related responses?",
+      "reference": "7 phonemic/syllabic ( /iy/, /piy/, /tiy/, /diy/, /uw/, /m/, /n/ ) as well as 4 words(pat, pot, knew and gnaw)",
+      "prediction": "A series of pictures",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 148,
+      "question": "Which baselines are used for evaluation?",
+      "reference": "Pointer-Gen, Pointer-Gen+Pos, Pointer-Gen+Same-FT, Pointer-Gen+Pos-FT, Pointer-Gen+RL-ROUGE, Pointer-Gen+RL-SEN",
+      "prediction": "the 1990s and 2000s",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 149,
+      "question": "What learning models are used on the dataset?",
+      "reference": "Na\u00efve Bayes (NB), Logistic Regression (LR), Support Vector Machine (SVM), Random Forests (RF), Gradient Boosted Trees (GBT),  Convolutional Neural Networks (CNN), Recurrent Neural Networks (RNN)",
+      "prediction": "neural networks",
+      "f1": 0.14814814814814814,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 150,
+      "question": "What language model architectures are used?",
+      "reference": "uni-directional model to augment the decoder",
+      "prediction": "Transformer",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 151,
+      "question": "How are weights dynamically adjusted?",
+      "reference": "One can think $(1-p_{i1})$ as a weight associated with each example, which changes as training proceeds. The intuition of changing $p_{i1}$ to $(1-p_{i1}) p_{i1}$ is to push down the weight of easy examples. For easy examples whose probability are approaching 0 or 1, $(1-p_{i1}) p_{i1}$ makes the model attach significantly less focus to them. Figure FIGREF23 gives gives an explanation from the perspective in derivative: the derivative of $\\frac{(1-p)p}{1+(1-p)p}$ with respect to $p$ approaches 0 immediately after $p$ approaches 0, which means the model attends less to examples once they are correctly classified.",
+      "prediction": "by the use of a weight scale",
+      "f1": 0.044444444444444446,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 152,
+      "question": "What are the results from these proposed strategies?",
+      "reference": "Reward of 11.8 for the A2C-chained model, 41.8 for the KG-A2C-chained model, 40 for A2C-Explore and 44 for KG-A2C-Explore.",
+      "prediction": "The results are that the population of the country will increase by 10% and the population of the country will decrease by 10%.",
+      "f1": 0.11428571428571428,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 153,
+      "question": "What does an individual model consist of?",
+      "reference": "Bayesian model of garg2012unsupervised as our base monolingual model",
+      "prediction": "A model is a person who is a model of a particular type of art.",
+      "f1": 0.3,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 154,
+      "question": "How is non-standard pronunciation identified?",
+      "reference": "Unanswerable",
+      "prediction": "by the use of a vowel sound that is not standard",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 155,
+      "question": "What is a semicharacter architecture?",
+      "reference": "A semi-character based RNN (ScRNN) treats the first and last characters individually, and is agnostic to the ordering of the internal characters",
+      "prediction": "A semicharacter architecture is a type of architecture that is designed to be used by people with disabilities.",
+      "f1": 0.23529411764705882,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 156,
+      "question": "which languages are explored?",
+      "reference": "Bulgarian, Croatian, Czech, Danish, English, French, German, Indonesian, Italian, Norwegian, Persian, Polish, Portuguese, Slovenian, Spanish and Swedish",
+      "prediction": "English, French, Spanish, Portuguese, Italian, German, and Arabic",
+      "f1": 0.56,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 157,
+      "question": "How effective is their NCEL approach overall?",
+      "reference": "NCEL consistently outperforms various baselines with a favorable generalization ability",
+      "prediction": "It is effective.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 158,
+      "question": "Is the data de-identified?",
+      "reference": "Yes",
+      "prediction": "no",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 159,
+      "question": "What was the baseline used?",
+      "reference": "error detection system by Rei2016",
+      "prediction": "The 1980s",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 160,
+      "question": "where did they obtain the annotated clinical notes from?",
+      "reference": "clinical notes from the CE task in 2010 i2b2/VA",
+      "prediction": "the University of California, San Francisco",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 161,
+      "question": "Why masking words in the decoder is helpful?",
+      "reference": "ecause this process is similar to the cloze task in BERT's pre-train process, therefore by using the ability of the contextual language model the decoder can generate more fluent and natural sequences.",
+      "prediction": "to make the decoder easier to read",
+      "f1": 0.11764705882352941,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 162,
+      "question": "Which dataset do they use?",
+      "reference": "Unanswerable",
+      "prediction": "The 2010 census",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 163,
+      "question": "What features are used?",
+      "reference": "Unanswerable",
+      "prediction": "The 1960s style of the 1960s",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 164,
+      "question": "How is the dataset annotated?",
+      "reference": "no evidence of depression, depressed mood, disturbed sleep, fatigue or loss of energy",
+      "prediction": "annotated",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 165,
+      "question": "Which eight NER tasks did they evaluate on?",
+      "reference": "BC5CDR-disease, NCBI-disease, BC5CDR-chem, BC4CHEMD, BC2GM, JNLPBA, LINNAEUS, Species-800",
+      "prediction": "Nerual Intelligence",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 166,
+      "question": "How was the training data translated?",
+      "reference": "using the machine translation platform Apertium ",
+      "prediction": "The data was translated into English.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 167,
+      "question": "What model did they use for their system?",
+      "reference": "AllWords model by counting the frequencies of all the remaining words and training a multinomial Naive Bayes classifier",
+      "prediction": "IBM 360/128",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 168,
+      "question": "What was the baseline for this task?",
+      "reference": "The baseline system for the SLC task is a very simple logistic regression classifier with default parameters. The baseline for the FLC task generates spans and selects one of the 18 techniques randomly.",
+      "prediction": "The number of words in the text",
+      "f1": 0.0625,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 169,
+      "question": "What baselines do they compare with?",
+      "reference": "They compare with the following models: by Pedersen (2017), by Pramanick and Das (2017), by Mikhalkova and Karyakin (2017),  by Vadehra (2017), Indurthi and Oota (2017), by Vechtomova (2017), by (Cai et al., 2018), and CRF.",
+      "prediction": "The average of the 1000 largest cities in the world.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 170,
+      "question": "How is the political bias of different sources included in the model?",
+      "reference": "By assigning a political bias label to each news article and training only on left-biased or right-biased outlets of both disinformation and mainstream domains",
+      "prediction": "The model includes the bias of the sources.",
+      "f1": 0.14285714285714285,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 171,
+      "question": "Where does the ancient Chinese dataset come from?",
+      "reference": "ancient Chinese history records in several dynasties (about 1000BC-200BC) and articles written by celebrities of that era",
+      "prediction": "The Chinese Academy of Sciences",
+      "f1": 0.19047619047619047,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 172,
+      "question": "In what language are the tweets?",
+      "reference": "English",
+      "prediction": "English",
+      "f1": 1.0,
+      "em": 1.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 173,
+      "question": "which chinese datasets were used?",
+      "reference": "Answer with content missing: (Data section) Chinese with version 5.1 of the Chinese Penn Treebank (CTB)",
+      "prediction": "the 2016-2017 national census",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 174,
+      "question": "How many layers does the UTCNN model have?",
+      "reference": "eight layers",
+      "prediction": "10",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 175,
+      "question": "what dataset is used in this paper?",
+      "reference": " the same datasets as BIBREF7",
+      "prediction": "The National Health and Nutrition Examination Survey (NHANES)",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 176,
+      "question": "What are the clinical datasets used in the paper?",
+      "reference": "MEDDOCAN, NUBes-PHI",
+      "prediction": "The clinical datasets used in the paper are the data from the 2010-2011 National Health and Nutrition Examination Survey (NHANES) and the 2009-2010 National Health and Nutrition Examination Survey (NHANES).",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 177,
+      "question": "What traditional linguistics features did they use?",
+      "reference": "Unanswerable",
+      "prediction": "The use of the word \"s\"",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 178,
+      "question": "What metrics are used to establish that this makes chatbots more knowledgeable and better at learning and conversation? ",
+      "reference": "Coverage, Avg. MCC and avg. +ve F1 score",
+      "prediction": "accuracy, precision, recall, and F1 score",
+      "f1": 0.42857142857142855,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 179,
+      "question": "Do they employ their indexing-based method to create a sample of a QA Wikipedia dataset?",
+      "reference": "Yes",
+      "prediction": "no",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 180,
+      "question": "Which sports clubs are the targets?",
+      "reference": "Galatasaray, Fenerbah\u00e7e",
+      "prediction": "The Red Devils and the Red Devils",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 181,
+      "question": "What experiments are conducted?",
+      "reference": "Irony Classifier, Sentiment Classifier for Irony, Sentiment Classifier for Non-irony, transformation from ironic sentences to non-ironic sentences",
+      "prediction": "The experiments are conducted to determine the effects of the various chemicals on the human body.",
+      "f1": 0.06896551724137931,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 182,
+      "question": "How does Gaussian-masked directional multi-head attention works?",
+      "reference": "pays attentions to adjacent characters and casts a localness relationship between the characters as a fixed Gaussian weight assuming the weight relies on the distance between characters",
+      "prediction": "It is a type of attention mechanism that uses Gaussian masks to reduce the dimensionality of the input.",
+      "f1": 0.10810810810810811,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 183,
+      "question": "What types of social media did they consider?",
+      "reference": "Facebook status update messages",
+      "prediction": "Facebook, Twitter, Instagram, Snapchat, and TikTok",
+      "f1": 0.2,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 184,
+      "question": "What are the network's baseline features?",
+      "reference": " The features extracted from CNN.",
+      "prediction": "The network's baseline features include a 100% uptime guarantee, a 99.99999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999",
+      "f1": 0.16666666666666666,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 185,
+      "question": "Which hyperparameters were varied in the experiments on the four tasks?",
+      "reference": "number of clusters, seed value in clustering, selection of word vectors, window size and dimension of embedding",
+      "prediction": "learning rate, batch size, number of epochs, and number of neurons in the hidden layer",
+      "f1": 0.3870967741935484,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 186,
+      "question": "What were the scores of their system?",
+      "reference": "column Ens Test in Table TABREF19",
+      "prediction": "1000",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 187,
+      "question": "How large is the corpus?",
+      "reference": "8,275 sentences and 167,739 words in total",
+      "prediction": "100 million words",
+      "f1": 0.2,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 188,
+      "question": "Is it possible to convert a cloze-style questions to a naturally-looking questions?",
+      "reference": "Unanswerable",
+      "prediction": "yes",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 189,
+      "question": "What NLP tasks do they consider?",
+      "reference": "text classification for themes including sentiment, web-page, science, medical and healthcare",
+      "prediction": "NLP tasks that are not in the NLP curriculum",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 190,
+      "question": "What previous methods is their model compared to?",
+      "reference": "bag-of-words model, CNN",
+      "prediction": "neural networks",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 191,
+      "question": "How larger are the training sets of these versions of ELMo compared to the previous ones?",
+      "reference": "By 14 times.",
+      "prediction": "The training sets of these versions of ELMo are larger than the previous ones.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 192,
+      "question": "How many sentences does the dataset contain?",
+      "reference": "3606",
+      "prediction": "1000",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 193,
+      "question": "Which models/frameworks do they compare to?",
+      "reference": "MLP",
+      "prediction": "BMW 3 Series",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 194,
+      "question": "Does their NER model learn NER from both text and images?",
+      "reference": "Yes",
+      "prediction": "Yes",
+      "f1": 1.0,
+      "em": 1.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 195,
+      "question": "Do they evaluate only on English datasets?",
+      "reference": "Yes",
+      "prediction": "No",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 196,
+      "question": "What was their highest MRR score?",
+      "reference": "0.5115",
+      "prediction": "1000",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 197,
+      "question": "What datasets do they evaluate on?",
+      "reference": " Wall Street Journal (WSJ) portion of the Penn Treebank",
+      "prediction": "The accuracy of the model",
+      "f1": 0.18181818181818182,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 198,
+      "question": "How do the authors evidence the claim that many engineers find it a big overhead to choose from multiple frameworks, models and optimization techniques?",
+      "reference": "By conducting a survey among engineers",
+      "prediction": "They use a variety of examples to show that the choice of framework, model and optimization technique is a matter of choice.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 199,
+      "question": "On which benchmarks they achieve the state of the art?",
+      "reference": "SimpleQuestions, WebQSP",
+      "prediction": "The 2000s",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 200,
+      "question": "What is the name of the most active fan club?",
+      "reference": "South West Ultras fan club.",
+      "prediction": "The 10000 Club",
+      "f1": 0.28571428571428575,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 201,
+      "question": "Is the ISR necessary for transgene reactivation?",
+      "reference": "No, it is not necessary.",
+      "prediction": "no",
+      "f1": 0.33333333333333337,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 202,
+      "question": "What experimental techniques were used to study the quantum dot structures in this research?",
+      "reference": "Low temperature scanning tunneling microscopy and spectroscopy (STM/STS).",
+      "prediction": "X-ray diffraction",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 203,
+      "question": "What is the purpose of an ICD?",
+      "reference": "Implantable Cardioverter Defibrillator (ICD) is a surgically implanted electronic device to treat life-threatening heartbeat irregularities.",
+      "prediction": "To record the heart rate and rhythm of a person.",
+      "f1": 0.09090909090909091,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 204,
+      "question": "Why is it important for the sides of the fuselage to be sloped (tumbled home)?",
+      "reference": "The sides of the fuselage are sloped to create a conical section when the fuselage is formed.",
+      "prediction": "To allow the air to flow through the fuselage more easily.",
+      "f1": 0.18181818181818185,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 205,
+      "question": "What is the effect of the proximity of superconductivity on the Kondo effect?",
+      "reference": "It tends to suppress the Kondo effect.",
+      "prediction": "The Kondo effect is enhanced.",
+      "f1": 0.4,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 206,
+      "question": "How is electricity used in everyday life?",
+      "reference": "Electricity is used for transport, heating, lighting, communications, and computation.",
+      "prediction": "to power electrical devices",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 207,
+      "question": "What was Hugh H. Goodwin's rank in the United States Navy?",
+      "reference": "Vice Admiral.",
+      "prediction": "Captain",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 208,
+      "question": "What was the Buckeyes' record in their first game of the season?",
+      "reference": "They won their first game with a score of 15-3.",
+      "prediction": "1\u20130",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 209,
+      "question": "What are the three synthetic types of vitamin K?",
+      "reference": "Vitamins K3, K4, and K5.",
+      "prediction": "Vitamin K1, Vitamin K2, and Vitamin K3",
+      "f1": 0.3333333333333333,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 210,
+      "question": "Can individual molecules of indeno[1,2-a]fluorene switch between open-shell and closed-shell states?",
+      "reference": "Yes, individual molecules of indeno[1,2-a]fluorene can switch between open-shell and closed-shell states by changing their adsorption site on the surface.",
+      "prediction": "no",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 211,
+      "question": "What field does Danny work in in Tennessee?",
+      "reference": "3-D printing and software development.",
+      "prediction": "Football",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 212,
+      "question": "What is the recommended daily intake of vitamin K for adult women and men?",
+      "reference": "90 \u03bcg for women and 120 \u03bcg for men.",
+      "prediction": "1000-1200 IU",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 213,
+      "question": "What is the SI unit of power?",
+      "reference": "Watt, one joule per second.",
+      "prediction": "Watt",
+      "f1": 0.33333333333333337,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 214,
+      "question": "What is the main advantage of a horizontal business model for mobile devices?",
+      "reference": "Flexibility.",
+      "prediction": "It allows for a more efficient use of resources.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 215,
+      "question": "Who was Brooksley Elizabeth's first husband?",
+      "reference": "Jacob C. Landau.",
+      "prediction": "John Brooksley",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 216,
+      "question": "What is the main methodology used in the research?",
+      "reference": "An unsupervised method based on the information bottleneck and contrastive learning.",
+      "prediction": "Theoretical analysis",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 217,
+      "question": "How is the function beta(r) determined in the derivation?",
+      "reference": "Using the vacuum Einstein equation and the Baez-Bunn form.",
+      "prediction": "The function is determined by the value of r.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 218,
+      "question": "What is the water depth in the Greater Ekofisk Area?",
+      "reference": "The water depth in the Greater Ekofisk Area is 70-75 meters.",
+      "prediction": "1,000 meters",
+      "f1": 0.1818181818181818,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 219,
+      "question": "What were the vaccines trialed against?",
+      "reference": "Other toxic products.",
+      "prediction": "Smallpox",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 220,
+      "question": "Where was Margaret Way born and where did she die?",
+      "reference": "Margaret Way was born in Brisbane and died in Cleveland, Queensland, Australia.",
+      "prediction": "Bristol, England",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 221,
+      "question": "What size chains were used in the benchmarking?",
+      "reference": "L = 8 and L = 14.",
+      "prediction": "1000",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 222,
+      "question": "How many experiments were demonstrated to test the capabilities of the controller?",
+      "reference": "5.",
+      "prediction": "10",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 223,
+      "question": "What are the three teams that used conflict optimization in the challenge?",
+      "reference": "Lasa, Gitastrophe, and Shadoks.",
+      "prediction": "The United States, the United Kingdom, and the United States of America",
+      "f1": 0.15384615384615383,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 224,
+      "question": "What did the court in In re Ferguson conclude about the transformation prong of the Bilski test?",
+      "reference": "It required the transformation to be limited to specific data and a visual depiction representing specific objects or substances.",
+      "prediction": "that the prong was not a \"substantial step\"",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 225,
+      "question": "How does the transition probability of the environment affect the learning rate in the static agent?",
+      "reference": "As the transition probability increases, the learning rate initially rises and then declines.",
+      "prediction": "The transition probability of the environment affects the learning rate in the static agent by determining the probability of transitioning to a new state.",
+      "f1": 0.27586206896551724,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 226,
+      "question": "What kind of ultracold neutral plasmas does this study focus on?",
+      "reference": "A subset that form via kinetic rate processes from state-selected Rydberg gases.",
+      "prediction": "ultracold neutral plasmas",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 227,
+      "question": "What types of sensors are now capable of estimating physical activity levels and physiological outcomes of older adults?",
+      "reference": "Wearable sensors.",
+      "prediction": "electronic skin",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 228,
+      "question": "What did the decision to base the water rates on usage reflect?",
+      "reference": "Fairness.",
+      "prediction": "the desire to reduce the cost of water for the public",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 229,
+      "question": "What did Mary tell the disciples?",
+      "reference": "\"I have seen the Lord.\".",
+      "prediction": "They were to be the first to die.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 230,
+      "question": "What is the future direction mentioned in the conclusion?",
+      "reference": "Verifying other meta-information such as patient's gender, age, race, etc.",
+      "prediction": "The future of the world is uncertain.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 231,
+      "question": "What types of data did the authors use in their experiments?",
+      "reference": "The authors used simulated data and real data from a wireless MISO channel.",
+      "prediction": "electronic data",
+      "f1": 0.15384615384615385,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 232,
+      "question": "What is the purpose of the baseline in the layout procedure?",
+      "reference": "The baseline is used as a reference for the mid point of the firewall for the developed side panel.",
+      "prediction": "To determine the size of the base of the model",
+      "f1": 0.09523809523809523,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 233,
+      "question": "What does the new Iraqi Body Count organization do?",
+      "reference": "It provides cover for the war and allows supporters of the illegal war to point to it.",
+      "prediction": "They are a group of people who are trying to stop the war.",
+      "f1": 0.23076923076923075,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 234,
+      "question": "What is the main advantage of the proposed method in terms of computation time?",
+      "reference": "The time required to update the belief does not increase with the complexity of the environment.",
+      "prediction": "It is faster than the current method.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 235,
+      "question": "When did the Tevatron Collider Run II start and when is it expected to end?",
+      "reference": "The Tevatron Collider Run II started in March 2002 and is expected to continue until the end of this decade.",
+      "prediction": "2017",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 236,
+      "question": "How many brother does Njoroge have?",
+      "reference": "Four.",
+      "prediction": "1",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 237,
+      "question": "What are the stability conditions for a solution of $-\\Delta u = f(u)$?",
+      "reference": "$\\int f'(u) \\psi^2 \\le \\int | \\nabla \\psi|^2, \\forall \\psi \\in C_c^2$.",
+      "prediction": "The solution is unique",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 238,
+      "question": "What algorithm is engaged in the PLMS-PPIC method?",
+      "reference": "The normalized least mean square (NLMS) algorithm.",
+      "prediction": "Bayesian",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 239,
+      "question": "Who compiled the 88-page letter to the HHS regarding vaccine safety?",
+      "reference": "Del Bigtree and his team at ICAN.",
+      "prediction": "The HHS",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 240,
+      "question": "What molecule was the focus of the study?",
+      "reference": "The focus of the study was on the reactive radical ethynyl (C$_2$H).",
+      "prediction": "molecular chaperone",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 241,
+      "question": "When was Weep Not, Child first published?",
+      "reference": "Weep Not, Child was first published in 1964.",
+      "prediction": "1999",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 242,
+      "question": "What is the relationship between the maximum velocity and the amplitude of the blob or depletion?",
+      "reference": "The maximum velocity scales with the square root of the amplitude.",
+      "prediction": "directly proportional",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 243,
+      "question": "What do dendritic spines contain?",
+      "reference": "They are rich in actin and have been shown to be highly dynamic.",
+      "prediction": "The nerve endings of the skin",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 244,
+      "question": "How many people attend the 233rd ACS national meeting?",
+      "reference": "There are 14,520 attendees, including 7,152 chemical scientists, 5,059 students, 1,283 exhibitors, 119 precollege teachers, 573 exposition visitors, and 453 guests.",
+      "prediction": "1,000",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 245,
+      "question": "What did Justice Kennedy argue about Quill in Direct Marketing Ass'n v. Brohl?",
+      "reference": "Quill harmed states more than anticipated due to the Internet.",
+      "prediction": "The right to privacy",
+      "f1": 0.16666666666666666,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 246,
+      "question": "What factors control the reliance of artificial organisms on plasticity?",
+      "reference": "Environmental fluctuation and uncertainty control the reliance of artificial organisms on plasticity.",
+      "prediction": "The amount of plasticity in the organism",
+      "f1": 0.25000000000000006,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 247,
+      "question": "What is the problem encountered when building the fuselage sides?",
+      "reference": "The longerons bow up from the building surface, forming a \"banana\" shape.",
+      "prediction": "The sides are too thin",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 248,
+      "question": "When did Goodwin become a Naval aviator?",
+      "reference": "Goodwin became a Naval aviator in January 1929.",
+      "prediction": "1911",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 249,
+      "question": "\u5bf9\u4e8ePD3.0\u534f\u8bae\uff0cFS312BH\u652f\u6301\u7684\u6700\u9ad8\u8bf1\u9a97\u7535\u538b\u662f\u591a\u5c11\uff1f",
+      "reference": "48V.",
+      "prediction": "1000V",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 250,
+      "question": "When did Born resign as chairperson of the CFTC?",
+      "reference": "June 1, 1999.",
+      "prediction": "2011",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 251,
+      "question": "Which orders did Mufti-e-Azam-e-Hind receive Khilafat from?",
+      "reference": "Mufti-e-Azam-e-Hind received Khilafat in the Qaderi, Chishti, Nakshbandi, Suharwardi, and Madaari Orders.",
+      "prediction": "The orders of Khilafat were given to Mufti-e-Azam-e-Hind by the Mughal emperor Aurangzeb.",
+      "f1": 0.2727272727272727,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 252,
+      "question": "What was the reason given by Governor Rick Scott for not implementing a prescription drug monitoring database in Florida?",
+      "reference": "Privacy concerns and skepticism about its effectiveness.",
+      "prediction": "The Florida Department of Health was not able to find a way to implement the database",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 253,
+      "question": "In which electorate was Simon English elected to the New Zealand Parliament?",
+      "reference": "The Wallace electorate.",
+      "prediction": "Tasman",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 254,
+      "question": "What was the population of McPherson County according to the 2020 census?",
+      "reference": "30,223.",
+      "prediction": "1,000",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 255,
+      "question": "When did Margaret Way start self-publishing her books as e-books?",
+      "reference": "Margaret Way started self-publishing her books as e-books in 2013.",
+      "prediction": "2006",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 256,
+      "question": "When did the 2017 general election be held?",
+      "reference": "23 September.",
+      "prediction": "2017",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 257,
+      "question": "What hedge fund's collapse in 1998 highlighted the need for regulation of derivatives?",
+      "reference": "Long Term Capital Management (LTCM).",
+      "prediction": "Bullion",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 258,
+      "question": "What is the dynamical behavior of the anisotropic order parameter following a quench to the critical point?",
+      "reference": "It is well described by the Gaussian theory.",
+      "prediction": "anisotropic phase transition",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 259,
+      "question": "What is the recommended space for using the VR headset?",
+      "reference": "It is recommended to have at least a 2x2 meter space for using the VR headset.",
+      "prediction": "1000m2",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 260,
+      "question": "How does the performance of the PLM with decimation compare to other methods?",
+      "reference": "It outperforms mean-field methods and the PLM with $l_2$ regularization in terms of reconstruction error and true positive rate.",
+      "prediction": "The PLM with decimation is faster than other methods.",
+      "f1": 0.23076923076923078,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 261,
+      "question": "What are the three phases of the author's preaching process?",
+      "reference": "The three phases are exegetical, theological, and homiletical.",
+      "prediction": "The first phase is the preparation of the sermon, the second phase is the delivery of the sermon, and the third phase is the reception of the sermon.",
+      "f1": 0.07692307692307693,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 262,
+      "question": "When did KSTP switch to a sports radio format?",
+      "reference": "KSTP switched to a sports radio format on February 15, 2010.",
+      "prediction": "1999",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 263,
+      "question": "What was the best performing model for the Spanish language in Track-1?",
+      "reference": "The best performing model for the Spanish language in Track-1 was Spanish BERT.",
+      "prediction": "Luisa Bello",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 264,
+      "question": "How does the infall rate and gas density in the magnetized model compare to non-magnetized accretion?",
+      "reference": "Infall rate is 2-5 times smaller and gas density is 2-5 times smaller.",
+      "prediction": "The magnetized model has a higher infall rate and lower gas density.",
+      "f1": 0.4347826086956522,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 265,
+      "question": "According to the text, what is Toby Schindelbeck's observation about the police?",
+      "reference": "Toby Schindelbeck's observation is that the police say they aren't paid enough to enforce the laws in the streets.",
+      "prediction": "He is a \"good cop\"",
+      "f1": 0.1,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 266,
+      "question": "Who is the program chair of this conference?",
+      "reference": "Peter Denning.",
+      "prediction": "Dr. John H. H. Smith",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 267,
+      "question": "How does the conduction gap depend on the strain direction?",
+      "reference": "Peaks occur at certain strain directions, while the gap is zero at others.",
+      "prediction": "The conduction gap is dependent on the strain direction.",
+      "f1": 0.3157894736842105,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 268,
+      "question": "When was the paper published?",
+      "reference": "The paper was published on 7 March 2023.",
+      "prediction": "1999",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 269,
+      "question": "What are the three subsets into which the parameter space V is divided?",
+      "reference": "The three subsets are V+, V0, and V-, determined by the Kullback-Leibler information distance.",
+      "prediction": "the open unit ball, the closed unit ball, and the unit ball",
+      "f1": 0.09523809523809525,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 270,
+      "question": "What happens to Ngotho after he attacks Jacobo at a workers' strike?",
+      "reference": "After attacking Jacobo at a workers' strike, Ngotho loses his job and Njoroge's family is forced to move.",
+      "prediction": "He is killed.",
+      "f1": 0.1,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 271,
+      "question": "Where is the club's headquarters located?",
+      "reference": "The club's headquarters are located on Jivani Street 2 of the Malatia-Sebastia District, Yerevan.",
+      "prediction": "New York City",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 272,
+      "question": "How do the runtimes and iteration counts of NFPA and FPSA compare to GMRES and DSA in the numerical experiments?",
+      "reference": "NFPA and FPSA greatly outperform GMRES and DSA.",
+      "prediction": "FPSA is faster than NFPA",
+      "f1": 0.3076923076923077,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 273,
+      "question": "What are some reasons for the lack of data sharing in archaeobotany?",
+      "reference": "Technological limitations, resistance to exposing data to scrutiny, and desire to hold onto data for personal use.",
+      "prediction": "The lack of data sharing in archaeobotany is due to the lack of a common language and terminology for the study of archaeobotany.",
+      "f1": 0.2222222222222222,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 274,
+      "question": "What are some fields in which the inverse problem is encountered?",
+      "reference": "Physics, biology, social sciences, finance, and neuroscience are some fields in which the inverse problem is encountered.",
+      "prediction": "Optimization, signal processing, and image processing",
+      "f1": 0.09090909090909091,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 275,
+      "question": "What is the maximum radius of the emitting region for the black body model?",
+      "reference": "4.5x10^8 cm.",
+      "prediction": "1.4 x 10-15 m",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 276,
+      "question": "Which air unit did Goodwin command during the initial landings of Marines on Saipan?",
+      "reference": "VC-10 Squadron.",
+      "prediction": "Air Force",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 277,
+      "question": "How does the receptive field size affect the completion of shapes?",
+      "reference": "Bigger receptive field size leads to more successful shape completion.",
+      "prediction": "The receptive field size affects the completion of shapes by the brain.",
+      "f1": 0.4210526315789474,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 278,
+      "question": "What is the significance of the interlayer Berry connection polarizability?",
+      "reference": "The momentum space curl of the interlayer Berry connection polarizability generates the crossed nonlinear dynamical Hall effect.",
+      "prediction": "The interlayer Berry connection polarizability is a measure of the strength of the interlayer interaction between two materials. It is a measure of the strength of the interaction between the layers of a material, and is used in the study of materials science and physics. The interlayer Berry connection polarizability is a measure of the strength of the interlayer interaction between two materials, and is used in the study of materials science and physics.",
+      "f1": 0.136986301369863,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 279,
+      "question": "Can the denoiser be applied to circuits with non-Clifford noise?",
+      "reference": "Yes, the denoiser works for non-Clifford local noise channels.",
+      "prediction": "no",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 280,
+      "question": "What is Professor Tulis's forthcoming book?",
+      "reference": "Legacies of Losing in American Politics and an expanded edition of The Rhetorical Presidency in the Princeton Classics series.",
+      "prediction": "The New York Times bestseller The New York Times bestseller The New York Times bestseller The New York Times bestseller The New York Times bestseller The New York Times bestseller The New York Times bestseller The New York Times bestseller The New York Times bestseller The New York Times bestseller The New York Times bestseller The New York Times bestseller The New York Times bestseller The New York Times bestseller The New York Times bestseller The New York Times bestseller The New York Times bestseller The New York Times bestseller The New York Times bestseller The New York Times bestseller The New York Times bestseller The New York Times bestseller The New York Times bestseller The New York Times bestseller The New York Times bestseller The New York Times bestseller The New York Times bestseller The New York Times bestseller The New York Times bestseller The New York Times bestseller The New York Times bestseller The New York Times bestseller The New York Times bestseller The New York Times bestseller The New York Times bestseller The New York Times bestseller The New York Times bestseller The New York Times bestseller The New York Times bestseller The New York Times bestseller The New York Times bestseller The New York Times bestseller The New York Times",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 281,
+      "question": "How does a media application determine the context of an event?",
+      "reference": "It uses a content-recognition module or algorithm.",
+      "prediction": "By analyzing the content of the event.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 282,
+      "question": "What are the titles of one of Kam W. Leong's publications in Journal of Controlled Release?",
+      "reference": "Sustained viral gene delivery through core-shell fibers and Gene transfer to hemophilia A mice via oral delivery of FVIII-chitosan nanoparticles.",
+      "prediction": "Journal of Controlled Release",
+      "f1": 0.08695652173913043,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 283,
+      "question": "What was the club known as before being officially renamed FC Urartu?",
+      "reference": "FC Banants.",
+      "prediction": "Ayrar",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 284,
+      "question": "What was the conclusion of the study?",
+      "reference": "The conclusion was that fruit consumption may provide a protective effect for mercury exposure in Amazonian riparians.",
+      "prediction": "The study found that the use of the drug was associated with a 10% increase in the risk of death from cardiovascular disease.",
+      "f1": 0.1818181818181818,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 285,
+      "question": "How does the scoring engine generate a stream of content for the channel?",
+      "reference": "By comparing candidate content items to a model and scoring them.",
+      "prediction": "The channel is a part of the streaming service Netflix",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 286,
+      "question": "When did the club win the Armenian Premier League for the first time?",
+      "reference": "In the 2013-2014 season.",
+      "prediction": "2007",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 287,
+      "question": "How many novels did Margaret Way write?",
+      "reference": "Margaret Way wrote more than 120 novels.",
+      "prediction": "10",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 288,
+      "question": "What is the proposed approach in this research paper?",
+      "reference": "This research paper proposed an approach based on approximating the posterior distribution with an isotropic Gaussian distribution.",
+      "prediction": "Theoretical and experimental study of the effects of the use of a new type of material on the performance of a new type of material",
+      "f1": 0.058823529411764705,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 289,
+      "question": "Does DUO contain more instances per image than COCO?",
+      "reference": "Yes, DUO has 9.57 instances per image while COCO contains 7.7.",
+      "prediction": "no",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 290,
+      "question": "What are the symptoms of vitamin K deficiency?",
+      "reference": "Symptoms of vitamin K deficiency include anemia, bruising, nosebleeds, bleeding of the gums, and heavy menstrual bleeding in women.",
+      "prediction": "bleeding, bleeding gums, bleeding from the nose, bleeding from the mouth, bleeding from the skin, bleeding from the eyes, bleeding from the stomach, bleeding from the intestines, bleeding from the liver, bleeding from the lungs, bleeding from the heart, bleeding from the brain, bleeding from the kidneys, bleeding from the liver, bleeding from the spleen, bleeding from the lungs, bleeding from the stomach, bleeding from the intestines, bleeding from the liver, bleeding from the spleen, bleeding from the lungs, bleeding from the stomach, bleeding from the intestines, bleeding from the liver, bleeding from the spleen, bleeding from the lungs, bleeding from the stomach, bleeding from the intestines, bleeding from the liver, bleeding from the spleen, bleeding from the lungs, bleeding from the stomach, bleeding from the intestines, bleeding from the liver, bleeding from the spleen, bleeding from the lungs, bleeding from the stomach, bleeding from the intestines, bleeding from the liver, bleeding from the spleen, bleeding from the lungs, bleeding from the stomach, bleeding from the intestines, bleeding from the liver, bleeding from the spleen, bleeding from the lungs, bleeding from the stomach, bleeding from the intestines, bleeding from the liver,",
+      "f1": 0.037037037037037035,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 291,
+      "question": "What is the security parameter for the AES-256 block cipher?",
+      "reference": "172.",
+      "prediction": "256 bits",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 292,
+      "question": "What is the definition of mobile device management (MDM)?",
+      "reference": "Centralized control of mobile devices and applications.",
+      "prediction": "the process of managing mobile devices",
+      "f1": 0.5,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 293,
+      "question": "What models were used for dialect identification?",
+      "reference": "BERT, RoBERTa, ELECTRA, GPT-2, and XLM-RoBERTa.",
+      "prediction": "Dionysus",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 294,
+      "question": "What are the restrictions on the use of Broadjam's servers?",
+      "reference": "No excessive overloading and no use for illegal activity.",
+      "prediction": "They are restricted to the use of the Internet.",
+      "f1": 0.125,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 295,
+      "question": "How is the vacuum processing system configured in terms of the arrangement of the vacuum processing apparatus?",
+      "reference": "Multiple vacuum processing apparatuses are arranged in parallel.",
+      "prediction": "The vacuum processing system is configured in terms of the arrangement of the vacuum processing apparatus as follows:",
+      "f1": 0.26086956521739135,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 296,
+      "question": "How many massive star-forming regions were studied?",
+      "reference": "21.",
+      "prediction": "100",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 297,
+      "question": "What is the average magnetic moment per column in Ge$_{1-x}$Mn$_{x}$ films?",
+      "reference": "1425 $\\mu_{B}$.",
+      "prediction": "0.00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 298,
+      "question": "Is there any evidence of heaven and hell?",
+      "reference": "Unknown.",
+      "prediction": "Yes, there is.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 299,
+      "question": "When will BC leave Boston?",
+      "reference": "August 25.",
+      "prediction": "2015",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 300,
+      "question": "What are the benefits of using binary variables in the SLAS formulation?",
+      "reference": "Reduced computational complexity.",
+      "prediction": "The binary variables are used to represent the binary nature of the decision variables.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 301,
+      "question": "Where can users go for troubleshooting and support?",
+      "reference": "Online documentation, QuecPython community, online support: QQ group 445121768.",
+      "prediction": "www.rockywall.com",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 302,
+      "question": "What are the symptoms of alpha thalassemia major?",
+      "reference": "Severe anemia that begins even before birth.",
+      "prediction": "A person with alpha thalassemia major has a reduced number of red blood cells.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 303,
+      "question": "When did Simon English become the leader of the National Party?",
+      "reference": "October 2001.",
+      "prediction": "1990",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 304,
+      "question": "How are smartphones and tablets different from a technical perspective?",
+      "reference": "Smartphones are more compact and power constrained.",
+      "prediction": "They are not as powerful as computers.",
+      "f1": 0.14285714285714285,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 305,
+      "question": "What is the sticking point in the political showdown over the budget?",
+      "reference": "The sticking point in the political showdown over the budget is how much spending to cut.",
+      "prediction": "The Republicans' plan to cut the federal budget by $1.5 trillion.",
+      "f1": 0.27272727272727276,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 306,
+      "question": "Who is responsible for carrying out the functions assigned under the act?",
+      "reference": "The Director of Town and Country Planning is responsible for carrying out the functions assigned under the act.",
+      "prediction": "The President",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 307,
+      "question": "How does the framework capture the reduced-order dynamics?",
+      "reference": "By using a propagator in the latent space.",
+      "prediction": "It captures the reduced-order dynamics by using a reduced-order model.",
+      "f1": 0.28571428571428575,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 308,
+      "question": "How can you level up in the early levels?",
+      "reference": "Keep deploying and harvesting your bases to earn experience points and level up quickly.",
+      "prediction": "You can level up by killing enemies.",
+      "f1": 0.19047619047619047,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 309,
+      "question": "What is the electron correlation parameter, $\\Gamma_e$?",
+      "reference": "It is the ratio of the average unscreened electron-electron potential energy to kinetic energy.",
+      "prediction": "0.00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 310,
+      "question": "How can players skip dialogue on the quest map?",
+      "reference": "Players can skip dialogue on the quest map by pressing the 'SKIP' button.",
+      "prediction": "By using the \"skip dialogue\" option.",
+      "f1": 0.37499999999999994,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 311,
+      "question": "How many years has KSTP-FM 102.1 been on the air?",
+      "reference": "Four years.",
+      "prediction": "10 years",
+      "f1": 0.5,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 312,
+      "question": "Besides the Boeing C-17, what other transport aircraft is the IAF considering for acquisition?",
+      "reference": "The IAF is considering the acquisition of the Airbus A330 MRTT (Multi-Role Tanker Transport) besides the Boeing C-17.",
+      "prediction": "Airbus A320",
+      "f1": 0.125,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 313,
+      "question": "What may happen if the VR headset lenses are exposed to sunlight or strong light?",
+      "reference": "Exposure to sunlight or strong light may cause permanent yellow spot damage on the screen.",
+      "prediction": "the lenses may become foggy",
+      "f1": 0.11111111111111112,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 314,
+      "question": "Why does Craig want to find his own place?",
+      "reference": "Because his roommate smokes.",
+      "prediction": "He wants to be alone.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 315,
+      "question": "What did the London Directory proclaim to contain?",
+      "reference": "An alphabetical list of names and places of abode of the merchants and principal traders of the cities of London and Westminster, the Borough of Southwark, and their environs, with the number affixed to each house.",
+      "prediction": "The Directory of the City of London",
+      "f1": 0.16666666666666666,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 316,
+      "question": "What happens to the high resolution of what we focus on at dawn or dusk?",
+      "reference": "It becomes a bit less so that what's off to the left or right can be better noted.",
+      "prediction": "The high resolution of what we focus on at dawn or dusk is reduced.",
+      "f1": 0.06896551724137931,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 317,
+      "question": "What is the group's request to the Connecticut DEEP Commissioner?",
+      "reference": "Appointing a blue ribbon commission to conduct the research and develop the management plan and denying or defering approval on any applications for new docks in the Cove until the management plan can be developed and implemented.",
+      "prediction": "to allow the group to use the Connecticut DEEP's facilities for the purpose of conducting research",
+      "f1": 0.13333333333333333,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 318,
+      "question": "What type of distribution do the tail distributions of price returns follow?",
+      "reference": "Power-law functions.",
+      "prediction": "Gaussian",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 319,
+      "question": "What is the correct expression for the derivative of the function?",
+      "reference": "It depends on the value of x, either 0 or (6x^2cos(x^2)+sin(x^2))/(3(x^2)^(1/3)).",
+      "prediction": "f'(x)",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 320,
+      "question": "What award did Brooksley Born receive in 2009?",
+      "reference": "In 2009, Brooksley Born received the John F. Kennedy Profiles in Courage Award.",
+      "prediction": "Oscar",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 321,
+      "question": "What does the paper aim to solve?",
+      "reference": "The paper aims to solve nonlinear system vibration problems efficiently.",
+      "prediction": "The problem of the lack of a common language for the world's languages",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 322,
+      "question": "What was the name of the first white settlement in McPherson County?",
+      "reference": "The first white settlement in McPherson County was Fuller's Ranch, established by Charles O. Fuller.",
+      "prediction": "McPherson County",
+      "f1": 0.25,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 323,
+      "question": "What algorithm is engaged in the PLMS-PPIC method?",
+      "reference": "The normalized least mean square (NLMS) algorithm.",
+      "prediction": "Bayesian",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 324,
+      "question": "What is the effect of accounting for path preference on the robot's belief update?",
+      "reference": "The belief entropy decreases more steadily.",
+      "prediction": "The robot's belief update is more likely to be influenced by the robot's path preference.",
+      "f1": 0.2222222222222222,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 325,
+      "question": "What are the two ground states observed for indeno[1,2-a]fluorene on NaCl surfaces?",
+      "reference": "Open-shell \u03c0-diradical state and closed-shell state with a para-quinodimethane moiety.",
+      "prediction": "two ground states",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 326,
+      "question": "What is the main focus of the research paper?",
+      "reference": "Nuclear liquid-gas transition in lattice QCD.",
+      "prediction": "the effects of the use of the new technology on the health of the people",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 327,
+      "question": "What is the rationality coefficient used in the observation model?",
+      "reference": "\u03b3h.",
+      "prediction": "The ratio of the number of observations to the number of variables.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 328,
+      "question": "Who was Ralph Rokebye's brother?",
+      "reference": "Sir Richard.",
+      "prediction": "John Rokeby",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 329,
+      "question": "How are thalassemias classified?",
+      "reference": "According to the globin that is affected (alpha or beta).",
+      "prediction": "By the number of hemoglobin molecules that are abnormal",
+      "f1": 0.11764705882352941,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 330,
+      "question": "Who is the county seat of McPherson County?",
+      "reference": "McPherson.",
+      "prediction": "McPherson",
+      "f1": 1.0,
+      "em": 1.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 331,
+      "question": "When was McPherson County established as a county?",
+      "reference": "McPherson County was established as a county in 1867.",
+      "prediction": "1855",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 332,
+      "question": "\u5982\u4f55\u5b89\u88c5\u5e76\u542f\u52a8Ganache?",
+      "reference": "\u4f7f\u7528\u5b89\u88c5\u5305\u5b89\u88c5Ganache\uff1b\u6253\u5f00\u7a0b\u5e8f\uff0c\u7528\u6237\u53ef\u4ee5\u4ece\u663e\u793a\u7684\u754c\u9762\u4e2d\u67e5\u770b\u8d26\u6237\u3001\u533a\u5757\u3001\u4ea4\u6613\u548c\u65e5\u5fd7\uff1b\u70b9\u51fb\u201c\u8bbe\u7f6e\u201d\uff0c\u7528\u6237\u53ef\u4ee5\u8bbe\u7f6e\u7ed1\u5b9a\u7684ip\u548c\u7aef\u53e3\u3001\u8d26\u6237\u6570\u91cf\u4ee5\u53cagas\u9650\u5236\u7b49\uff0c\u70b9\u51fb\u201crestart\u201d\u540e\u8bbe\u7f6e\u751f\u6548\u3002\u6b64\u65f6\uff0cGanache\u5df2\u7ecf\u5728\u672c\u673a\u8fd0\u884c\u4e86\u4e00\u4e2a\u4ee5\u592a\u574a\u79c1\u6709\u7f51\u7edc\uff0c\u5e76\u7ed1\u5b9a\u4e868545\u7aef\u53e3\u3002.",
+      "prediction": "\u901a\u8fc7\u4e0b\u8f7d\u5e76\u5b89\u88c5Ganache\u5ba2\u6237\u7aef",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 333,
+      "question": "What is the advantage of decorrelating the data before running the PLS algorithm?",
+      "reference": "Decorrelating the data before running the PLS algorithm improves the performance of the algorithm.",
+      "prediction": "The advantage of decorrelating the data before running the PLS algorithm is that it can reduce the number of variables in the model, which can improve the model's predictive power.",
+      "f1": 0.4117647058823529,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 334,
+      "question": "What is the name of the generative interactive model used in the method?",
+      "reference": "The generative interactive model used in the method is called the Coupled Generalized Dynamic Bayesian Network (C-GDBN).",
+      "prediction": "Generative Adversarial Network",
+      "f1": 0.23529411764705882,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 335,
+      "question": "What are some potential applications of ferromagnetic semiconductors?",
+      "reference": "Spin injection into non magnetic semiconductors, or electrical manipulation of carrier induced magnetism in magnetic semiconductors.",
+      "prediction": "electronic devices",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 336,
+      "question": "How many underclassmen are on the NBA Draft Early-Entry List?",
+      "reference": "62.",
+      "prediction": "10",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 337,
+      "question": "When did the London Paving and Lighting Act pass, which mandated the numbering of houses?",
+      "reference": "1766.",
+      "prediction": "1968",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 338,
+      "question": "What is the main topic of the text?",
+      "reference": "The main topic of the text is Iraq's politics and current situation.",
+      "prediction": "The relationship between the two men.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 339,
+      "question": "What is the potential of SNNs in modeling the visual system?",
+      "reference": "SNNs have the potential to better model and explain the functional hierarchy and mechanisms of the visual system.",
+      "prediction": "They can be used to model the visual system.",
+      "f1": 0.3478260869565218,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 340,
+      "question": "What position did Simon English hold in the 2008 general election?",
+      "reference": "He became deputy prime minister and minister of finance.",
+      "prediction": "Labour Party",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 341,
+      "question": "What is the score achieved by the authors for Track-2?",
+      "reference": "85.61%.",
+      "prediction": "100",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 342,
+      "question": "How does the specific-heat ratio affect the average motion of the bubble?",
+      "reference": "The specific-heat ratio affects the average motion of the bubble. The bubbles with smaller specific-heat ratios have slower average motion.",
+      "prediction": "The specific-heat ratio affects the average motion of the bubble by determining the rate at which the bubble expands.",
+      "f1": 0.4666666666666667,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 343,
+      "question": "Where is McPherson County located?",
+      "reference": "McPherson County is located in the U.S. state of Kansas.",
+      "prediction": "Texas",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 344,
+      "question": "What is the scaling form for the alternative order parameter O?",
+      "reference": "O(t, L_{\\parallel}; S_\\Delta) = L_{\\parallel}^{-\\beta/[\\nu(1+\\Delta)]} \\tilde f_O(t/L_{\\parallel}^{z/(1+\\Delta)}; S_\\Delta).",
+      "prediction": "logarithmic",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 345,
+      "question": "How are the relationships between catch per set and fishing behavior variables different for different measures of catch per unit effort (CPUE)?",
+      "reference": "The relationships between catch per set and fishing behavior variables differ when comparing unstandardized CPUE and standardized CPUE.",
+      "prediction": "The catch per unit effort (CPUE) is a measure of the amount of fish caught per unit of time, while the catch per set (CPSE) is a measure of the amount of fish caught per unit of effort.",
+      "f1": 0.16326530612244897,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 346,
+      "question": "What genre did Margaret Way write in?",
+      "reference": "Romance novels and women's fiction.",
+      "prediction": "novella",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 347,
+      "question": "Can someone sell or modify the Agency Spotter Content?",
+      "reference": "No.",
+      "prediction": "Yes",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 348,
+      "question": "What are the datasets used in this community for research?",
+      "reference": "URPC2017, URPC2018, URPC2019, URPC2020_ZJ and URPC2020_DL.",
+      "prediction": "The National Health and Nutrition Examination Survey (NHANES)",
+      "f1": 0.15384615384615383,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 349,
+      "question": "What is the research opportunity that is mentioned?",
+      "reference": "A study on the effects of Brazilian Jiu Jitsu and psychotherapy on people with autism.",
+      "prediction": "The opportunity to study the effects of the new drug on the brain.",
+      "f1": 0.3636363636363637,
+      "em": 0.0,
+      "subset": "multifieldqa_en"
+    },
+    {
+      "index": 350,
+      "question": "Where was the wife of Francis I R\u00e1k\u00f3czi born?",
+      "reference": "Ozalj",
+      "prediction": "Budapest",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 351,
+      "question": "Who is Sobe (Sister Of Saint Anne)'s grandchild?",
+      "reference": "John the Baptist",
+      "prediction": "Sister of Saint Anne",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 352,
+      "question": "Where does the director of film Man At Bath work at?",
+      "reference": "Cahiers du cin\u00e9ma",
+      "prediction": "New York City",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 353,
+      "question": "Do both Beauty And The Bad Man and Wild Child (Film) films have the directors from the same country?",
+      "reference": "no",
+      "prediction": "no",
+      "f1": 1.0,
+      "em": 1.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 354,
+      "question": "What is the date of birth of William Paulet, 3Rd Marquess Of Winchester's father?",
+      "reference": "1510",
+      "prediction": "15 May 1840",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 355,
+      "question": "Who is Edward Watson, Viscount Sondes's paternal grandfather?",
+      "reference": "Edward Watson",
+      "prediction": "Edward Watson, Viscount Sondes",
+      "f1": 0.6666666666666666,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 356,
+      "question": "What is the date of death of Humphrey De Bohun, 7Th Earl Of Hereford's father?",
+      "reference": "16 September 1360",
+      "prediction": "15 May 1510",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 357,
+      "question": "Who is Helmichis's father-in-law?",
+      "reference": "Cunimund",
+      "prediction": "Helmichis's father-in-law is the former President of the United States, George W. Bush.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 358,
+      "question": "Where did Helena Carroll's father study?",
+      "reference": "St Patrick's College",
+      "prediction": "University of California, Berkeley",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 359,
+      "question": "Where does the director of film Wine Of Morning work at?",
+      "reference": "Bob Jones University",
+      "prediction": "The University of California, Los Angeles",
+      "f1": 0.25,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 360,
+      "question": "Which film has the director who was born earlier, The Secret Invasion or The House Of The Seven Hawks?",
+      "reference": "The House Of The Seven Hawks",
+      "prediction": "The Secret Invasion",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 361,
+      "question": "Who is the paternal grandmother of Marie Of Brabant, Queen Of France?",
+      "reference": "Marie of Hohenstaufen",
+      "prediction": "Marie of Brabant",
+      "f1": 0.6666666666666666,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 362,
+      "question": "Who is Renaud Ii, Count Of Soissons's uncle?",
+      "reference": "Guy II, Count of Soissons",
+      "prediction": "Charles Ii, Duke of Bedford",
+      "f1": 0.4000000000000001,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 363,
+      "question": "When did William Le Poer Trench's father die?",
+      "reference": "26 April 1872",
+      "prediction": "1860",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 364,
+      "question": "Which country the director of film Renegade Force is from?",
+      "reference": "America",
+      "prediction": "United States",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 365,
+      "question": "Who is the spouse of the director of film Emergency Wedding?",
+      "reference": "Ona Munson",
+      "prediction": "Linda B. Williams",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 366,
+      "question": "Which film came out earlier, Indradhanura Chhai or The Death Of Black King?",
+      "reference": "The Death Of Black King",
+      "prediction": "The Death Of Black King",
+      "f1": 1.0,
+      "em": 1.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 367,
+      "question": "Do both films The Reincarnation Of Golden Lotus and I'Ll Get By (Film) have the directors from the same country?",
+      "reference": "no",
+      "prediction": "no",
+      "f1": 1.0,
+      "em": 1.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 368,
+      "question": "Are both villages, Rhosgoch and Qaleh-Ye Sahar, located in the same country?",
+      "reference": "no",
+      "prediction": "no",
+      "f1": 1.0,
+      "em": 1.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 369,
+      "question": "Where was the director of film Kanneshwara Rama born?",
+      "reference": "Mysore",
+      "prediction": "Kanneshwara Rama was born in the city of Bangalore, Karnataka, India.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 370,
+      "question": "Where was the place of death of Randi Monsen's father?",
+      "reference": "Kristiania",
+      "prediction": "New York City",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 371,
+      "question": "Where did the performer of song I'Ll Say It graduate from?",
+      "reference": "Lee Strasberg Theatre and Film Institute",
+      "prediction": "University of California, Berkeley",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 372,
+      "question": "Which film has the director who was born first, Hell Up In Harlem or The Soviet Story?",
+      "reference": "Hell Up In Harlem",
+      "prediction": "Hell Up In Harlem",
+      "f1": 1.0,
+      "em": 1.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 373,
+      "question": "Who was born first, Cipriano Castro or Damir Nik\u0161i\u0107?",
+      "reference": "Cipriano Castro",
+      "prediction": "Damir Nik\u0161i\u0107",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 374,
+      "question": "Which film has the director who died first, The Year Of The Rabbit or Monster On The Campus?",
+      "reference": "Monster On The Campus",
+      "prediction": "The Year Of The Rabbit",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 375,
+      "question": "Who is younger, Guy Arvely Dolsin or Altu\u011f \u00c7elikbilek?",
+      "reference": "Altu\u011f \u00c7elikbilek",
+      "prediction": "Guy Arvely Dolsin",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 376,
+      "question": "Which song came out first, Joel The Lump Of Coal or Jugband Blues?",
+      "reference": "Jugband Blues",
+      "prediction": "Joel The Lump Of Coal",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 377,
+      "question": "Are both Open Mobile and Primestar located in the same country?",
+      "reference": "yes",
+      "prediction": "no",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 378,
+      "question": "Who is the paternal grandfather of Baldwin I R\u00e1t\u00f3t?",
+      "reference": "Leustach R\u00e1t\u00f3t",
+      "prediction": "John R\u00e1t\u00f3t",
+      "f1": 0.5,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 379,
+      "question": "What is the place of birth of Ratna Malla's father?",
+      "reference": "Nepal",
+      "prediction": "Bengaluru",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 380,
+      "question": "Who is Archibald Acheson, 4Th Earl Of Gosford's paternal grandfather?",
+      "reference": "Archibald Acheson, 2nd Earl of Gosford",
+      "prediction": "William, 1st Earl of Gosford",
+      "f1": 0.5454545454545454,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 381,
+      "question": "Who is the paternal grandfather of Mark Getty?",
+      "reference": "Jean Paul Getty",
+      "prediction": "John Getty",
+      "f1": 0.4,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 382,
+      "question": "Where did the performer of song Fantasy (George Michael Song) die?",
+      "reference": "Goring-on-Thames, Oxfordshire",
+      "prediction": "December 19, 2007",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 383,
+      "question": "Do director of film Betrayal (1932 Film) and director of film The Godsend (Film) share the same nationality?",
+      "reference": "yes",
+      "prediction": "no",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 384,
+      "question": "Which film whose director was born first, The Abduction Club or Wooden Crosses?",
+      "reference": "Wooden Crosses",
+      "prediction": "The Abduction Club",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 385,
+      "question": "Which film came out earlier, Above Rubies or The Magic Aster?",
+      "reference": "Above Rubies",
+      "prediction": "Above Rubies",
+      "f1": 1.0,
+      "em": 1.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 386,
+      "question": "Which film has the director who is older than the other, Blue Blood And Red or The Longshot? ",
+      "reference": "Blue Blood And Red",
+      "prediction": "Blue Blood And Red",
+      "f1": 1.0,
+      "em": 1.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 387,
+      "question": "What is the place of birth of the director of film Clowning Around?",
+      "reference": "Castlemaine, Victoria, Australia",
+      "prediction": "New York City",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 388,
+      "question": "Who was born later, Paul De Scherff or Lyudmyla Olyanovska?",
+      "reference": "Lyudmyla Olyanovska",
+      "prediction": "Lyudmyla Olyanovska",
+      "f1": 1.0,
+      "em": 1.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 389,
+      "question": "Where was the place of death of Kamures Kad\u0131n's husband?",
+      "reference": "Constantinople",
+      "prediction": "Kamures Kad\u0131n's husband was buried in the village of Karamanlar.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 390,
+      "question": "What is the place of birth of Bernard (Son Of Charles The Fat)'s father?",
+      "reference": "East Francia",
+      "prediction": "England",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 391,
+      "question": "Which film has the director who died first, Tex And The Lord Of The Deep or Henry Goes Arizona?",
+      "reference": "Henry Goes Arizona",
+      "prediction": "Tex And The Lord Of The Deep",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 392,
+      "question": "Which country the performer of song I Believe In Your Sweet Love is from?",
+      "reference": "United Kingdom",
+      "prediction": "United States",
+      "f1": 0.5,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 393,
+      "question": "Which film whose producer was born first, All-American Co-Ed or Lagu Kenangan?",
+      "reference": "All-American Co-Ed",
+      "prediction": "All-American Co-Ed",
+      "f1": 1.0,
+      "em": 1.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 394,
+      "question": "What is the place of birth of the director of film A Chrysanthemum Bursts In Cincoesquinas?",
+      "reference": "Buenos Aires",
+      "prediction": "Buenos Aires",
+      "f1": 1.0,
+      "em": 1.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 395,
+      "question": "Who is the mother-in-law of Louise Of Mecklenburg-G\u00fcstrow?",
+      "reference": "Charlotte Amalie of Hesse-Kassel",
+      "prediction": "Ludwig von Staden",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 396,
+      "question": "Where was the place of death of Agnes Of Hohenstaufen's husband?",
+      "reference": "Brunswick",
+      "prediction": "Hohenstaufen Castle",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 397,
+      "question": "Who is Marcus Annius Libo's aunt?",
+      "reference": "Vibia Sabina",
+      "prediction": "Linda Libo",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 398,
+      "question": "Which film was released more recently, Bajo Otro Sol or Riding The California Trail?",
+      "reference": "Bajo Otro Sol",
+      "prediction": "Riding The California Trail",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 399,
+      "question": "Who is the mother of the director of film Dalida (2017 Film)?",
+      "reference": "Marie Lafor\u00eat",
+      "prediction": "Sofia Coppola",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 400,
+      "question": "Who is the spouse of the director of film Streets Of Blood?",
+      "reference": "Sandra Nelson",
+      "prediction": "Linda Hamilton",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 401,
+      "question": "When is Henrietta Maria Of Brandenburg-Schwedt's father's birthday?",
+      "reference": "May 19, 1669",
+      "prediction": "14 March 1500",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 402,
+      "question": "Where was the place of death of Sancha Of Castile, Queen Of Navarre's mother?",
+      "reference": "Palencia",
+      "prediction": "Castile",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 403,
+      "question": "Which film was released more recently, Dance With A Stranger or Miley Naa Miley Hum?",
+      "reference": "Miley Naa Miley Hum",
+      "prediction": "Miley Naa Miley Hum",
+      "f1": 1.0,
+      "em": 1.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 404,
+      "question": "Which film has the director who is older, Space Probe Taurus or Tom Mix In Arabia?",
+      "reference": "Tom Mix In Arabia",
+      "prediction": "Space Probe Taurus",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 405,
+      "question": "Which film has the director died later, Seven In The Sun or Daughter Of The Jungle?",
+      "reference": "Seven In The Sun",
+      "prediction": "Seven In The Sun",
+      "f1": 1.0,
+      "em": 1.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 406,
+      "question": "Which film was released first, Vacations In Majorca or Dr. Socrates?",
+      "reference": "Dr. Socrates",
+      "prediction": "Dr. Socrates",
+      "f1": 1.0,
+      "em": 1.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 407,
+      "question": "Which film has the director born later, Woman In The Moon or Changeland?",
+      "reference": "Changeland",
+      "prediction": "Changeland",
+      "f1": 1.0,
+      "em": 1.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 408,
+      "question": "Who is younger, Peter Rosegger or Ruel Redinger?",
+      "reference": "Ruel Redinger",
+      "prediction": "Ruel Redinger",
+      "f1": 1.0,
+      "em": 1.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 409,
+      "question": "Who is Pyotr Karatygin's sibling-in-law?",
+      "reference": "Alexandra Kolosova",
+      "prediction": "Svetlana Karatygin",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 410,
+      "question": "Who is the spouse of the performer of song This Time (Waylon Jennings Song)?",
+      "reference": "Jessi Colter",
+      "prediction": "Waylon Jennings",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 411,
+      "question": "Are Twin Cairns Island and Nova Zembla Island located in the same country?",
+      "reference": "yes",
+      "prediction": "no",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 412,
+      "question": "Who died first, Erich Haenisch or William Pooley?",
+      "reference": "William Pooley",
+      "prediction": "William Pooley",
+      "f1": 1.0,
+      "em": 1.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 413,
+      "question": "What nationality is the performer of song You Can?",
+      "reference": "Sweden",
+      "prediction": "American",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 414,
+      "question": "Do Nick Varner and Carl Duser share the same nationality?",
+      "reference": "yes",
+      "prediction": "no",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 415,
+      "question": "Which film has the director who died earlier, Melody Of The World or Ladies Love Danger?",
+      "reference": "Melody Of The World",
+      "prediction": "Ladies Love Danger",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 416,
+      "question": "Where was the place of death of the composer of film Miracle Of Marcelino?",
+      "reference": "Madrid",
+      "prediction": "Santiago, Chile",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 417,
+      "question": "Who is the mother of the director of film Atomised (Film)?",
+      "reference": "Gisela Elsner",
+      "prediction": "Linda Wachowski",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 418,
+      "question": "Which film has the director who died later, The Great Man'S Lady or La Belle Am\u00e9ricaine?",
+      "reference": "La Belle Am\u00e9ricaine",
+      "prediction": "La Belle Am\u00e9ricaine",
+      "f1": 1.0,
+      "em": 1.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 419,
+      "question": "What is the place of birth of the director of film Sweepstakes (Film)?",
+      "reference": "Oklahoma City, Oklahoma",
+      "prediction": "New York City",
+      "f1": 0.3333333333333333,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 420,
+      "question": "Where was the place of death of Shahnawaz Bhutto's mother?",
+      "reference": "Dubai",
+      "prediction": "Kathmandu",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 421,
+      "question": "Where was the performer of song \u00c9g\u00e9rie (Song) born?",
+      "reference": "La Trinit\u00e9",
+      "prediction": "France",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 422,
+      "question": "Who is the father-in-law of Duke William Of Mecklenburg-Schwerin?",
+      "reference": "Prince Albert of Prussia",
+      "prediction": "William of Mecklenburg-Schwerin",
+      "f1": 0.28571428571428575,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 423,
+      "question": "Are Gut (Cri\u0219ul Alb) and Gepi\u0219 both located in the same country?",
+      "reference": "yes",
+      "prediction": "no",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 424,
+      "question": "Where was the place of death of Anne Devereux's husband?",
+      "reference": "Banbury",
+      "prediction": "Bath",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 425,
+      "question": "Who is Sir William Gore, 3Rd Baronet's paternal grandfather?",
+      "reference": "Sir Paul Gore, 1st Baronet",
+      "prediction": "William Gore, 3rd Baronet",
+      "f1": 0.4444444444444445,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 426,
+      "question": "Which country Nizar Al-Mustafa's father is from?",
+      "reference": "Fatimid caliphate",
+      "prediction": "Egypt",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 427,
+      "question": "Where was the wife of Lou Breslow born?",
+      "reference": "Dayton, Ohio",
+      "prediction": "New York City",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 428,
+      "question": "Who is the spouse of the director of film Ann Carver'S Profession?",
+      "reference": "Ona Munson",
+      "prediction": "Linda Carver",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 429,
+      "question": "Which film came out earlier, The Drover'S Sweetheart or Pigsty (Film)?",
+      "reference": "The Drover'S Sweetheart",
+      "prediction": "The Drover'S Sweetheart",
+      "f1": 1.0,
+      "em": 1.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 430,
+      "question": "What is the place of birth of the director of film Bhagirathi (Film)?",
+      "reference": "Tumkur",
+      "prediction": "Kolkata",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 431,
+      "question": "Which film came out earlier, Closely Watched Trains or Det Sande Ansigt?",
+      "reference": "Det Sande Ansigt",
+      "prediction": "Closely Watched Trains",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 432,
+      "question": "Which film has the director who died earlier, Il Gaucho or Bomgay?",
+      "reference": "Bomgay",
+      "prediction": "Il Gaucho",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 433,
+      "question": "Where was the place of death of Maria (Wife Of Boris I Of Bulgaria)'s husband?",
+      "reference": "Preslav",
+      "prediction": "Bulgaria",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 434,
+      "question": "Which film came out first, The Pyrammmid or Revolt Of The Praetorians?",
+      "reference": "Revolt Of The Praetorians",
+      "prediction": "The Pyrammmid",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 435,
+      "question": "Are both directors of films La Morte Vivante and Stranger On Horseback from the same country?",
+      "reference": "yes",
+      "prediction": "no",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 436,
+      "question": "What is the cause of death of Constantia Eriksdotter's father?",
+      "reference": "poisoning",
+      "prediction": "heart attack",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 437,
+      "question": "What nationality is the director of film Postmortem (1998 Film)?",
+      "reference": "America",
+      "prediction": "American",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 438,
+      "question": "Which country Ke\u014dp\u016bolani's husband is from?",
+      "reference": "Kingdom of Hawaii",
+      "prediction": "New Zealand",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 439,
+      "question": "Which film came out earlier, X-Paroni or Mi Novia Est\u00e1 De Madre?",
+      "reference": "X-Paroni",
+      "prediction": "X-Paroni",
+      "f1": 1.0,
+      "em": 1.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 440,
+      "question": "Which film was released earlier, August Underground'S Penance or Vasantha Raagam?",
+      "reference": "Vasantha Raagam",
+      "prediction": "August Underground'S Penance",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 441,
+      "question": "Who is the father-in-law of Hong Ra-Hee?",
+      "reference": "Lee Byung-chul",
+      "prediction": "Choi Soo-hyun",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 442,
+      "question": "Who is Isabella Of Bourbon's paternal grandfather?",
+      "reference": "John I, Duke of Bourbon",
+      "prediction": "Louis XIV",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 443,
+      "question": "What is the date of death of Duleep Singh's father?",
+      "reference": "27 June 1839",
+      "prediction": "1947",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 444,
+      "question": "What is the place of birth of the director of film Gunsmoke (Film)?",
+      "reference": "Gura Humorului",
+      "prediction": "New York City",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 445,
+      "question": "Who is the spouse of the performer of song Et Moi, Et Moi, Et Moi?",
+      "reference": "Fran\u00e7oise Hardy",
+      "prediction": "Sylvie Vartan",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 446,
+      "question": "Who lived longer, Charles Wheatstone or Jean-Claude Lauzon?",
+      "reference": "Charles Wheatstone",
+      "prediction": "Charles Wheatstone",
+      "f1": 1.0,
+      "em": 1.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 447,
+      "question": "Where was the place of death of Thomas E. Noell's father?",
+      "reference": "Washington",
+      "prediction": "New York City",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 448,
+      "question": "Which film has the director died first, Our Agent Tiger or London Melody?",
+      "reference": "London Melody",
+      "prediction": "London Melody",
+      "f1": 1.0,
+      "em": 1.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 449,
+      "question": "Who is the paternal grandfather of Diego Fern\u00e1ndez De Oviedo?",
+      "reference": "Fla\u00edn Mu\u00f1oz",
+      "prediction": "Francisco de Oviedo",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 450,
+      "question": "Who is the child of the director of film The Trouble With Cali?",
+      "reference": "Mira Sorvino",
+      "prediction": "Linda B. B.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 451,
+      "question": "Are Ding Yaping and Johann Christian Gustav Lucae of the same nationality?",
+      "reference": "yes",
+      "prediction": "no",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 452,
+      "question": "Which country Dorothea Of Denmark, Duchess Of Mecklenburg's father is from?",
+      "reference": "Norway",
+      "prediction": "Germany",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 453,
+      "question": "What is the cause of death of Heonjong Of Goryeo's father?",
+      "reference": "illness",
+      "prediction": "diphtheria",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 454,
+      "question": "Where did Mary Of Woodstock's mother die?",
+      "reference": "Harby",
+      "prediction": "in a hospital",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 455,
+      "question": "Which award the director of film Tiramisu (2002 Film) earned?",
+      "reference": "Hong Kong Film Award for Best Director",
+      "prediction": "Best Director",
+      "f1": 0.4444444444444445,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 456,
+      "question": "What is the date of death of the director of film Nallavan Vazhvan?",
+      "reference": "3 September 1992",
+      "prediction": "1970-01-01",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 457,
+      "question": "Who died first, Frederick Cleveland Morgan or Nathaniel Mclenaghan?",
+      "reference": "Nathaniel Mclenaghan",
+      "prediction": "Frederick Cleveland Morgan",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 458,
+      "question": "Where did the director of film Balls Out (2014 Film) graduate from?",
+      "reference": "Tisch",
+      "prediction": "University of California, Berkeley",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 459,
+      "question": "Which film whose director is younger, Cuchillos De Fuego or A Woman Has Killed?",
+      "reference": "Cuchillos De Fuego",
+      "prediction": "A Woman Has Killed",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 460,
+      "question": "Which film was released earlier, Moment Of Danger or The Ballad Of Josie?",
+      "reference": "Moment Of Danger",
+      "prediction": "The Ballad Of Josie",
+      "f1": 0.3333333333333333,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 461,
+      "question": "Which magazine was established first, Rock Street Journal or De As?",
+      "reference": "De As",
+      "prediction": "Rock Street Journal",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 462,
+      "question": "Which film has the director who died first, The Piper'S Price or The Blonde From Singapore?",
+      "reference": "The Piper'S Price",
+      "prediction": "The Blonde From Singapore",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 463,
+      "question": "Are H. H. Hunnewell and Bob Flanigan (Singer) of the same nationality?",
+      "reference": "yes",
+      "prediction": "no",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 464,
+      "question": "When was Antoine Philippe, Duke Of Montpensier's mother born?",
+      "reference": "13 March 1753",
+      "prediction": "1740",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 465,
+      "question": "Which film has the director who died later, True To The Navy or No Trees In The Street?",
+      "reference": "No Trees In The Street",
+      "prediction": "No Trees In The Street",
+      "f1": 1.0,
+      "em": 1.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 466,
+      "question": "What is the place of birth of the director of film Ninamaninja Kalpadukal?",
+      "reference": "Methala",
+      "prediction": "Kerala",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 467,
+      "question": "Which film came out earlier, Alkohol or Night Of Dark Shadows?",
+      "reference": "Alkohol",
+      "prediction": "Alkohol",
+      "f1": 1.0,
+      "em": 1.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 468,
+      "question": "Which film whose director is younger, Many Tanks Mr. Atkins or Do Musafir?",
+      "reference": "Do Musafir",
+      "prediction": "Do Musafir",
+      "f1": 1.0,
+      "em": 1.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 469,
+      "question": "Are Revolt In The Big House and The Fugitive (1914 Film) from the same country?",
+      "reference": "no",
+      "prediction": "no",
+      "f1": 1.0,
+      "em": 1.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 470,
+      "question": "Where was the composer of film Consenting Adults (1992 Film) born?",
+      "reference": "New York",
+      "prediction": "New York City",
+      "f1": 0.8,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 471,
+      "question": "Which film has the director who died earlier, Tiger In The Smoke or Contragolpe?",
+      "reference": "Contragolpe",
+      "prediction": "Tiger In The Smoke",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 472,
+      "question": "Where was the place of death of the director of film Jail Yatra?",
+      "reference": "Mumbai",
+      "prediction": "Kolkata",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 473,
+      "question": "Which film came out first, F The Prom or The Comedians Of Comedy?",
+      "reference": "The Comedians Of Comedy",
+      "prediction": "The Comedians Of Comedy",
+      "f1": 1.0,
+      "em": 1.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 474,
+      "question": "Which film has the director who was born first, Tombstone Rashomon or Waiting For The Clouds?",
+      "reference": "Tombstone Rashomon",
+      "prediction": "Tombstone Rashomon",
+      "f1": 1.0,
+      "em": 1.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 475,
+      "question": "Which film has the director who was born earlier, Dhuen Ki Lakeer or Bomma Borusa?",
+      "reference": "Dhuen Ki Lakeer",
+      "prediction": "Bomma Borusa",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 476,
+      "question": "Which film has the director who was born first, Perd\u00f3n, Viejita or Smokey And The Bandit?",
+      "reference": "Perd\u00f3n, Viejita",
+      "prediction": "Smokey And The Bandit",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 477,
+      "question": "Where did the director of film American Gothic (2007 Film) graduate from?",
+      "reference": "University of Wisconsin",
+      "prediction": "University of California, Berkeley",
+      "f1": 0.5714285714285715,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 478,
+      "question": "Was Dudley Russell or Juan Ren\u00e9 Serrano born first?",
+      "reference": "Dudley Russell",
+      "prediction": "Dudley Russell",
+      "f1": 1.0,
+      "em": 1.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 479,
+      "question": "Who was born first, Vytautas Strai\u017eys or Mirjam Polkunen?",
+      "reference": "Mirjam Polkunen",
+      "prediction": "Vytautas Strai\u017eys",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 480,
+      "question": "Where did Grand Duchess Elena Vladimirovna Of Russia's father die?",
+      "reference": "Saint Petersburg",
+      "prediction": "in the 19th century",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 481,
+      "question": "Where was the director of film The Dinner (2013 Film) born?",
+      "reference": "Eindhoven",
+      "prediction": "New York City",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 482,
+      "question": "Which magazine was established first, Women'S Suffrage Journal or Mostar (Magazine)?",
+      "reference": "Women'S Suffrage Journal",
+      "prediction": "Women's Suffrage Journal",
+      "f1": 1.0,
+      "em": 1.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 483,
+      "question": "What is the place of birth of Carrie Watson Fleming's husband?",
+      "reference": "Fairmont, West Virginia",
+      "prediction": "New York City",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 484,
+      "question": "Which film has the director who died earlier, Mayor Muthanna or The Market Of Souls?",
+      "reference": "The Market Of Souls",
+      "prediction": "The Market Of Souls",
+      "f1": 1.0,
+      "em": 1.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 485,
+      "question": "Do both films, The Glass Castle (1950 Film) and The Ferret (Film), have the directors who are from the same country?",
+      "reference": "yes",
+      "prediction": "no",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 486,
+      "question": "Where was the father of Muhammad Al-Nasir born?",
+      "reference": "Morocco",
+      "prediction": "Algeria",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 487,
+      "question": "Where was the place of death of Enheduanna's father?",
+      "reference": "Akkadian empire",
+      "prediction": "in the desert",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 488,
+      "question": "Which film whose director was born first, Solemn Promise or Tarzan The Magnificent?",
+      "reference": "Tarzan The Magnificent",
+      "prediction": "Solemn Promise",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 489,
+      "question": "Which film has the director who was born later, The Man Is Armed or Wolf Warrior?",
+      "reference": "Wolf Warrior",
+      "prediction": "Wolf Warrior",
+      "f1": 1.0,
+      "em": 1.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 490,
+      "question": "Who is the paternal grandfather of Tr\u1ecbnh Doanh?",
+      "reference": "Tr\u1ecbnh B\u00ednh",
+      "prediction": "Nguy\u1ec5n V\u0103n Trinh",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 491,
+      "question": "Where was the director of film Hellcats Of The Navy born?",
+      "reference": "Gura Humorului",
+      "prediction": "New York City",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 492,
+      "question": "Where was the performer of song Feelin' Myself (Nipsey Hussle Song) born?",
+      "reference": "Crenshaw",
+      "prediction": "New York City",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 493,
+      "question": "Which film whose director is younger, Winter Sleepers or Poveri Milionari?",
+      "reference": "Winter Sleepers",
+      "prediction": "Winter Sleepers",
+      "f1": 1.0,
+      "em": 1.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 494,
+      "question": "Who is the paternal grandfather of Bruno Ii Von Berg?",
+      "reference": "Adolf II of Berg",
+      "prediction": "Hermann von Berg",
+      "f1": 0.28571428571428575,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 495,
+      "question": "Are The Other Half (2016 Film) and Spy Kids 2: The Island Of Lost Dreams from the same country?",
+      "reference": "no",
+      "prediction": "no",
+      "f1": 1.0,
+      "em": 1.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 496,
+      "question": "Where was the director of film 00 Schneider \u2013 Jagd Auf Nihil Baxter born?",
+      "reference": "M\u00fclheim an der Ruhr",
+      "prediction": "Berlin",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 497,
+      "question": "Which film came out first, Una Prostituta Al Servizio Del Pubblico E In Regola Con Le Leggi Dello Stato or The Bag Man?",
+      "reference": "Una Prostituta Al Servizio Del Pubblico E In Regola Con Le Leggi Dello Stato",
+      "prediction": "The Bag Man",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 498,
+      "question": "Are the movies The Hatton Garden Job and Carry On Cleo, from the same country?",
+      "reference": "yes",
+      "prediction": "no",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 499,
+      "question": "Who is the paternal grandfather of Dibyasambandh?",
+      "reference": "Mongkut",
+      "prediction": "Rajendra Chandra Chatterjee",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 500,
+      "question": "Who is Charles Willoughby, 10Th Baron Willoughby Of Parham's paternal grandmother?",
+      "reference": "Lady Frances Manners",
+      "prediction": "Elizabeth",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 501,
+      "question": "Where does the director of film L'Arbre, Le Maire Et La M\u00e9diath\u00e8que work at?",
+      "reference": "Cahiers du cin\u00e9ma",
+      "prediction": "Paris",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 502,
+      "question": "Where was the director of film Eisenstein In Guanajuato born?",
+      "reference": "Newport, Wales",
+      "prediction": "Mexico",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 503,
+      "question": "What is the place of birth of Sextus Barbour's father?",
+      "reference": "Gordonsville, Virginia",
+      "prediction": "London",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 504,
+      "question": "What is the place of birth of the performer of song Ruleta (Inna Song)?",
+      "reference": "Mangalia",
+      "prediction": "Bulgaria",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 505,
+      "question": "Who is the father of the director of film A No-Hit No-Run Summer?",
+      "reference": "F\u00e9lix Leclerc",
+      "prediction": "John Ford",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 506,
+      "question": "Who is Henri Ii, Duke Of Nemours's paternal grandfather?",
+      "reference": "Jacques",
+      "prediction": "Louis Philippe, Duke of Orleans",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 507,
+      "question": "Who is Gisela Of Hungary's father-in-law?",
+      "reference": "G\u00e9za",
+      "prediction": "Gisela of Hungary's father-in-law was the Duke of Burgundy.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 508,
+      "question": "Who is the paternal grandmother of King Kang Of Zhou?",
+      "reference": "Yi Jiang",
+      "prediction": "Ling",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 509,
+      "question": "What is the date of death of Maria Isabel De Alc\u00e2ntara, Countess Of Igua\u00e7u's mother?",
+      "reference": "November 3, 1867",
+      "prediction": "18 November 1860",
+      "f1": 0.3333333333333333,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 510,
+      "question": "Who is the spouse of the director of film Rodney Steps In?",
+      "reference": "Ivy Duke",
+      "prediction": "Linda Davis",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 511,
+      "question": "When did Frances Vane, Marchioness Of Londonderry's father die?",
+      "reference": "1 August 1813",
+      "prediction": "1710",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 512,
+      "question": "Which film has the director who is older than the other, Season Of Strangers or The Yellow Teddy Bears? ",
+      "reference": "Season Of Strangers",
+      "prediction": "Season Of Strangers",
+      "f1": 1.0,
+      "em": 1.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 513,
+      "question": "Were Jake Eisenhart and Michael T. Ullman of the same nationality?",
+      "reference": "yes",
+      "prediction": "no",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 514,
+      "question": "Who was born first, Antoine Casavant or Abdul Ali Lalu?",
+      "reference": "Antoine Casavant",
+      "prediction": "Abdul Ali Lalu",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 515,
+      "question": "Where did Rameshwari Nehru's husband graduate from?",
+      "reference": "Oxford",
+      "prediction": "University of Delhi",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 516,
+      "question": "Who is the paternal grandfather of Sir John Hamilton-Dalrymple, 5Th Baronet?",
+      "reference": "Sir Hew Dalrymple, 2nd Baronet",
+      "prediction": "Sir John Hamilton-Dalrymple, 5th Baronet",
+      "f1": 0.4000000000000001,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 517,
+      "question": "Which film has the director who was born earlier, Khud-Daar or Murderer In The Fog?",
+      "reference": "Murderer In The Fog",
+      "prediction": "Murderer In The Fog",
+      "f1": 1.0,
+      "em": 1.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 518,
+      "question": "Who is the spouse of the director of film Soldier (1998 American Film)?",
+      "reference": "Milla",
+      "prediction": "Linda Hamilton",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 519,
+      "question": "Where did Catherine Of Taranto, Countess Of Copertino's mother die?",
+      "reference": "Lecce",
+      "prediction": "in the 16th century",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 520,
+      "question": "Which award the director of film Lady Magdalene'S got?",
+      "reference": "Prometheus Award",
+      "prediction": "Golden Globe Award",
+      "f1": 0.4,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 521,
+      "question": "What nationality is Princess Charlotte Of Saxe-Meiningen's husband?",
+      "reference": "Duchy of Saxe-Gotha-Altenburg",
+      "prediction": "German",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 522,
+      "question": "Which film has the director who was born first, The Longshots or Station For Two?",
+      "reference": "Station For Two",
+      "prediction": "The Longshots",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 523,
+      "question": "What is the place of birth of Aleksey Greig's father?",
+      "reference": "Inverkeithing",
+      "prediction": "Russia",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 524,
+      "question": "When did Thomas Of Galloway (Bastard)'s father die?",
+      "reference": "1234",
+      "prediction": "1510",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 525,
+      "question": "When did Robert Bertie, 3Rd Earl Of Lindsey's father die?",
+      "reference": "25 July 1666",
+      "prediction": "1510",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 526,
+      "question": "Which film has the director born later, The Wind'S Fierce or Special Delivery (1927 Film)?",
+      "reference": "The Wind'S Fierce",
+      "prediction": "The Wind'S Fierce",
+      "f1": 1.0,
+      "em": 1.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 527,
+      "question": "Why did the director of film Port Of Seven Seas die?",
+      "reference": "drowning",
+      "prediction": "he was killed in a car accident",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 528,
+      "question": "What is the place of birth of Abdulaziz Nasser Al Shamsi's wife?",
+      "reference": "Abu Dhabi",
+      "prediction": "Algeria",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 529,
+      "question": "What is the place of birth of Frank Wartenberg's wife?",
+      "reference": "Prenzlau",
+      "prediction": "New York City",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 530,
+      "question": "Where was the director of film Edges Of The Lord born?",
+      "reference": "Pozna\u0144",
+      "prediction": "New York City",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 531,
+      "question": "Where was the father of Teobaldo Ii Ordelaffi born?",
+      "reference": "Italy",
+      "prediction": "Buenos Aires, Argentina",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 532,
+      "question": "Where was the husband of Maude Smith born?",
+      "reference": "Toronto, Ontario",
+      "prediction": "London, England",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 533,
+      "question": "Which film was released earlier, Forbidden Daughters or The Third Kiss?",
+      "reference": "Forbidden Daughters",
+      "prediction": "Forbidden Daughters",
+      "f1": 1.0,
+      "em": 1.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 534,
+      "question": "Does Leslie Pietrzyk have the same nationality as Marianne Wiggins?",
+      "reference": "yes",
+      "prediction": "no",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 535,
+      "question": "Who was born first, Bogdan \u021a\u0103ru\u0219 or Robert Wulnikowski?",
+      "reference": "Bogdan \u021a\u0103ru\u0219",
+      "prediction": "Robert Wulnikowski",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 536,
+      "question": "Which film has the director who died first, Folgore Division or Sandflow?",
+      "reference": "Sandflow",
+      "prediction": "Folgore Division",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 537,
+      "question": "Which film has the director born later, From Corleone To Brooklyn or Durango Valley Raiders?",
+      "reference": "From Corleone To Brooklyn",
+      "prediction": "Durango Valley Raiders",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 538,
+      "question": "Are both Howard Lake (British Columbia) and North Buck Lake (Alberta) located in the same country?",
+      "reference": "yes",
+      "prediction": "no",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 539,
+      "question": "Where was the place of death of the composer of song Gretchen Am Spinnrade?",
+      "reference": "Vienna",
+      "prediction": "Hamburg",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 540,
+      "question": "Who was born later, Hugh Evelyn Wortham or Johnny Ekstr\u00f6m?",
+      "reference": "Johnny Ekstr\u00f6m",
+      "prediction": "Johnny Ekstr\u00f6m",
+      "f1": 1.0,
+      "em": 1.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 541,
+      "question": "Are both mountains, Yana Urqu (Q'Umirqucha) and Puka Rumi, located in the same country?",
+      "reference": "yes",
+      "prediction": "no",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 542,
+      "question": "What nationality is Elizabeth Of Rhuddlan's father?",
+      "reference": "England",
+      "prediction": "Irish",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 543,
+      "question": "What is the cause of death of director of film I Will, I Will... For Now?",
+      "reference": "Parkinson",
+      "prediction": "heart failure",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 544,
+      "question": "Who is Maurice De Berkeley, 4Th Baron Berkeley's maternal grandfather?",
+      "reference": "Roger Mortimer, 1st Earl of March",
+      "prediction": "William de Berkeley",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 545,
+      "question": "Who died first, Albertus Seba or Ali Dinar?",
+      "reference": "Albertus Seba",
+      "prediction": "Albertus Seba",
+      "f1": 1.0,
+      "em": 1.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 546,
+      "question": "Who is the maternal grandfather of Marie Louise, Duchess Of Parma?",
+      "reference": "Ferdinand I of the Two Sicilies",
+      "prediction": "Marie Louise, Duchess of Parma",
+      "f1": 0.20000000000000004,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 547,
+      "question": "Which film was released earlier, Prince Of Arcadia or Italia-Germania 4-3?",
+      "reference": "Prince Of Arcadia",
+      "prediction": "Prince Of Arcadia",
+      "f1": 1.0,
+      "em": 1.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 548,
+      "question": "Where was the director of film Love At First Sight (1985 Film) born?",
+      "reference": "Milan",
+      "prediction": "New York City",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    },
+    {
+      "index": 549,
+      "question": "Where did the director of film Nanon (1938 Film) die?",
+      "reference": "K\u00f6ln",
+      "prediction": "1941",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "2wikimqa"
+    }
+  ]
+}

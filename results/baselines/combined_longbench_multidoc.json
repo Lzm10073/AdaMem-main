@@ -1,0 +1,17 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B",
+  "benchmark": "longbench_multidoc",
+  "baselines": [
+    {
+      "baseline": "full_context",
+      "benchmark": "longbench_multidoc",
+      "n_samples": 500,
+      "metrics": {
+        "f1": 0.03604787579768653,
+        "em": 0.006,
+        "n": 500.0
+      },
+      "elapsed_seconds": 2542.5
+    }
+  ]
+}

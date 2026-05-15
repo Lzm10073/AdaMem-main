@@ -1,0 +1,3612 @@
+{
+  "benchmark": "longbench_singledoc",
+  "n_samples": 400,
+  "metrics": {
+    "f1": 0.11091454118411756,
+    "em": 0.035,
+    "n": 400.0
+  },
+  "elapsed_seconds": 97.8,
+  "per_sample": [
+    {
+      "index": 0,
+      "question": "What is Saltram's living situation?",
+      "reference": "He is a guest in the home of the Mulvilles.",
+      "prediction": "He lives in a house with a large garden.",
+      "f1": 0.2857142857142857,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 1,
+      "question": "Why does Ann not return Mary's feelings of affection?",
+      "reference": "Because she is in unrequited love with someone else",
+      "prediction": "She is a woman.",
+      "f1": 0.3333333333333333,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 2,
+      "question": "Where does the witch live?",
+      "reference": "The Atlas Mountains",
+      "prediction": "In a castle",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 3,
+      "question": "What was the purpose of Crito's visit?",
+      "reference": "To smuggle Socrates out of prison and into a life of exile.",
+      "prediction": "To convince the Athenians to end the war.",
+      "f1": 0.11764705882352942,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 4,
+      "question": "Why didn't Baron Henry just kill Otto instead of cutting his hand off?",
+      "reference": "Otto was so young.",
+      "prediction": "Because Otto was a good man.",
+      "f1": 0.4444444444444445,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 5,
+      "question": "How long had Mortimer Trefinnis' sister been dead when the doctor examined the body?",
+      "reference": "Six hours.",
+      "prediction": "Two years.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 6,
+      "question": "With whom does the entertainers' manager have an affair?",
+      "reference": "Lisa, the blacksmith's wife.",
+      "prediction": "Jennys mother.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 7,
+      "question": "Who is the first person that falls under Vigo's spell?",
+      "reference": "Dr. Janosz Poha",
+      "prediction": "Benny",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 8,
+      "question": "What nationality is Ruth Anvoy?",
+      "reference": "She is an American.",
+      "prediction": "English",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 9,
+      "question": "Who did the Witch want to have reveal their own lies?",
+      "reference": "The scribe.",
+      "prediction": "The King",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 10,
+      "question": "Why do the bosses of Wilma's gang believe that Anthony Rogers will be useful to them in the current conflict?",
+      "reference": "Because he fought in the first world war.",
+      "prediction": "Because he is a good man.",
+      "f1": 0.3333333333333333,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 11,
+      "question": "Which descriptions of the future world does Soames provide upon his return?",
+      "reference": "ones that are vague",
+      "prediction": "A world of light and beauty",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 12,
+      "question": "How long after Madame de Merret dies before people are allowed inter manor?",
+      "reference": "50 years",
+      "prediction": "Two years",
+      "f1": 0.5,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 13,
+      "question": "Who doe the Vervelle couple believe Grassou is the perfect match for?",
+      "reference": "Their daughter, Virgine. ",
+      "prediction": "The Vervelle couple believe Grassou is the perfect match for the painter.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 14,
+      "question": "Who does Vervelle want his daughter to marry?",
+      "reference": "Grassou",
+      "prediction": "A young man named Pierre",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 15,
+      "question": "How does the slime get into Dana's apartment?",
+      "reference": "The slime gets into Dana's apartment from the bathtub.",
+      "prediction": "It is a trap.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 16,
+      "question": "What does Elder Childers argue?",
+      "reference": "That a mule bone is very powerful and can be a weapon.",
+      "prediction": "That the children are not worthy of being fed.",
+      "f1": 0.11111111111111112,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 17,
+      "question": "Why do the bosses of Wilma's gang believe that Anthony Rogers will be useful to them in the current conflict?",
+      "reference": "Anthony Rogers has previous wartime and combatant experience.",
+      "prediction": "Because he is a good man.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 18,
+      "question": "What does Reiko see in the photograph that her ex-husband takes of her after she has seen the tape?",
+      "reference": "Her face is blurry",
+      "prediction": "A picture of her with a baby.",
+      "f1": 0.22222222222222224,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 19,
+      "question": "How many ethical arguments does Socrates propose?",
+      "reference": "Two",
+      "prediction": "Two",
+      "f1": 1.0,
+      "em": 1.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 20,
+      "question": "Why was Mortimer Trefinnis once estranged from his siblings?",
+      "reference": "because of the division of proceeds from selling the family business.",
+      "prediction": "He was a child prodigy.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 21,
+      "question": "What year is it when Anthony Rogers finally disembarks from the coal mine?",
+      "reference": "2419.",
+      "prediction": "1939",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 22,
+      "question": "Why did Bill run to Texas?",
+      "reference": "he murdered someone",
+      "prediction": "He was afraid of the rain.",
+      "f1": 0.25,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 23,
+      "question": "Who does Socrates compare going against the law to?",
+      "reference": "Your parents",
+      "prediction": "The people of Athens",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 24,
+      "question": "What relation to Ruth Anvoy is Lady Coxon?",
+      "reference": "Lady Coxon is Ruth's aunt.",
+      "prediction": "She is a sister.",
+      "f1": 0.25,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 25,
+      "question": "What is Reiko's job?",
+      "reference": "Reiko is a reporter.",
+      "prediction": "A cashier at a supermarket",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 26,
+      "question": "Why does Socrates ultimately decide it is unjust to escape?",
+      "reference": "Because it violates his belief in the  laws of society.",
+      "prediction": "Because he is a philosopher.",
+      "f1": 0.15384615384615383,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 27,
+      "question": "How is Drexl killed?",
+      "reference": "he is shot",
+      "prediction": "He is shot by a bullet.",
+      "f1": 0.7499999999999999,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 28,
+      "question": "What did Anvoy do with the letter once she received it?",
+      "reference": "She declined to read it.",
+      "prediction": "She sent it to her husband.",
+      "f1": 0.5454545454545454,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 29,
+      "question": "What was the description of the teens faces when they died?",
+      "reference": "Twisted in fear",
+      "prediction": "They were dead.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 30,
+      "question": "Why does Soames get upset with Beerbohm?",
+      "reference": "Beerbohm wrote a fictional story about Soames.",
+      "prediction": "Beerbohm is a poor man.",
+      "f1": 0.2,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 31,
+      "question": "How many days do viewers of the tape have to live after they watch it?",
+      "reference": "Seven days",
+      "prediction": "10 days",
+      "f1": 0.5,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 32,
+      "question": "Who does not see death in the end?",
+      "reference": "all but Jof and the Juggler",
+      "prediction": "Jen",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 33,
+      "question": "When Mary was younger, how did her mother fill her free time?",
+      "reference": "she was obsessed with novels.",
+      "prediction": "She would read to her.",
+      "f1": 0.20000000000000004,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 34,
+      "question": "What attratcs men to Anderson?",
+      "reference": "HER BEAUTY",
+      "prediction": "They are attracted to him.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 35,
+      "question": "Why was Falder worried about Ruth?",
+      "reference": "Her husband abused her",
+      "prediction": "She was a woman.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 36,
+      "question": "How did Bill die?",
+      "reference": "He is killed by police.",
+      "prediction": "He was hit by a car.",
+      "f1": 0.4000000000000001,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 37,
+      "question": "Why are Holmes and Dr. Watson in Cornwall?",
+      "reference": "For Holmes' health.",
+      "prediction": "To visit the grave of their father.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 38,
+      "question": "What ghost emerged from a painting at Dana's workplace?",
+      "reference": "Vigo",
+      "prediction": "The ghost of a woman.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 39,
+      "question": "How is Mary initially educated?",
+      "reference": "Nature and books",
+      "prediction": "She is educated by her mother.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 40,
+      "question": "Where does the slime attack Dana and Oscar?",
+      "reference": "museum",
+      "prediction": "The floor",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 41,
+      "question": "Who made the original cursed videotape?",
+      "reference": "Sadako Yamamura made the tape psionically.",
+      "prediction": "A teacher",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 42,
+      "question": "Where does this story take place?",
+      "reference": "In Socrates Cell?",
+      "prediction": "In Athens",
+      "f1": 0.4,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 43,
+      "question": "How did Shizuko Yamamura die?",
+      "reference": "She committed suicide.",
+      "prediction": "She was shot in the head.",
+      "f1": 0.25,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 44,
+      "question": "Why did Bennett Landsmann need to defend Seth Lazurus in court?",
+      "reference": "because he's a lawyer",
+      "prediction": "He was accused of stealing his wife's body.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 45,
+      "question": "Which remarkable habit did Enoch Soames demonstrate with regard to choice of clothing?",
+      "reference": "always wore a grey waterproof cape and a soft black hat",
+      "prediction": "He wore a coat of many colors.",
+      "f1": 0.13333333333333333,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 46,
+      "question": "Who did Baron Conrad kill?",
+      "reference": "Baron Frederick",
+      "prediction": "The Baron's son",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 47,
+      "question": "How is Mary initially educated?",
+      "reference": "She educates herself using books and the natural world.",
+      "prediction": "She is educated by her mother.",
+      "f1": 0.14285714285714288,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 48,
+      "question": "What religion supported Dave during Jim's trial?",
+      "reference": "The Baptist's supported Dave. ",
+      "prediction": "Catholicism",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 49,
+      "question": "Who does Vane write about in her letter?",
+      "reference": "Louis Leverett",
+      "prediction": "Her mother.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 50,
+      "question": "What are some important themes mentioned in this story?",
+      "reference": "Be responsible,keep your word and be wise and peaceful.",
+      "prediction": "The importance of family, the importance of the dead, the importance of the dead, the importance of the dead, the importance of the dead, the importance of the dead, the importance of the dead, the importance of the dead, the importance of the dead, the importance of the dead, the importance of the dead, the importance of the dead, the importance of the dead, the importance of the dead, the importance of the dead, the importance of the dead, the importance of the dead, the importance of the dead, the importance of the dead, the importance of the dead, the importance of the dead, the importance of the dead, the importance of the dead, the importance of the dead, the importance of the dead, the importance of the dead, the importance of the dead, the importance of the dead, the importance of the dead, the importance of the dead, the importance of the dead, the importance of the dead, the importance of the dead, the importance of the dead, the importance of the dead, the importance of the dead, the importance of the dead, the importance of the dead, the importance of the dead, the importance of the dead, the importance of the dead, the importance of the dead, the importance of the dead",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 51,
+      "question": "What happens to Tomoko?",
+      "reference": "Tomoko reveals that they watched a video tape with several friends a week ago and received a strange call after watching it. Tomoko is killed while Masami watches.",
+      "prediction": "She is killed by a car.",
+      "f1": 0.13333333333333333,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 52,
+      "question": "What was the description of the teens faces when they died?",
+      "reference": "Their faces twisted in fear.",
+      "prediction": "They were dead.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 53,
+      "question": "Who was the final raid in the story on?",
+      "reference": "The Sinsings",
+      "prediction": "The United States",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 54,
+      "question": "Who leaves Chicago with him?",
+      "reference": "His girlfriend Abby and her sister Linda.",
+      "prediction": "Penny",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 55,
+      "question": "What do the Ghostbusters do to stop an argument between Ray and Winston?",
+      "reference": "Take their clothes off",
+      "prediction": "They use a \"ghost\" to stop the argument.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 56,
+      "question": "What does Frank Saltram do for work?",
+      "reference": "He does not work.",
+      "prediction": "He is a banker.",
+      "f1": 0.28571428571428575,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 57,
+      "question": "Who did Ruth Honeywill plan to escape with?",
+      "reference": "Falder",
+      "prediction": "Caleb",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 58,
+      "question": "What Medical school does Laura attend?",
+      "reference": "Laura attends Harvard Medical school.",
+      "prediction": "The Medical School",
+      "f1": 0.5714285714285715,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 59,
+      "question": "What gift did the mayor give to the Ghostbusters?",
+      "reference": "key to the city",
+      "prediction": "A new toy",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 60,
+      "question": "Who does the Witch create?",
+      "reference": "Hermaphroditus.",
+      "prediction": "A new world",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 61,
+      "question": "Where did the lover hide?",
+      "reference": "In a closet.",
+      "prediction": "In a vault",
+      "f1": 0.5,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 62,
+      "question": "Who greeted Jacob in his apartment after Jacob finally came to terms with his military ordeal?",
+      "reference": "His son Gabe",
+      "prediction": "Jesse",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 63,
+      "question": "Where were Jim and Dave from?",
+      "reference": "Eatonville",
+      "prediction": "They were from the same town.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 64,
+      "question": "Who discovered the Tregennis siblings the morning after the tragedy?",
+      "reference": "The housekeeper",
+      "prediction": "The villagers",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 65,
+      "question": "Who killed Jacob?",
+      "reference": "One of his fellow soldiers.",
+      "prediction": "Jeb",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 66,
+      "question": "What is Landsmann's ultimate profession?",
+      "reference": "A lawyer",
+      "prediction": "He is a doctor.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 67,
+      "question": "What does Gravener want Ruth to do with the money?",
+      "reference": "Keep it to buy a house ",
+      "prediction": "She wants to give it to the poor.",
+      "f1": 0.3333333333333333,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 68,
+      "question": "To whom does Miranda write her letters?",
+      "reference": "Her mother.",
+      "prediction": "Her mother.",
+      "f1": 1.0,
+      "em": 1.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 69,
+      "question": "How many days do viewers of the tape have to live after they watch it?",
+      "reference": "7 days",
+      "prediction": "10 days",
+      "f1": 0.5,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 70,
+      "question": "What was Grassou's wife's name?",
+      "reference": "Virginie.",
+      "prediction": "Fanny",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 71,
+      "question": "What does Reiko do differently that causes her not to die like the others?",
+      "reference": "She made a copy of the tape and gives it to her husband to study.",
+      "prediction": "She is a student.",
+      "f1": 0.125,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 72,
+      "question": "What is death disguised as?",
+      "reference": "A monk.",
+      "prediction": "A bird",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 73,
+      "question": "What does a citizen willingly do if they agree to live in Athens?",
+      "reference": "Comply with the laws",
+      "prediction": "They are a citizen of the city-state.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 74,
+      "question": "How does Falder break his neck?",
+      "reference": "He throws himself down the stairs",
+      "prediction": "By throwing himself off a building.",
+      "f1": 0.20000000000000004,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 75,
+      "question": "What does Reiko discover saves viewers of the tape from their imminent death?",
+      "reference": "Making a copy and showing it to someone else",
+      "prediction": "A bomb",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 76,
+      "question": "What is the name of Mortimer Treginnis' sister?",
+      "reference": "Brenda.",
+      "prediction": "Mabel",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 77,
+      "question": "What did Madam de Merret and her husband do after walling off the closet?",
+      "reference": "They stayed in the bedroom for a few days with the sounds of her lover trapped. ",
+      "prediction": "They went to the garden.",
+      "f1": 0.11764705882352941,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 78,
+      "question": "Prior to her brother's death, how did Mary spend most of her time outside of the home? ",
+      "reference": "With her charity",
+      "prediction": "She spent most of her time in the garden.",
+      "f1": 0.18181818181818182,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 79,
+      "question": "What is Clifford's profession?",
+      "reference": "A security guard.",
+      "prediction": "He is a dentist.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 80,
+      "question": "What was Rodgers exposed to while investigating?",
+      "reference": "Radioactive gas",
+      "prediction": "A nuclear bomb",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 81,
+      "question": "Where is the rental cabin located that Reiko found the tape?",
+      "reference": "Izu Oshima Island",
+      "prediction": "In the woods",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 82,
+      "question": "What does Clarence take from the apartment? ",
+      "reference": "A bag that contains cocaine",
+      "prediction": "A CD",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 83,
+      "question": "How many years into the future was Soames sent?",
+      "reference": "100.",
+      "prediction": "100 years",
+      "f1": 0.6666666666666666,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 84,
+      "question": "How did the housekeeper's feet get wet during Holmes' visit?",
+      "reference": "Holmes accidentally kicks over a water pot",
+      "prediction": "She was wearing a wet towel.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 85,
+      "question": "What would Socrates turn into if he agreed to break out of prison?",
+      "reference": "He would turn into an outlaw.",
+      "prediction": "A new life.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 86,
+      "question": "Who acts as Falder's lawyer?",
+      "reference": "Frome",
+      "prediction": "C.J. Cocker",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 87,
+      "question": "Who asks the Ghostbusters for help?",
+      "reference": "Dana",
+      "prediction": "The Ghostbusters",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 88,
+      "question": "What is Soames unhappy about?",
+      "reference": "the his works are not recognized",
+      "prediction": "The art of writing",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 89,
+      "question": "What is Mary's mother's name?",
+      "reference": "Eliza",
+      "prediction": "Mary",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 90,
+      "question": "What gang did Rodgers and the other humans fight while he was at the camp?",
+      "reference": "The Hans",
+      "prediction": "The White Man's Gang",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 91,
+      "question": "Where does Alabama meet Clarence for the first time? ",
+      "reference": "At a Detroit theater. ",
+      "prediction": "Pittsburgh",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 92,
+      "question": "How is Oscar related to Dana?",
+      "reference": "It's her son",
+      "prediction": "They are siblings.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 93,
+      "question": "What does Socrates believe about being judged in the after life if he breaks out of prison?",
+      "reference": "It would have a negative effect",
+      "prediction": "He will be judged by the gods.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 94,
+      "question": "Madame de Merret threatened to leave her husband if he did what?",
+      "reference": "Opened the closet",
+      "prediction": "He did not marry her.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 95,
+      "question": "Who moved to Chicago to perform mercy killings?",
+      "reference": "Seth Lazarus",
+      "prediction": "Jensen",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 96,
+      "question": "How does the art-dealer describe Grassou's skill level to Virginie's father?",
+      "reference": "A grand master.",
+      "prediction": "He is a master painter.",
+      "f1": 0.3333333333333333,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 97,
+      "question": "What is Grassous biggest disappointment?",
+      "reference": "He doesn't feel he is a true artist.",
+      "prediction": "His wife",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 98,
+      "question": "Who does Don Vincenzo Coccotti work for? ",
+      "reference": "A mobster named \"Blue Lou Boyle\". ",
+      "prediction": "The Federal Bureau of Investigation",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 99,
+      "question": "Why did the police come back for Falder after he left prison?",
+      "reference": "He failed to report",
+      "prediction": "He was caught stealing",
+      "f1": 0.25,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 100,
+      "question": "Who does Falder believe could be murdered by her husband?",
+      "reference": "Ruth Honeywill",
+      "prediction": "Cecil",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 101,
+      "question": "Where is Alabama's son born?",
+      "reference": "Mexico.",
+      "prediction": "Pittsburgh, Pennsylvania",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 102,
+      "question": "What does Eliza, on her death bed, request of her daughter Mary?",
+      "reference": "That she marry Charles",
+      "prediction": "That Mary be allowed to die.",
+      "f1": 0.2,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 103,
+      "question": "What does Death ask Antonius?",
+      "reference": "If Antonius has succeeded in his \"one meaningful deed.\"",
+      "prediction": "To be a chess player",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 104,
+      "question": "Who defends Lazarus during his murder trial?",
+      "reference": "bennett landsmann",
+      "prediction": "Jensen",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 105,
+      "question": "What is Mary taught after her brother dies?",
+      "reference": "accomplishments",
+      "prediction": "She is taught to be a good wife and mother.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 106,
+      "question": "What is death disguised as?",
+      "reference": "a priest",
+      "prediction": "A bird",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 107,
+      "question": "Why did Mary marry Charles?",
+      "reference": "Because her mother requested it on her deathbed.",
+      "prediction": "Because she was a good wife.",
+      "f1": 0.15384615384615385,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 108,
+      "question": "Who does Mortimer blame for the death of his sister?",
+      "reference": "the devil",
+      "prediction": "his own father",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 109,
+      "question": "How does Jacob first meet Michael Newman?",
+      "reference": "He treated him in Vietnam.",
+      "prediction": "He is a friend of his.",
+      "f1": 0.20000000000000004,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 110,
+      "question": "What nationality is Ruth Anvoy?",
+      "reference": "American",
+      "prediction": "English",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 111,
+      "question": "Rogers destroyed what gang's airship?",
+      "reference": "The Han gang.",
+      "prediction": "The Airship Gang",
+      "f1": 0.5,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 112,
+      "question": "When does Reiko realize the curse is still unbroken?",
+      "reference": "After her husband calls her",
+      "prediction": "When she is in the hospital.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 113,
+      "question": "Who traveled to Britain to visit her aunt?",
+      "reference": "Ruth Anvoy",
+      "prediction": "Her sister",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 114,
+      "question": "Where do Jim and Dave go after seeing Daisy for the last time?",
+      "reference": "They both return to Eatonville, Florida. ",
+      "prediction": "To the cemetery.",
+      "f1": 0.25,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 115,
+      "question": "What is the setting of the story?",
+      "reference": "Germany",
+      "prediction": "A castle",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 116,
+      "question": "What then happens to Reikos husband?",
+      "reference": "has a heart attack",
+      "prediction": "He is killed in a car accident.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 117,
+      "question": "Where did Falder work after he got out of prison?",
+      "reference": "James How & Son ",
+      "prediction": "He worked as a clerk for the government.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 118,
+      "question": "What is Saltram's living situation?",
+      "reference": "Lives with mulvilles ",
+      "prediction": "He lives in a house with a large garden.",
+      "f1": 0.4,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 119,
+      "question": "Where did the lover hide?",
+      "reference": "In the closet",
+      "prediction": "In a vault",
+      "f1": 0.5,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 120,
+      "question": "Why is Grassou still resentful, despite his potentially advantageous marriage?",
+      "reference": "He feels as the he is still not a real artist.",
+      "prediction": "Because he is still a painter.",
+      "f1": 0.42857142857142855,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 121,
+      "question": "What is it that the teenagers were discussing?",
+      "reference": "A videotape which is cursed and is rumored to bear a curse that kills the viewer in seven days after watching.",
+      "prediction": "The school's new policy on dress code.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 122,
+      "question": "What was Alabama's profession?",
+      "reference": "Alabama was a call girl.",
+      "prediction": "A dentist",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 123,
+      "question": "Who was Jezzie?",
+      "reference": "The woman he dated and lived with after the war.",
+      "prediction": "A spy",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 124,
+      "question": "What does Louis tell Jacob that hell burns away?",
+      "reference": "Your memories and attachments.",
+      "prediction": "Fire",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 125,
+      "question": "What contract would be broken if he had escaped?",
+      "reference": "The social contract.",
+      "prediction": "The contract of marriage.",
+      "f1": 0.4,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 126,
+      "question": "How does the art-dealer describe Grassou's skill level to Virginie's father?",
+      "reference": "he calls Grassou a grand master",
+      "prediction": "He is a master painter.",
+      "f1": 0.4444444444444445,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 127,
+      "question": "Who argues on behalf of Dave?",
+      "reference": "Elder Childers",
+      "prediction": "Hank",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 128,
+      "question": "What was Jim's punishment for being found guilty?",
+      "reference": "Jim was banished from his town for two years.",
+      "prediction": "He was thrown into a river.",
+      "f1": 0.14285714285714285,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 129,
+      "question": "Which of her children does Eliza favor over the other?",
+      "reference": "Eliza favors her son over her daughter.",
+      "prediction": "Mary",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 130,
+      "question": "Upon his upbringing, what is Otto known for?",
+      "reference": "His wise counsel and peaceful nature",
+      "prediction": "He is a good man.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 131,
+      "question": "Who is Eliza's favorite?",
+      "reference": "Her son",
+      "prediction": "Mary",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 132,
+      "question": "Where in Pennsylvania was Buck Rodgers investigating reports of phenomena?",
+      "reference": "Wyoming Valley",
+      "prediction": "In the town of Lancaster.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 133,
+      "question": "What did T.K. Nupton think of Soames' existance?",
+      "reference": "He thought he was a fictional character.",
+      "prediction": "He was a fraud",
+      "f1": 0.4444444444444444,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 134,
+      "question": "Why was Mortimer Trefinnis once estranged from his siblings?",
+      "reference": "The matter of the division of the proceeds from selling the family business.",
+      "prediction": "He was a child prodigy.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 135,
+      "question": "Where does Dwyer open his in vitro clinic?",
+      "reference": "Hawaii",
+      "prediction": "In the hospital",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 136,
+      "question": "Who does Monsieur  Vervelle want his child to wed?",
+      "reference": "Pierre Grassou.",
+      "prediction": "A woman who is a painter.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 137,
+      "question": "What did Madam de Merret's husband discover about her?",
+      "reference": "That she was having an affair. ",
+      "prediction": "She was a witch.",
+      "f1": 0.5,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 138,
+      "question": "What hidden message does Reiko find within the video?",
+      "reference": "Frolic in brine, goblins be thine",
+      "prediction": "A message of hope.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 139,
+      "question": "What is La Grande Breteche?",
+      "reference": "The ruins of an abandoned manor. ",
+      "prediction": "A treasure",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 140,
+      "question": "What happened as a result of Anvoy and her fiance discussing giving the money to Saltram?",
+      "reference": "They broke off their engagement.",
+      "prediction": "Anvoy and Saltram had a falling out.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 141,
+      "question": "What is the name of the character who is from New York?",
+      "reference": "Violet Ray.",
+      "prediction": "Pierre",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 142,
+      "question": "Who encourages the farmer to marry the girl he falls in love with?",
+      "reference": "Bill",
+      "prediction": "Penny",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 143,
+      "question": "What are the names of the two teenagers of this story? ",
+      "reference": "Masami and Tomoko",
+      "prediction": "Takahashi and Kiyomi",
+      "f1": 0.3333333333333333,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 144,
+      "question": "In what war did Rogers learn his battle knowledge?",
+      "reference": "World War 1, or The Great War",
+      "prediction": "World War I",
+      "f1": 0.4444444444444444,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 145,
+      "question": "When invited to Vervelle's home, what does Grassou discover?",
+      "reference": "A number of his own forgeries.",
+      "prediction": "A painting of a woman.",
+      "f1": 0.25,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 146,
+      "question": "What event reunites Jacob with the other men from his platoon?",
+      "reference": "Paul's death.",
+      "prediction": "The attack on the city.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 147,
+      "question": "What analogy does socrates compare citizens and the law to?",
+      "reference": "Citizens are bound to laws the same as children are bound to parents.",
+      "prediction": "A tree and a rope",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 148,
+      "question": "What did the Witch throw into a ditch?",
+      "reference": "A coffin.",
+      "prediction": "A stone",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 149,
+      "question": "In what year did Rogers awaken from his deep slumber?",
+      "reference": "2419",
+      "prediction": "1939",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 150,
+      "question": "What happens shortly after Otto returns to his father's castle?",
+      "reference": "The nephew of Baron Frederick storms the castle and kidnaps Otto",
+      "prediction": "He is attacked by a giant.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 151,
+      "question": "What happens before the shoot-out begins? ",
+      "reference": "Elliot accidentally reveals himself as an informant.",
+      "prediction": "Penny is shot by a bullet",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 152,
+      "question": "What town did Daisy encounter Jim in?",
+      "reference": "Story did not mention",
+      "prediction": "Hollywood",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 153,
+      "question": "Who is the owner of the manor in the story?",
+      "reference": "Madame de Merret",
+      "prediction": "Merle",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 154,
+      "question": "What was Gravener urging Anvoy to do?",
+      "reference": "Keep the money.",
+      "prediction": "To become a lawyer.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 155,
+      "question": "According to the deal Soames made, how would he find out whether his poetic talent would have been recognized in the future? ",
+      "reference": "By selling his soul to the devil.",
+      "prediction": "He would have to write a poem.",
+      "f1": 0.16666666666666666,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 156,
+      "question": "Who is the Bull god?",
+      "reference": "Apis",
+      "prediction": "The god of the moon",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 157,
+      "question": "How many people fainted after seeing Brenda's dead body?",
+      "reference": "2",
+      "prediction": "Three",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 158,
+      "question": "Who does Clarence marry?",
+      "reference": "Alabama Whitman",
+      "prediction": "Penny",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 159,
+      "question": "Who kills the farmer with a screwdriver?",
+      "reference": "Bill",
+      "prediction": "Pillib",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 160,
+      "question": "Who does Grassou paint the forgeries for?",
+      "reference": "The greats",
+      "prediction": "The Duchesse de Berry",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 161,
+      "question": "What song does the crowd outside sing that weakens Vigo?",
+      "reference": "Auld Lang Syne",
+      "prediction": "\"I'm a Man\"",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 162,
+      "question": "What is the fatal thought that Grassou is believed unable to remove from his heart?",
+      "reference": "That artists laugh at and ridicule his work.",
+      "prediction": "The thought of his wife.",
+      "f1": 0.16666666666666666,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 163,
+      "question": "Who does Mary marry?",
+      "reference": "Charles",
+      "prediction": "A young man named John",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 164,
+      "question": "What is La Grande Breteche?",
+      "reference": "Abandon manor",
+      "prediction": "A treasure",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 165,
+      "question": "When the Ghostbusters go to the museum on New Years' Eve, what song are the people singing?",
+      "reference": "Auld Lang Saye",
+      "prediction": "\"Happy New Year\"",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 166,
+      "question": "Where is the abandoned manor located?",
+      "reference": "Near the town Vendome",
+      "prediction": "In the countryside",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 167,
+      "question": "Why did Jim and Dave fight?",
+      "reference": "For Daisy's affection. ",
+      "prediction": "Dave wanted to be a chicken.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 168,
+      "question": "Who created \"The Ladder\"?",
+      "reference": "The US Army chemical weapons division.",
+      "prediction": "Jesse",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 169,
+      "question": "Why did Baroness Matillda went into premature labor?",
+      "reference": "Because she saw her husband's battle wounds",
+      "prediction": "She was pregnant.",
+      "f1": 0.2,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 170,
+      "question": "What did the less beautiful receive from the Witch?",
+      "reference": "Strange dreams.",
+      "prediction": "A gift of the power to see the future.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 171,
+      "question": "Where do Mr. and Mrs. Vervelle live?",
+      "reference": "In a mansion in Ville-d'Avray. ",
+      "prediction": "Paris",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 172,
+      "question": "Why does Baron Henry attack Castle Drachenhausen?",
+      "reference": "Baron Conrad killed his uncle, Baron Frederick.",
+      "prediction": "Because Baron Henry is a vampire.",
+      "f1": 0.16666666666666666,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 173,
+      "question": "How did Bill die?",
+      "reference": "he was killed by the police",
+      "prediction": "He was hit by a car.",
+      "f1": 0.6,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 174,
+      "question": "Who represents Jim in the trial?",
+      "reference": "Elder Simms",
+      "prediction": "Hank",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 175,
+      "question": "How did Soames's presence in the future affect others? ",
+      "reference": "It caused a stir.",
+      "prediction": "He was a threat to the future.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 176,
+      "question": "Who does the wealthy farmer marry?",
+      "reference": "Abby",
+      "prediction": "Pippa",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 177,
+      "question": "What job does the mayor want to have?",
+      "reference": "Governor",
+      "prediction": "A police officer.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 178,
+      "question": "What is unique about the phonetic spelling of the 'future' article that discussed Beerbohm's story? ",
+      "reference": "The English lanuage has evolved.",
+      "prediction": "It is the only article that uses the word 'future'",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 179,
+      "question": "What does the drug that Micheal created do?",
+      "reference": "It makes people crazy and homicidal",
+      "prediction": "It makes him invulnerable.",
+      "f1": 0.4,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 180,
+      "question": "Who do Mary and Ann meet is Lisbon?",
+      "reference": "The duo meet Henry on their travels to Lisbon.",
+      "prediction": "Mary and Ann meet Lisbon in the garden.",
+      "f1": 0.26666666666666666,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 181,
+      "question": "Where does Virgil die?",
+      "reference": "In the hotel.",
+      "prediction": "In a hospital",
+      "f1": 0.5,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 182,
+      "question": "What did the lawyer discover about Jacob and his unit regarding their service in the war?",
+      "reference": "They were never deployed and were discharged for psychological reasons.",
+      "prediction": "They were not allowed to use their weapons.",
+      "f1": 0.22222222222222224,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 183,
+      "question": "What does Madame de Merret ask the mason to do before walling off the closet with bricks?",
+      "reference": "Break a piece of the door that she may look on her lover one last time",
+      "prediction": "To put a hole in the wall.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 184,
+      "question": "Where does the Witch live?",
+      "reference": "Witch lives in cave on Atlas Mountains",
+      "prediction": "In a castle",
+      "f1": 0.22222222222222224,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 185,
+      "question": "After escaping from Baron Henry, where does Otto take refuge?",
+      "reference": "The monastery where he grew up.",
+      "prediction": "In the castle of Baron Henry.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 186,
+      "question": "What would Socrates turn into if he agreed to break out of prison?",
+      "reference": "An outlaw",
+      "prediction": "A new life.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 187,
+      "question": "What does Leon focus on in writing his letters?",
+      "reference": "The beauty of the women",
+      "prediction": "His own life.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 188,
+      "question": "What of mankind was the Witch able to perceive?",
+      "reference": "The fears and desires of mankind.",
+      "prediction": "The future",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 189,
+      "question": "Where did Bill work when he lived in Chicago?",
+      "reference": "Bill worked in a steel mill.",
+      "prediction": "He worked at a newspaper.",
+      "f1": 0.22222222222222224,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 190,
+      "question": "Which boarder realizes that none of the boarders like each other?",
+      "reference": "the German professor",
+      "prediction": "Pierre",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 191,
+      "question": "How much was the check that was issued by Robert Cokeson forged for?",
+      "reference": "Ninety pounds",
+      "prediction": "$100",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 192,
+      "question": "How did the housekeeper's feet get wet during Holmes' visit?",
+      "reference": "Sherlock had wet the floor by overturning a water-filled pot.",
+      "prediction": "She was wearing a wet towel.",
+      "f1": 0.15384615384615385,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 193,
+      "question": "What then happens to Reikos husband?",
+      "reference": "He watches the video and dies of Cardiac arrest.",
+      "prediction": "He is killed in a car accident.",
+      "f1": 0.14285714285714288,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 194,
+      "question": "What town did Daisy encounter Jim in?",
+      "reference": "outside town",
+      "prediction": "Hollywood",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 195,
+      "question": "Who died in this story?",
+      "reference": "Brenda Tregennis",
+      "prediction": "The housekeeper",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 196,
+      "question": "What does Holmes observe in the fireplace?",
+      "reference": "The remains of afire in the fireplace.",
+      "prediction": "A hole in the wall.",
+      "f1": 0.25,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 197,
+      "question": "What kind of business was Anthony Rogers working for in 1927?",
+      "reference": "Radioactive gas",
+      "prediction": "He was working for the United States government.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 198,
+      "question": "Who does not see death in the end?",
+      "reference": "Everyone except for Jof",
+      "prediction": "Jen",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 199,
+      "question": "When does Reiko realize the curse is still unbroken?",
+      "reference": "She received a call from Ryuji during his last minutes alive.",
+      "prediction": "When she is in the hospital.",
+      "f1": 0.13333333333333333,
+      "em": 0.0,
+      "subset": "narrativeqa"
+    },
+    {
+      "index": 200,
+      "question": "How is the ground truth for fake news established?",
+      "reference": "Ground truth is not established in the paper",
+      "prediction": "By the fact that it is not true",
+      "f1": 0.2857142857142857,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 201,
+      "question": "What is the GhostVLAD approach?",
+      "reference": "extension of the NetVLAD, adds Ghost clusters along with the NetVLAD clusters",
+      "prediction": "A deep learning approach",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 202,
+      "question": "By how much does their model outperform the state of the art results?",
+      "reference": "the attention model, MDREA, also outperforms the best existing research results (WAP 0.690 to 0.688)",
+      "prediction": "100 times",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 203,
+      "question": "What additional features and context are proposed?",
+      "reference": "using tweets that one has replied or quoted to as contextual information",
+      "prediction": "The program is able to learn from a large amount of data.",
+      "f1": 0.0909090909090909,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 204,
+      "question": "Which Facebook pages did they look at?",
+      "reference": "FoxNews, CNN, ESPN, New York Times, Time magazine, Huffington Post Weird News, The Guardian, Cartoon Network, Cooking Light, Home Cooking Adventure, Justin Bieber, Nickelodeon, Spongebob, Disney",
+      "prediction": "The News Feed, the News Feed, and the News Feed",
+      "f1": 0.0625,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 205,
+      "question": "Do the hashtag and SemEval datasets contain only English data?",
+      "reference": "Yes",
+      "prediction": "no",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 206,
+      "question": "What type of evaluation is proposed for this task?",
+      "reference": "Answer with content missing: (Evaluation Metrics section) Precision, Recall, F1-scores, Strict match, METEOR, ROUGE-2",
+      "prediction": "A qualitative evaluation",
+      "f1": 0.125,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 207,
+      "question": "What are the datasets used for evaluation?",
+      "reference": "CNN/DailyMail news highlights, New York Times Annotated Corpus, XSum",
+      "prediction": "The BERT dataset",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 208,
+      "question": "How does this approach compare to other WSD approaches employing word embeddings?",
+      "reference": "GM$\\_$KL achieves better correlation than existing approaches for various metrics on SCWS dataset.",
+      "prediction": "It is more accurate.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 209,
+      "question": "How does their ensemble method work?",
+      "reference": "simply averaging the predictions from the constituent single models",
+      "prediction": "It is a combination of multiple models.",
+      "f1": 0.15384615384615383,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 210,
+      "question": "What are the sources of the datasets?",
+      "reference": "Friends TV sitcom, Facebook messenger chats",
+      "prediction": "The corpus of the original language and the corpus of the target language",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 211,
+      "question": "what language does this paper focus on?",
+      "reference": "English",
+      "prediction": "English",
+      "f1": 1.0,
+      "em": 1.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 212,
+      "question": "What sentiment analysis dataset is used?",
+      "reference": "IMDb dataset of movie reviews",
+      "prediction": "BibTeX",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 213,
+      "question": "What accuracy does the proposed system achieve?",
+      "reference": "F1 scores of 85.99 on the DL-PS data,  75.15 on the EC-MT data and 71.53 on the EC-UQ data ",
+      "prediction": "99.99%",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 214,
+      "question": "Did they experiment with this new dataset?",
+      "reference": "No",
+      "prediction": "No",
+      "f1": 1.0,
+      "em": 1.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 215,
+      "question": "What datasets are used?",
+      "reference": "Custom dataset with user questions; set of documents, twitter posts and news articles, all related to finance.",
+      "prediction": "The Stanford Natural Language Processing Corpus",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 216,
+      "question": "Which stock market sector achieved the best performance?",
+      "reference": "Energy with accuracy of 0.538",
+      "prediction": "Technology",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 217,
+      "question": "what NMT models did they compare with?",
+      "reference": "RNN-based NMT model, Transformer-NMT",
+      "prediction": "Chinese",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 218,
+      "question": "What are the three regularization terms?",
+      "reference": "a regularization term associated with neutral features, the maximum entropy of class distribution regularization term, the KL divergence between reference and predicted class distribution",
+      "prediction": "L1, L2, and L0",
+      "f1": 0.08,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 219,
+      "question": "What are the baselines?",
+      "reference": "SVM with unigram, bigram, and trigram features, SVM with average word embedding, SVM with average transformed word embeddings, CNN, ecurrent Convolutional Neural Networks, SVM and deep learning models with comment information",
+      "prediction": "The baseline is the baseline",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 220,
+      "question": "By how much did they improve?",
+      "reference": "They decrease MAE in 0.34",
+      "prediction": "1000 times",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 221,
+      "question": "How does their model improve interpretability compared to softmax transformers?",
+      "reference": "the attention heads in the proposed adaptively sparse Transformer can specialize more and with higher confidence",
+      "prediction": "It is more interpretable.",
+      "f1": 0.11111111111111112,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 222,
+      "question": "what was the baseline?",
+      "reference": " MT system on the data released by BIBREF11",
+      "prediction": "the standard language",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 223,
+      "question": "What metrics are used for evaluation?",
+      "reference": "translation probabilities, Labeled Attachment Scores (LAS)",
+      "prediction": "Accuracy",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 224,
+      "question": "What is the attention module pretrained on?",
+      "reference": "the model is pre-trained on CTC-based ASR task and MT task in the pre-training stage.",
+      "prediction": "The TIMIT speech corpus",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 225,
+      "question": "What kind of stylistic features are obtained?",
+      "reference": "Unanswerable",
+      "prediction": "Punctuation",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 226,
+      "question": "What architecture does the encoder have?",
+      "reference": "LSTM",
+      "prediction": "A neural network",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 227,
+      "question": "Is WordNet useful for taxonomic reasoning for this task?",
+      "reference": "Unanswerable",
+      "prediction": "No",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 228,
+      "question": "what were the baselines?",
+      "reference": "Unanswerable",
+      "prediction": "the best models",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 229,
+      "question": "How many users do they look at?",
+      "reference": "22,880 users",
+      "prediction": "100 million",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 230,
+      "question": "What metrics are used for evaluation?",
+      "reference": "Byte-Pair Encoding perplexity  (BPE PPL),\nBLEU-1,\nBLEU-4,\nROUGE-L,\npercentage of distinct unigram (D-1),\npercentage of distinct bigrams(D-2),\nuser matching accuracy(UMA),\nMean Reciprocal Rank(MRR)\nPairwise preference over baseline(PP)",
+      "prediction": "Accuracy",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 231,
+      "question": "What labels do they create on their dataset?",
+      "reference": "(1) the time the patient has been experiencing the symptom, (2) activities that trigger the symptom (to occur or worsen), (3) the extent of seriousness, (4) the frequency occurrence of the symptom, and (5) the location of symptom, No Answer",
+      "prediction": "The \"Big Five\" personality traits",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 232,
+      "question": "How much data is needed to train the task-specific encoder?",
+      "reference": "57,505 sentences",
+      "prediction": "1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 233,
+      "question": "What tasks are used for evaluation?",
+      "reference": "four machine translation tasks: German -> English, Japanese -> English, Romanian -> English, English -> German",
+      "prediction": "Accuracy",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 234,
+      "question": "What is the improvement in performance for Estonian in the NER task?",
+      "reference": "5 percent points.",
+      "prediction": "1.5%",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 235,
+      "question": "What background do they have?",
+      "reference": "Unanswerable",
+      "prediction": "They are both computer scientists.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 236,
+      "question": "LDA is an unsupervised method; is this paper introducing an unsupervised approach to spam detection?",
+      "reference": "No",
+      "prediction": "yes",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 237,
+      "question": "Which languages are similar to each other?",
+      "reference": "Nguni languages (zul, xho, nbl, ssw), Sotho languages (nso, sot, tsn)",
+      "prediction": "Bantu languages",
+      "f1": 0.15384615384615385,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 238,
+      "question": "which lstm models did they compare with?",
+      "reference": "Unidirectional LSTM networks with 2, 6, 7, 8, and  9 layers.",
+      "prediction": "LSTM",
+      "f1": 0.16666666666666669,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 239,
+      "question": "How large is their data set?",
+      "reference": "a sample of  29,794 wikipedia articles and 2,794 arXiv papers ",
+      "prediction": "100 million words",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 240,
+      "question": "How were the human judgements assembled?",
+      "reference": "50 human annotators ranked a random sample of 100 translations by Adequacy, Fluency and overall ranking on a 5-point scale.",
+      "prediction": "By a computer",
+      "f1": 0.09999999999999999,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 241,
+      "question": "Do they test their framework performance on commonly used language pairs, such as English-to-German?",
+      "reference": "Yes",
+      "prediction": "no",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 242,
+      "question": "How are models evaluated in this human-machine communication game?",
+      "reference": "by training an autocomplete system on 500K randomly sampled sentences from Yelp reviews",
+      "prediction": "They are evaluated by their accuracy.",
+      "f1": 0.1111111111111111,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 243,
+      "question": "What evaluation metrics are looked at for classification tasks?",
+      "reference": "Precision, Recall, F-measure, accuracy",
+      "prediction": "Accuracy, Precision, Recall, F1 score",
+      "f1": 0.6666666666666665,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 244,
+      "question": "What are the source and target domains?",
+      "reference": "Book, electronics, beauty, music, IMDB, Yelp, cell phone, baby, DVDs, kitchen",
+      "prediction": "Source: the domain of the problem, target: the domain of the solution",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 245,
+      "question": "what previous RNN models do they compare with?",
+      "reference": "Variational LSTM, CharCNN, Pointer Sentinel-LSTM, RHN, NAS Cell, SRU, QRNN, RAN, 4-layer skip-connection LSTM, AWD-LSTM, Quantized LSTM",
+      "prediction": "LSTM",
+      "f1": 0.1111111111111111,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 246,
+      "question": "What neural network modules are included in NeuronBlocks?",
+      "reference": "Embedding Layer, Neural Network Layers, Loss Function, Metrics",
+      "prediction": "Neural networks",
+      "f1": 0.2,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 247,
+      "question": "what datasets did they use?",
+      "reference": "the Carnegie Mellon Pronouncing Dictionary BIBREF12, the multilingual pronunciation corpus collected by deri2016grapheme , ranscriptions extracted from Wiktionary",
+      "prediction": "The World Wide Web",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 248,
+      "question": "What were the baselines?",
+      "reference": "varied from Maximum Entropy Classifiers (BIBREF4) to Support Vector Machines (BIBREF5,BIBREF6,BIBREF7,BIBREF8), Recursive Neural Networks (BIBREF9,BIBREF10), Convolutional Neural Networks (BIBREF11) and most recently transfer learning-based architectures like Bidirectional Encoder Representation from Transformers (BERT) (BIBREF12)",
+      "prediction": "The baseline was the baseline",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 249,
+      "question": "What are the languages they use in their experiment?",
+      "reference": "English\nFrench\nSpanish\nGerman\nGreek\nBulgarian\nRussian\nTurkish\nArabic\nVietnamese\nThai\nChinese\nHindi\nSwahili\nUrdu\nFinnish",
+      "prediction": "English and French",
+      "f1": 0.21052631578947367,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 250,
+      "question": "What other tasks do they test their method on?",
+      "reference": "None",
+      "prediction": "The ability to recognize patterns",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 251,
+      "question": "Do they use pretrained embeddings?",
+      "reference": "Yes",
+      "prediction": "yes",
+      "f1": 1.0,
+      "em": 1.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 252,
+      "question": "Was PolyReponse evaluated against some baseline?",
+      "reference": "No",
+      "prediction": "Yes",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 253,
+      "question": "How do they obtain psychological dimensions of people?",
+      "reference": "using the Meaning Extraction Method",
+      "prediction": "They use the Internet.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 254,
+      "question": "What argument components do the ML methods aim to identify?",
+      "reference": "claim, premise, backing, rebuttal, and refutation",
+      "prediction": "The argument structure",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 255,
+      "question": "Ngrams of which length are aligned using PARENT?",
+      "reference": "Unanswerable",
+      "prediction": "1000",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 256,
+      "question": "How large is the Twitter dataset?",
+      "reference": "1,873 Twitter conversation threads, roughly 14k tweets",
+      "prediction": "100 million tweets",
+      "f1": 0.2,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 257,
+      "question": "What are the 12 languages covered?",
+      "reference": "Chinese Mandarin, Welsh, English, Estonian, Finnish, French, Hebrew, Polish, Russian, Spanish, Kiswahili, Yue Chinese",
+      "prediction": "Babylonian, Egyptian, Greek, Hebrew, Latin, Persian, Sanskrit, Syriac, Aramaic, Aramaic, Aramaic, Aramaic, Aramaic, Aramaic, Aramaic, Aramaic, Aramaic, Aramaic",
+      "f1": 0.0625,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 258,
+      "question": "What are two datasets model is applied to?",
+      "reference": " `Conversations Gone Awry' dataset, subreddit ChangeMyView",
+      "prediction": "A dataset of 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "f1": 0.2222222222222222,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 259,
+      "question": "Were any of the pipeline components based on deep learning models?",
+      "reference": "No",
+      "prediction": "No",
+      "f1": 1.0,
+      "em": 1.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 260,
+      "question": "How is the quality of the data empirically evaluated? ",
+      "reference": "Validated transcripts were sent to professional translators., various sanity checks to the translations,  sanity check the overlaps of train, development and test sets",
+      "prediction": "The quality of the data is empirically evaluated.",
+      "f1": 0.07407407407407407,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 261,
+      "question": "How do they combine audio and text sequences in their RNN?",
+      "reference": "combines the information from these sources using a feed-forward neural model",
+      "prediction": "They use a recurrent neural network",
+      "f1": 0.14285714285714285,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 262,
+      "question": "by how much did their model improve?",
+      "reference": "For the WikiLarge dataset, the improvement over baseline NMT is 2.11 BLEU, 1.7 FKGL and 1.07 SARI.\nFor the WikiSmall dataset, the improvement over baseline NMT is  8.37 BLEU.",
+      "prediction": "1000 times",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 263,
+      "question": "how many humans evaluated the results?",
+      "reference": "Unanswerable",
+      "prediction": "1000",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 264,
+      "question": "What is their definition of tweets going viral?",
+      "reference": "Viral tweets are the ones that are retweeted more than 1000 times",
+      "prediction": "They are the most popular tweets.",
+      "f1": 0.25000000000000006,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 265,
+      "question": "Which basic neural architecture perform best by itself?",
+      "reference": "BERT",
+      "prediction": "LSTM",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 266,
+      "question": "what is the source of the data?",
+      "reference": "Android application",
+      "prediction": "the internet",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 267,
+      "question": "What machine learning and deep learning methods are used for RQE?",
+      "reference": "Logistic Regression, neural networks",
+      "prediction": "Reinforcement learning and deep learning",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 268,
+      "question": "What is the benchmark dataset and is its quality high?",
+      "reference": "Social Honeypot dataset (public) and Weibo dataset (self-collected); yes",
+      "prediction": "The Stanford CoreNLP",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 269,
+      "question": "What architecture does the decoder have?",
+      "reference": "LSTM",
+      "prediction": "A neural network",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 270,
+      "question": "Do they report results only on English data?",
+      "reference": "Unanswerable",
+      "prediction": "no",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 271,
+      "question": "What is best performing model among author's submissions, what performance it had?",
+      "reference": "For SLC task, the \"ltuorp\" team  has the best performing  model (0.6323/0.6028/0.6649 for F1/P/R  respectively) and for FLC task the \"newspeak\" team  has the best performing  model (0.2488/0.2863/0.2201 for F1/P/R respectively).",
+      "prediction": "Lifted",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 272,
+      "question": "what was the baseline?",
+      "reference": "pivot-based translation relying on a helping language BIBREF10, nduction of phrase tables from monolingual data BIBREF14 , attentional RNN-based model (RNMT) BIBREF2, Transformer model BIBREF18, bi-directional model BIBREF11, multi-to-multi (M2M) model BIBREF8, back-translation BIBREF17",
+      "prediction": "the language of the text",
+      "f1": 0.11428571428571428,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 273,
+      "question": "What was their highest recall score?",
+      "reference": "0.7033",
+      "prediction": "99.9%",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 274,
+      "question": "What embedding techniques are explored in the paper?",
+      "reference": "Skip\u2013gram, CBOW",
+      "prediction": "Word2Vec, GloVe, and FastText",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 275,
+      "question": "How do they match words before reordering them?",
+      "reference": "Unanswerable",
+      "prediction": "They match the first letter of the first word with the first letter of the second word.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 276,
+      "question": "Does the paper explore extraction from electronic health records?",
+      "reference": "Yes",
+      "prediction": "yes",
+      "f1": 1.0,
+      "em": 1.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 277,
+      "question": "Who were the experts used for annotation?",
+      "reference": "Individuals with legal training",
+      "prediction": "The Google Brain team",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 278,
+      "question": "What models are used for painting embedding and what for language style transfer?",
+      "reference": "generating a poem from images we use an existing actor-critic architecture, various types of sequence to sequence models",
+      "prediction": "Word2Vec and BERT",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 279,
+      "question": "On top of BERT does the RNN layer work better or the transformer layer?",
+      "reference": "Transformer over BERT (ToBERT)",
+      "prediction": "The transformer layer",
+      "f1": 0.3333333333333333,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 280,
+      "question": "Do the authors hypothesize that humans' robustness to noise is due to their general knowledge?",
+      "reference": "Yes",
+      "prediction": "yes",
+      "f1": 1.0,
+      "em": 1.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 281,
+      "question": "What cyberbulling topics did they address?",
+      "reference": "personal attack, racism, and sexism",
+      "prediction": "The internet, social media, and the internet of things",
+      "f1": 0.16666666666666666,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 282,
+      "question": "How do they obtain the new context represetation?",
+      "reference": "They use two independent convolutional and max-pooling layers on (1) a combination of the left context, the left entity and the middle context; and (2) a combination of the middle context, the right entity and the right context. They concatenated the two results after pooling to get the new context representation.",
+      "prediction": "They use a neural network",
+      "f1": 0.08888888888888888,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 283,
+      "question": "How many different types of entities exist in the dataset?",
+      "reference": "OurNepali contains 3 different types of entities, ILPRL contains 4 different types of entities",
+      "prediction": "1000",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 284,
+      "question": "How much higher quality is the resulting annotated data?",
+      "reference": "improvement when the difficult subset with expert annotations is mixed with the remaining crowd annotation is 3.5 F1 score, much larger than when a random set of expert annotations are added",
+      "prediction": "100 times",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 285,
+      "question": "How big is imbalance in analyzed corpora?",
+      "reference": "Women represent 33.16% of the speakers",
+      "prediction": "100%",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 286,
+      "question": "What dataset does this approach achieve state of the art results on?",
+      "reference": "the English-German dataset",
+      "prediction": "The BERT dataset",
+      "f1": 0.5,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 287,
+      "question": "What are strong baselines model is compared to?",
+      "reference": "Baseline models are:\n- Chen et al., 2015a\n- Chen et al., 2015b\n- Liu et al., 2016\n- Cai and Zhao, 2016\n- Cai et al., 2017\n- Zhou et al., 2017\n- Ma et al., 2018\n- Wang et al., 2019",
+      "prediction": "a set of weak baselines",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 288,
+      "question": "What type of classifiers are used?",
+      "reference": "probabilistic model",
+      "prediction": "Logistic regression",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 289,
+      "question": "Which toolkits do they use?",
+      "reference": "BIBREF17, BIBREF18, TensiStrength BIBREF13, TwitterNLP BIBREF6, BIBREF19, CogComp-NLP BIBREF20, Stanford NLP NER BIBREF21",
+      "prediction": "Twitter and Google",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 290,
+      "question": "On what datasets are experiments performed?",
+      "reference": "SQuAD",
+      "prediction": "The Babi dataset",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 291,
+      "question": "what are the existing approaches?",
+      "reference": "BOW-Tags, BOW-KL(Tags), BOW-All, GloVe",
+      "prediction": "the grid",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 292,
+      "question": "Do they use attention?",
+      "reference": "Yes",
+      "prediction": "yes",
+      "f1": 1.0,
+      "em": 1.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 293,
+      "question": "What datasets did they use for evaluation?",
+      "reference": "CSAT dataset, 20 newsgroups, Fisher Phase 1 corpus",
+      "prediction": "The Stanford-8",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 294,
+      "question": "What sentiment classification dataset is used?",
+      "reference": "the IMDb movie review dataset BIBREF17",
+      "prediction": "Natural Language Processing",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 295,
+      "question": "Were any of these tasks evaluated in any previous work?",
+      "reference": "Yes",
+      "prediction": "No",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 296,
+      "question": "Is datasets for sentiment analysis balanced?",
+      "reference": "No",
+      "prediction": "no",
+      "f1": 1.0,
+      "em": 1.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 297,
+      "question": "What is the invertibility condition?",
+      "reference": "The neural projector must be invertible.",
+      "prediction": "The input is a vector",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 298,
+      "question": "How does proposed qualitative annotation schema looks like?",
+      "reference": "The resulting taxonomy of the framework is shown in Figure FIGREF10",
+      "prediction": "A set of rules for annotating a text.",
+      "f1": 0.13333333333333333,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 299,
+      "question": "what are the sizes of both datasets?",
+      "reference": "training set has 89,042 sentence pairs, and the test set has 100 pairs, training set contains 296,402, 2,000 for development and 359 for testing",
+      "prediction": "1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 300,
+      "question": "What are the baselines?",
+      "reference": "Vanilla ST baseline, encoder pre-training, in which the ST encoder is initialized from an ASR model, decoder pre-training, in which the ST decoder is initialized from an MT model, encoder-decoder pre-training, where both the encoder and decoder are pre-trained, many-to-many multi-task model where the encoders and decoders are derived from pre-trained ASR and MT models, Triangle+pre-train: BIBREF18 DBLP:conf/naacl/AnastasopoulosC18 proposed a triangle multi-task strategy for speech translation",
+      "prediction": "The baseline is the line of equal width.",
+      "f1": 0.061538461538461535,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 301,
+      "question": "Which natural language(s) are studied in this paper?",
+      "reference": "Unanswerable",
+      "prediction": "English",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 302,
+      "question": "What models are used in the experiment?",
+      "reference": "linear SVM, bidirectional Long Short-Term-Memory (BiLSTM), Convolutional Neural Network (CNN)",
+      "prediction": "Affective Computing",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 303,
+      "question": "Do the answered questions measure for the usefulness of the answer?",
+      "reference": "No",
+      "prediction": "No",
+      "f1": 1.0,
+      "em": 1.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 304,
+      "question": "what pretrained word embeddings were used?",
+      "reference": "Pretrained word embeddings  were not used",
+      "prediction": "Word2Vec",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 305,
+      "question": "What were their results on the new dataset?",
+      "reference": "average recipe-level coherence scores of 1.78-1.82, human evaluators preferred personalized model outputs to baseline 63% of the time",
+      "prediction": "They were able to solve the problem in 10 seconds.",
+      "f1": 0.07692307692307691,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 306,
+      "question": "What is the combination of rewards for reinforcement learning?",
+      "reference": "irony accuracy, sentiment preservation",
+      "prediction": "A reward function",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 307,
+      "question": "What limitations do the authors demnostrate of their model?",
+      "reference": "Since we do not have an end-to-end dataset, the generated English poem may not work well with Shakespeare style transfer",
+      "prediction": "It is limited to a single language",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 308,
+      "question": "Which existing benchmarks did they compare to?",
+      "reference": "Affective Text, Fairy Tales, ISEAR",
+      "prediction": "The number of likes on Facebook",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 309,
+      "question": "What were their distribution results?",
+      "reference": "Distributions of Followers, Friends and URLs are significantly different between the set of tweets containing fake news and those non containing them, but for Favourites, Mentions, Media, Retweets and Hashtags they are not significantly different",
+      "prediction": "They were distributed across all the major news outlets.",
+      "f1": 0.09523809523809523,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 310,
+      "question": "How is the dataset of hashtags sourced?",
+      "reference": "1,268 randomly selected tweets in the Stanford Sentiment Analysis Dataset BIBREF36, all 12,594 unique English hashtags and their associated tweets from the same Stanford dataset",
+      "prediction": "from the Twitter API",
+      "f1": 0.07692307692307691,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 311,
+      "question": "what accents are present in the corpus?",
+      "reference": "Unanswerable",
+      "prediction": "Persian, Urdu, and English",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 312,
+      "question": "What can word subspace represent?",
+      "reference": "Word vectors, usually in the context of others within the same class",
+      "prediction": "A set of words",
+      "f1": 0.15384615384615383,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 313,
+      "question": "What baseline model is used?",
+      "reference": "For Article-Entity placement, they consider two baselines: the first one using only salience-based features, and the second baseline checks if the entity appears in the title of the article. \n\nFor Article-Section Placement, they consider two baselines: the first picks the section with the highest lexical similarity to the article, and the second one picks the most frequent section.",
+      "prediction": "The Flesch-Kincaid",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 314,
+      "question": "Is SemCor3.0 reflective of English language data in general?",
+      "reference": "Yes",
+      "prediction": "no",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 315,
+      "question": "How big is Augmented LibriSpeech dataset?",
+      "reference": "Unanswerable",
+      "prediction": "1.5 million words",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 316,
+      "question": "What dataset did they use?",
+      "reference": " high-quality datasets  from SemEval-2016 \u201cSentiment Analysis in Twitter\u201d task",
+      "prediction": "The Stanford-8",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 317,
+      "question": "Do they use large or small BERT?",
+      "reference": "small BERT",
+      "prediction": "large",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 318,
+      "question": "Are the automatically constructed datasets subject to quality control?",
+      "reference": "No",
+      "prediction": "yes",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 319,
+      "question": "Are the images from a specific domain?",
+      "reference": "Yes",
+      "prediction": "yes",
+      "f1": 1.0,
+      "em": 1.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 320,
+      "question": "What was their performance on emotion detection?",
+      "reference": "Answer with content missing: (Table 3) Best author's model B-M average micro f-score is 0.409, 0.459, 0.411 on Affective, Fairy Tales and ISEAR datasets respectively. ",
+      "prediction": "They were the best at detecting emotions.",
+      "f1": 0.06451612903225806,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 321,
+      "question": "What is the tagging scheme employed?",
+      "reference": "A new tagging scheme that tags the words before and after the pun as well as the pun words.",
+      "prediction": "WordNet",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 322,
+      "question": "Is Arabic one of the 11 languages in CoVost?",
+      "reference": "No",
+      "prediction": "no",
+      "f1": 1.0,
+      "em": 1.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 323,
+      "question": "How do they define robustness of a model?",
+      "reference": "ability to accurately classify texts even when the amount of prior knowledge for different classes is unbalanced, and when the class distribution of the dataset is unbalanced",
+      "prediction": "The model is robust to small changes in the data.",
+      "f1": 0.125,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 324,
+      "question": "What other sentence embeddings methods are evaluated?",
+      "reference": "GloVe, BERT, Universal Sentence Encoder, TF-IDF, InferSent",
+      "prediction": "Word2Vec, GloVe, and BERT",
+      "f1": 0.36363636363636365,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 325,
+      "question": "What are method's improvements of F1 for NER task for English and Chinese datasets?",
+      "reference": "English datasets including CoNLL2003 and OntoNotes5.0, our proposed method outperforms BERT-MRCBIBREF38 by +0.29 and +0.96 respectively, Chinese datasets, achieving F1 improvements by +0.97 and +2.36 on MSRA and OntoNotes4.0, respectively",
+      "prediction": "F1 score",
+      "f1": 0.0625,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 326,
+      "question": "On which tasks do they test their conflict method?",
+      "reference": "Task 1: Quora Duplicate Question Pair Detection, Task 2: Ranking questions",
+      "prediction": "Mathematics",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 327,
+      "question": "Which baselines did they compare against?",
+      "reference": "Various tree structured neural networks including variants of Tree-LSTM, Tree-based CNN, RNTN, and non-tree models including variants of LSTMs, CNNs, residual, and self-attention based networks",
+      "prediction": "The Baseline",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 328,
+      "question": "What is te core component for KBQA?",
+      "reference": "answer questions by obtaining information from KB tuples ",
+      "prediction": "A database of knowledge",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 329,
+      "question": "What are the baseline models?",
+      "reference": "name-based Nearest-Neighbor model (NN), Encoder-Decoder baseline with ingredient attention (Enc-Dec)",
+      "prediction": "Bert",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 330,
+      "question": "Which methods are considered to find examples of biases and unwarranted inferences??",
+      "reference": "spot patterns by just looking at a collection of images, tag all descriptions with part-of-speech information, I applied Louvain clustering",
+      "prediction": "The interview method and the questionnaire method",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 331,
+      "question": "What language do they explore?",
+      "reference": "English, French, German ",
+      "prediction": "French",
+      "f1": 0.5,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 332,
+      "question": "Which models did they experiment with?",
+      "reference": "Stacked LSTMs, Cell-aware Stacked LSTMs, Sentence Encoders, Top-layer Classifiers",
+      "prediction": "LSTM and RNN",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 333,
+      "question": "Do they report results only on English data?",
+      "reference": "Yes",
+      "prediction": "no",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 334,
+      "question": "What summarization algorithms did the authors experiment with?",
+      "reference": "LSA, TextRank, LexRank and ILP-based summary.",
+      "prediction": "Word2Vec, GloVe, and BERT",
+      "f1": 0.2,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 335,
+      "question": "What was the previous state of the art for this task?",
+      "reference": "hLSTM",
+      "prediction": "The Turing test",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 336,
+      "question": "Which component is the least impactful?",
+      "reference": "Based on table results provided changing directed to undirected edges had least impact - max abs difference of 0.33 points on all three datasets.",
+      "prediction": "The first component",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 337,
+      "question": "What is the corpus used for the task?",
+      "reference": "DTA18, DTA19",
+      "prediction": "Language processing",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 338,
+      "question": "Which 7 Indian languages do they experiment with?",
+      "reference": "Hindi, English, Kannada, Telugu, Assamese, Bengali and Malayalam",
+      "prediction": "Hindi, Bengali, Marathi, Gujarati, Tamil, Telugu, and Kannada",
+      "f1": 0.625,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 339,
+      "question": "What is the model performance on target language reading comprehension?",
+      "reference": "Table TABREF6, Table TABREF8",
+      "prediction": "90%",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 340,
+      "question": "How big is the difference in performance between proposed model and baselines?",
+      "reference": "Metric difference between Aloha and best baseline score:\nHits@1/20: +0.061 (0.3642 vs 0.3032)\nMRR: +0.0572(0.5114 vs 0.4542)\nF1: -0.0484 (0.3901 vs 0.4385)\nBLEU: +0.0474 (0.2867 vs 0.2393)",
+      "prediction": "1000 times",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 341,
+      "question": "How much improvement is gained from Adversarial Reward Augmented Maximum Likelihood (ARAML)?",
+      "reference": "ARAM has achieved improvement over all baseline methods using reverese perplexity and  slef-BLEU metric.  The maximum reverse perplexity improvement 936,16 is gained for EMNLP2017  WMT  dataset and  48,44 for COCO dataset.",
+      "prediction": "1000 times",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 342,
+      "question": "What evidence do the authors present that the model can capture some biases in data annotation and collection?",
+      "reference": "The authors showed few tweets where neither and implicit hatred content exist but the model was able to discriminate",
+      "prediction": "The model can capture the bias of the data annotation and collection process.",
+      "f1": 0.14814814814814817,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 343,
+      "question": "Were other baselines tested to compare with the neural baseline?",
+      "reference": "SVM, No-Answer Baseline (NA) , Word Count Baseline, Human Performance",
+      "prediction": "No",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 344,
+      "question": "What is the size of the dataset?",
+      "reference": "Dataset contains 3606 total sentences and 79087 total entities.",
+      "prediction": "1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 345,
+      "question": "What are method improvements of F1 for paraphrase identification?",
+      "reference": "Using DSC loss improves the F1 score by +0.58 for MRPC and +0.73 for QQP",
+      "prediction": "F1 is a method improvement of the precision-recall curve.",
+      "f1": 0.09523809523809523,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 346,
+      "question": "What datasets are used?",
+      "reference": "Answer with content missing: (Whole Method and Results sections) The primary dataset we use is the ERP data collected and computed by Frank et al. (2015), and we also use behavioral data (eye-tracking data and self-paced reading times) from Frank et al. (2013) which were collected on the same set of 205 sentences.\nSelect:\n- ERP data collected and computed by Frank et al. (2015)\n- behavioral data (eye-tracking data and self-paced reading times) from Frank et al. (2013)",
+      "prediction": "The Pajerfeld dataset",
+      "f1": 0.026315789473684213,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 347,
+      "question": "What data was presented to the subjects to elicit event-related responses?",
+      "reference": "7 phonemic/syllabic ( /iy/, /piy/, /tiy/, /diy/, /uw/, /m/, /n/ ) as well as 4 words(pat, pot, knew and gnaw)",
+      "prediction": "A series of images",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 348,
+      "question": "Which baselines are used for evaluation?",
+      "reference": "Pointer-Gen, Pointer-Gen+Pos, Pointer-Gen+Same-FT, Pointer-Gen+Pos-FT, Pointer-Gen+RL-ROUGE, Pointer-Gen+RL-SEN",
+      "prediction": "The Baseline is the baseline used for evaluation.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 349,
+      "question": "What learning models are used on the dataset?",
+      "reference": "Na\u00efve Bayes (NB), Logistic Regression (LR), Support Vector Machine (SVM), Random Forests (RF), Gradient Boosted Trees (GBT),  Convolutional Neural Networks (CNN), Recurrent Neural Networks (RNN)",
+      "prediction": "CNN",
+      "f1": 0.07692307692307693,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 350,
+      "question": "What language model architectures are used?",
+      "reference": "uni-directional model to augment the decoder",
+      "prediction": "Bert",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 351,
+      "question": "How are weights dynamically adjusted?",
+      "reference": "One can think $(1-p_{i1})$ as a weight associated with each example, which changes as training proceeds. The intuition of changing $p_{i1}$ to $(1-p_{i1}) p_{i1}$ is to push down the weight of easy examples. For easy examples whose probability are approaching 0 or 1, $(1-p_{i1}) p_{i1}$ makes the model attach significantly less focus to them. Figure FIGREF23 gives gives an explanation from the perspective in derivative: the derivative of $\\frac{(1-p)p}{1+(1-p)p}$ with respect to $p$ approaches 0 immediately after $p$ approaches 0, which means the model attends less to examples once they are correctly classified.",
+      "prediction": "by the algorithm",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 352,
+      "question": "What are the results from these proposed strategies?",
+      "reference": "Reward of 11.8 for the A2C-chained model, 41.8 for the KG-A2C-chained model, 40 for A2C-Explore and 44 for KG-A2C-Explore.",
+      "prediction": "The game is solved.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 353,
+      "question": "What does an individual model consist of?",
+      "reference": "Bayesian model of garg2012unsupervised as our base monolingual model",
+      "prediction": "A set of rules",
+      "f1": 0.16666666666666666,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 354,
+      "question": "How is non-standard pronunciation identified?",
+      "reference": "Unanswerable",
+      "prediction": "By the number of syllables",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 355,
+      "question": "What is a semicharacter architecture?",
+      "reference": "A semi-character based RNN (ScRNN) treats the first and last characters individually, and is agnostic to the ordering of the internal characters",
+      "prediction": "A neural network with a single layer",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 356,
+      "question": "which languages are explored?",
+      "reference": "Bulgarian, Croatian, Czech, Danish, English, French, German, Indonesian, Italian, Norwegian, Persian, Polish, Portuguese, Slovenian, Spanish and Swedish",
+      "prediction": "French, German, Italian, Spanish, Portuguese, and English",
+      "f1": 0.5833333333333334,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 357,
+      "question": "How effective is their NCEL approach overall?",
+      "reference": "NCEL consistently outperforms various baselines with a favorable generalization ability",
+      "prediction": "It is effective in the short term.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 358,
+      "question": "Is the data de-identified?",
+      "reference": "Yes",
+      "prediction": "No",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 359,
+      "question": "What was the baseline used?",
+      "reference": "error detection system by Rei2016",
+      "prediction": "Bloom's Taxonomy",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 360,
+      "question": "where did they obtain the annotated clinical notes from?",
+      "reference": "clinical notes from the CE task in 2010 i2b2/VA",
+      "prediction": "The National Library of Medicine",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 361,
+      "question": "Why masking words in the decoder is helpful?",
+      "reference": "ecause this process is similar to the cloze task in BERT's pre-train process, therefore by using the ability of the contextual language model the decoder can generate more fluent and natural sequences.",
+      "prediction": "It helps the decoder to learn the word order.",
+      "f1": 0.1142857142857143,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 362,
+      "question": "Which dataset do they use?",
+      "reference": "Unanswerable",
+      "prediction": "The Stanford Sentiment Treebank",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 363,
+      "question": "What features are used?",
+      "reference": "Unanswerable",
+      "prediction": "Fisher's linear discriminant analysis",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 364,
+      "question": "How is the dataset annotated?",
+      "reference": "no evidence of depression, depressed mood, disturbed sleep, fatigue or loss of energy",
+      "prediction": "The dataset is annotated with the following terms: \"positive\", \"negative\", and \"neutral\".",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 365,
+      "question": "Which eight NER tasks did they evaluate on?",
+      "reference": "BC5CDR-disease, NCBI-disease, BC5CDR-chem, BC4CHEMD, BC2GM, JNLPBA, LINNAEUS, Species-800",
+      "prediction": "NER, POS, and POS-tagging",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 366,
+      "question": "How was the training data translated?",
+      "reference": "using the machine translation platform Apertium ",
+      "prediction": "The training data was translated into English.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 367,
+      "question": "What model did they use for their system?",
+      "reference": "AllWords model by counting the frequencies of all the remaining words and training a multinomial Naive Bayes classifier",
+      "prediction": "The Cognitive Model",
+      "f1": 0.11764705882352941,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 368,
+      "question": "What was the baseline for this task?",
+      "reference": "The baseline system for the SLC task is a very simple logistic regression classifier with default parameters. The baseline for the FLC task generates spans and selects one of the 18 techniques randomly.",
+      "prediction": "The number of correct answers",
+      "f1": 0.06451612903225806,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 369,
+      "question": "What baselines do they compare with?",
+      "reference": "They compare with the following models: by Pedersen (2017), by Pramanick and Das (2017), by Mikhalkova and Karyakin (2017),  by Vadehra (2017), Indurthi and Oota (2017), by Vechtomova (2017), by (Cai et al., 2018), and CRF.",
+      "prediction": "WordNet",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 370,
+      "question": "How is the political bias of different sources included in the model?",
+      "reference": "By assigning a political bias label to each news article and training only on left-biased or right-biased outlets of both disinformation and mainstream domains",
+      "prediction": "They are included in the model.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 371,
+      "question": "Where does the ancient Chinese dataset come from?",
+      "reference": "ancient Chinese history records in several dynasties (about 1000BC-200BC) and articles written by celebrities of that era",
+      "prediction": "The Chinese Academy of Sciences",
+      "f1": 0.19047619047619047,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 372,
+      "question": "In what language are the tweets?",
+      "reference": "English",
+      "prediction": "English",
+      "f1": 1.0,
+      "em": 1.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 373,
+      "question": "which chinese datasets were used?",
+      "reference": "Answer with content missing: (Data section) Chinese with version 5.1 of the Chinese Penn Treebank (CTB)",
+      "prediction": "FIBRAME",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 374,
+      "question": "How many layers does the UTCNN model have?",
+      "reference": "eight layers",
+      "prediction": "Four",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 375,
+      "question": "what dataset is used in this paper?",
+      "reference": " the same datasets as BIBREF7",
+      "prediction": "The World Database of Geographic Information",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 376,
+      "question": "What are the clinical datasets used in the paper?",
+      "reference": "MEDDOCAN, NUBes-PHI",
+      "prediction": "The BIDS",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 377,
+      "question": "What traditional linguistics features did they use?",
+      "reference": "Unanswerable",
+      "prediction": "Syllabary",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 378,
+      "question": "What metrics are used to establish that this makes chatbots more knowledgeable and better at learning and conversation? ",
+      "reference": "Coverage, Avg. MCC and avg. +ve F1 score",
+      "prediction": "Accuracy",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 379,
+      "question": "Do they employ their indexing-based method to create a sample of a QA Wikipedia dataset?",
+      "reference": "Yes",
+      "prediction": "no",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 380,
+      "question": "Which sports clubs are the targets?",
+      "reference": "Galatasaray, Fenerbah\u00e7e",
+      "prediction": "The Turkish Football Association",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 381,
+      "question": "What experiments are conducted?",
+      "reference": "Irony Classifier, Sentiment Classifier for Irony, Sentiment Classifier for Non-irony, transformation from ironic sentences to non-ironic sentences",
+      "prediction": "A study of the effects of language on the brain",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 382,
+      "question": "How does Gaussian-masked directional multi-head attention works?",
+      "reference": "pays attentions to adjacent characters and casts a localness relationship between the characters as a fixed Gaussian weight assuming the weight relies on the distance between characters",
+      "prediction": "It is a multi-head attention mechanism that uses a Gaussian mask to reduce the number of parameters.",
+      "f1": 0.1111111111111111,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 383,
+      "question": "What types of social media did they consider?",
+      "reference": "Facebook status update messages",
+      "prediction": "Facebook, Twitter, and Instagram",
+      "f1": 0.25,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 384,
+      "question": "What are the network's baseline features?",
+      "reference": " The features extracted from CNN.",
+      "prediction": "The network's baseline features are the number of tweets, the number of replies, and the number of retweets.",
+      "f1": 0.11111111111111112,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 385,
+      "question": "Which hyperparameters were varied in the experiments on the four tasks?",
+      "reference": "number of clusters, seed value in clustering, selection of word vectors, window size and dimension of embedding",
+      "prediction": "The number of dimensions of the input space",
+      "f1": 0.2608695652173913,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 386,
+      "question": "What were the scores of their system?",
+      "reference": "column Ens Test in Table TABREF19",
+      "prediction": "100%",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 387,
+      "question": "How large is the corpus?",
+      "reference": "8,275 sentences and 167,739 words in total",
+      "prediction": "100 million words",
+      "f1": 0.2,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 388,
+      "question": "Is it possible to convert a cloze-style questions to a naturally-looking questions?",
+      "reference": "Unanswerable",
+      "prediction": "Yes",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 389,
+      "question": "What NLP tasks do they consider?",
+      "reference": "text classification for themes including sentiment, web-page, science, medical and healthcare",
+      "prediction": "Language modeling, text classification, sentiment analysis, and machine translation.",
+      "f1": 0.39999999999999997,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 390,
+      "question": "What previous methods is their model compared to?",
+      "reference": "bag-of-words model, CNN",
+      "prediction": "Theoretical physics",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 391,
+      "question": "How larger are the training sets of these versions of ELMo compared to the previous ones?",
+      "reference": "By 14 times.",
+      "prediction": "The training sets are larger.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 392,
+      "question": "How many sentences does the dataset contain?",
+      "reference": "3606",
+      "prediction": "100,000",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 393,
+      "question": "Which models/frameworks do they compare to?",
+      "reference": "MLP",
+      "prediction": "Deep Learning",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 394,
+      "question": "Does their NER model learn NER from both text and images?",
+      "reference": "Yes",
+      "prediction": "no",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 395,
+      "question": "Do they evaluate only on English datasets?",
+      "reference": "Yes",
+      "prediction": "no",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 396,
+      "question": "What was their highest MRR score?",
+      "reference": "0.5115",
+      "prediction": "99.99%",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 397,
+      "question": "What datasets do they evaluate on?",
+      "reference": " Wall Street Journal (WSJ) portion of the Penn Treebank",
+      "prediction": "The Stanford-8",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 398,
+      "question": "How do the authors evidence the claim that many engineers find it a big overhead to choose from multiple frameworks, models and optimization techniques?",
+      "reference": "By conducting a survey among engineers",
+      "prediction": "They provide a comparison of the performance of different frameworks, models and optimization techniques.",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    },
+    {
+      "index": 399,
+      "question": "On which benchmarks they achieve the state of the art?",
+      "reference": "SimpleQuestions, WebQSP",
+      "prediction": "The Turing test",
+      "f1": 0.0,
+      "em": 0.0,
+      "subset": "qasper"
+    }
+  ]
+}

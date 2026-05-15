@@ -1,0 +1,15 @@
+{
+  "checkpoint": "outputs/ablations/no_contrastive/phase2/final",
+  "benchmarks": [
+    {
+      "benchmark": "hotpotqa",
+      "n_samples": 7405,
+      "metrics": {
+        "f1": 0.17371143937035943,
+        "em": 0.11357191087103309,
+        "n": 7405.0
+      },
+      "elapsed_seconds": 912.2
+    }
+  ]
+}

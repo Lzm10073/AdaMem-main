@@ -1,0 +1,103 @@
+{
+  "hotpotqa": {
+    "benchmark": "hotpotqa",
+    "n_samples": 500,
+    "metrics": {
+      "f1": 0.18398008658008658,
+      "em": 0.106,
+      "n": 500.0
+    },
+    "elapsed_seconds": 57.1
+  },
+  "longbench_multidoc": {
+    "benchmark": "longbench_multidoc",
+    "n_samples": 550,
+    "metrics": {
+      "f1": 0.15206955520384366,
+      "em": 0.08545454545454545,
+      "n": 550.0
+    },
+    "elapsed_seconds": 130.7
+  },
+  "longbench_singledoc": {
+    "benchmark": "longbench_singledoc",
+    "n_samples": 400,
+    "metrics": {
+      "f1": 0.11091454118411756,
+      "em": 0.035,
+      "n": 400.0
+    },
+    "elapsed_seconds": 97.8
+  },
+  "needle-in-haystack": {
+    "benchmark": "needle-in-haystack",
+    "n_samples": 15,
+    "metrics": {
+      "em": 0.0,
+      "n": 15.0
+    },
+    "elapsed_seconds": 1.8,
+    "depth_breakdown": {
+      "ctx_2048/depth_0.00": {
+        "em": 0.0,
+        "f1": 0.0
+      },
+      "ctx_2048/depth_0.25": {
+        "em": 0.0,
+        "f1": 0.0
+      },
+      "ctx_2048/depth_0.50": {
+        "em": 0.0,
+        "f1": 0.0
+      },
+      "ctx_2048/depth_0.75": {
+        "em": 0.0,
+        "f1": 0.0
+      },
+      "ctx_2048/depth_1.00": {
+        "em": 0.0,
+        "f1": 0.0
+      },
+      "ctx_4096/depth_0.00": {
+        "em": 0.0,
+        "f1": 0.0
+      },
+      "ctx_4096/depth_0.25": {
+        "em": 0.0,
+        "f1": 0.0
+      },
+      "ctx_4096/depth_0.50": {
+        "em": 0.0,
+        "f1": 0.0
+      },
+      "ctx_4096/depth_0.75": {
+        "em": 0.0,
+        "f1": 0.0
+      },
+      "ctx_4096/depth_1.00": {
+        "em": 0.0,
+        "f1": 0.0
+      },
+      "ctx_8192/depth_0.00": {
+        "em": 0.0,
+        "f1": 0.0
+      },
+      "ctx_8192/depth_0.25": {
+        "em": 0.0,
+        "f1": 0.0
+      },
+      "ctx_8192/depth_0.50": {
+        "em": 0.0,
+        "f1": 0.0
+      },
+      "ctx_8192/depth_0.75": {
+        "em": 0.0,
+        "f1": 0.0
+      },
+      "ctx_8192/depth_1.00": {
+        "em": 0.0,
+        "f1": 0.0
+      }
+    }
+  }
+}

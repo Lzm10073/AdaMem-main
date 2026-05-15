@@ -1,0 +1,223 @@
+{
+  "benchmark": "needle-in-haystack",
+  "n_samples": 15,
+  "metrics": {
+    "em": 0.0,
+    "n": 15.0
+  },
+  "elapsed_seconds": 1.8,
+  "per_sample": [
+    {
+      "index": 0,
+      "question": "What is the magic number?",
+      "reference": "42",
+      "prediction": "10",
+      "f1": 0.0,
+      "em": 0.0,
+      "depth": 0.0,
+      "context_length": 2048
+    },
+    {
+      "index": 1,
+      "question": "What is the magic number?",
+      "reference": "42",
+      "prediction": "10",
+      "f1": 0.0,
+      "em": 0.0,
+      "depth": 0.25,
+      "context_length": 2048
+    },
+    {
+      "index": 2,
+      "question": "What is the magic number?",
+      "reference": "42",
+      "prediction": "10",
+      "f1": 0.0,
+      "em": 0.0,
+      "depth": 0.5,
+      "context_length": 2048
+    },
+    {
+      "index": 3,
+      "question": "What is the magic number?",
+      "reference": "42",
+      "prediction": "10",
+      "f1": 0.0,
+      "em": 0.0,
+      "depth": 0.75,
+      "context_length": 2048
+    },
+    {
+      "index": 4,
+      "question": "What is the magic number?",
+      "reference": "42",
+      "prediction": "10",
+      "f1": 0.0,
+      "em": 0.0,
+      "depth": 1.0,
+      "context_length": 2048
+    },
+    {
+      "index": 5,
+      "question": "What is the magic number?",
+      "reference": "42",
+      "prediction": "10",
+      "f1": 0.0,
+      "em": 0.0,
+      "depth": 0.0,
+      "context_length": 4096
+    },
+    {
+      "index": 6,
+      "question": "What is the magic number?",
+      "reference": "42",
+      "prediction": "10",
+      "f1": 0.0,
+      "em": 0.0,
+      "depth": 0.25,
+      "context_length": 4096
+    },
+    {
+      "index": 7,
+      "question": "What is the magic number?",
+      "reference": "42",
+      "prediction": "10",
+      "f1": 0.0,
+      "em": 0.0,
+      "depth": 0.5,
+      "context_length": 4096
+    },
+    {
+      "index": 8,
+      "question": "What is the magic number?",
+      "reference": "42",
+      "prediction": "10",
+      "f1": 0.0,
+      "em": 0.0,
+      "depth": 0.75,
+      "context_length": 4096
+    },
+    {
+      "index": 9,
+      "question": "What is the magic number?",
+      "reference": "42",
+      "prediction": "10",
+      "f1": 0.0,
+      "em": 0.0,
+      "depth": 1.0,
+      "context_length": 4096
+    },
+    {
+      "index": 10,
+      "question": "What is the magic number?",
+      "reference": "42",
+      "prediction": "10",
+      "f1": 0.0,
+      "em": 0.0,
+      "depth": 0.0,
+      "context_length": 8192
+    },
+    {
+      "index": 11,
+      "question": "What is the magic number?",
+      "reference": "42",
+      "prediction": "10",
+      "f1": 0.0,
+      "em": 0.0,
+      "depth": 0.25,
+      "context_length": 8192
+    },
+    {
+      "index": 12,
+      "question": "What is the magic number?",
+      "reference": "42",
+      "prediction": "10",
+      "f1": 0.0,
+      "em": 0.0,
+      "depth": 0.5,
+      "context_length": 8192
+    },
+    {
+      "index": 13,
+      "question": "What is the magic number?",
+      "reference": "42",
+      "prediction": "10",
+      "f1": 0.0,
+      "em": 0.0,
+      "depth": 0.75,
+      "context_length": 8192
+    },
+    {
+      "index": 14,
+      "question": "What is the magic number?",
+      "reference": "42",
+      "prediction": "10",
+      "f1": 0.0,
+      "em": 0.0,
+      "depth": 1.0,
+      "context_length": 8192
+    }
+  ],
+  "depth_breakdown": {
+    "ctx_2048/depth_0.00": {
+      "em": 0.0,
+      "f1": 0.0
+    },
+    "ctx_2048/depth_0.25": {
+      "em": 0.0,
+      "f1": 0.0
+    },
+    "ctx_2048/depth_0.50": {
+      "em": 0.0,
+      "f1": 0.0
+    },
+    "ctx_2048/depth_0.75": {
+      "em": 0.0,
+      "f1": 0.0
+    },
+    "ctx_2048/depth_1.00": {
+      "em": 0.0,
+      "f1": 0.0
+    },
+    "ctx_4096/depth_0.00": {
+      "em": 0.0,
+      "f1": 0.0
+    },
+    "ctx_4096/depth_0.25": {
+      "em": 0.0,
+      "f1": 0.0
+    },
+    "ctx_4096/depth_0.50": {
+      "em": 0.0,
+      "f1": 0.0
+    },
+    "ctx_4096/depth_0.75": {
+      "em": 0.0,
+      "f1": 0.0
+    },
+    "ctx_4096/depth_1.00": {
+      "em": 0.0,
+      "f1": 0.0
+    },
+    "ctx_8192/depth_0.00": {
+      "em": 0.0,
+      "f1": 0.0
+    },
+    "ctx_8192/depth_0.25": {
+      "em": 0.0,
+      "f1": 0.0
+    },
+    "ctx_8192/depth_0.50": {
+      "em": 0.0,
+      "f1": 0.0
+    },
+    "ctx_8192/depth_0.75": {
+      "em": 0.0,
+      "f1": 0.0
+    },
+    "ctx_8192/depth_1.00": {
+      "em": 0.0,
+      "f1": 0.0
+    }
+  }
+}

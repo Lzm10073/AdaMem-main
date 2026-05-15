@@ -1,0 +1,19 @@
+\begin{table}[t]
+\centering
+\caption{Ablation study results. Best values in \textbf{bold}.}
+\label{tab:ablation}
+\begin{tabular}{lcccc}
+\toprule
+Configuration & HQA EM & HQA F1 & LB EM & LB F1 \\
+\midrule
+default & 0.114 & 0.175 & \textbf{0.100} & \textbf{0.158} \\
+K\_128 & \textbf{0.116} & \textbf{0.176} & 0.095 & 0.155 \\
+no\_diversity & 0.114 & 0.174 & 0.098 & 0.157 \\
+K\_16 & 0.113 & 0.172 & 0.089 & 0.158 \\
+no\_film & 0.113 & 0.172 & 0.096 & 0.154 \\
+K\_64 & 0.113 & 0.173 & 0.095 & 0.152 \\
+no\_distill & 0.113 & 0.173 & 0.095 & 0.151 \\
+no\_contrastive & 0.114 & 0.174 & 0.091 & 0.149 \\
+\bottomrule
+\end{tabular}
+\end{table}

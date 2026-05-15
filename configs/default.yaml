@@ -1,0 +1,117 @@
+# =============================================================================
+# AdaMem Default Configuration
+# =============================================================================
+# Query-Adaptive Latent Working Memory for Long-Context Language Models
+#
+# Base setup: Qwen2.5-0.5B as the frozen decoder LLM.
+# Three training phases:
+#   Phase 1 — Memory pretraining (continuation + distillation)
+#   Phase 2 — Task fine-tuning (answer + contrastive + diversity losses)
+#   Phase 3 — Optional partial decoder unfreezing
+# =============================================================================
+
+model:
+  # ---------- Base LLM ----------
+  base_llm: "Qwen/Qwen2.5-0.5B"
+  d_model: 896          # Encoder hidden dimension (matches Qwen2.5-0.5B)
+  d_llm: 896            # LLM hidden dimension
+
+  # ---------- Stage A: Chunk Encoder ----------
+  # Encodes long context into N*S coarse memory vectors (cacheable, query-independent).
+  chunk_encoder:
+    n_layers: 4          # Number of Transformer encoder layers
+    n_heads: 8           # Attention heads
+    summary_per_chunk: 2 # S: learnable summary states per chunk
+    chunk_size: 256      # P: tokens per chunk
+    dropout: 0.0
+    init_from_llm_layers: null  # Set to N to init from first N LLM layers
+
+  # ---------- Stage B: Latent Resampler ----------
+  # Condenses coarse memory into K fixed-budget memory tokens, conditioned on query.
+  resampler:
+    type: "film"         # "film" (FiLM-conditioned) or "cross_attn_only" (ablation)
+    n_latents: 32        # K: number of output memory tokens
+    n_layers: 2          # Resampler depth
+    n_heads: 8
+    dropout: 0.0
+
+  # ---------- Projection ----------
+  # Maps encoder dim -> LLM dim (identity when d_model == d_llm).
+  projection:
+    type: "mlp"          # "mlp" (two-layer, LLaVA-style) or "linear"
+
+  # ---------- Stage C: Decoder Interface ----------
+  # How memory tokens are injected into the frozen decoder LLM.
+  decoder_interface:
+    type: "soft_prefix"  # "soft_prefix" (primary) or "prefix_kv"
+    inject_layers: [0, 1, 2, 3]  # Used only with prefix_kv
+
+
+training:
+  phase: 1               # Active training phase (1, 2, or 3)
+  seed: 42
+  fp16: false
+  bf16: true             # Use bfloat16 mixed precision (recommended for A100/H100)
+  max_grad_norm: 1.0
+  weight_decay: 0.01
+  log_every: 50          # Log metrics every N steps
+  eval_every: 500        # Run validation every N steps
+  save_every: 1000       # Save checkpoint every N steps
+  output_dir: "outputs"
+  wandb_project: "adamem"
+  wandb_run: null        # Auto-generated if null
+
+  # ---------- Phase 1: Memory Pretraining ----------
+  # Continuation loss + KL distillation against the full-context LLM.
+  phase1:
+    lr: 3.0e-4
+    warmup_steps: 500
+    max_steps: 50000
+    batch_size: 8
+    grad_accum_steps: 4
+    max_context_len: 4096
+    alpha: 0.5           # Distillation loss weight
+    freeze_llm: true
+
+  # ---------- Phase 2: Task Fine-Tuning ----------
+  # Answer loss + contrastive loss + diversity regularization.
+  phase2:
+    lr: 1.0e-4
+    warmup_steps: 200
+    max_steps: 10000
+    batch_size: 4
+    grad_accum_steps: 8
+    max_context_len: 8192
+    beta: 0.1            # Contrastive loss weight
+    gamma: 0.01          # Diversity loss weight
+    freeze_llm: true
+
+  # ---------- Phase 3: Partial Decoder Unfreezing ----------
+  # Jointly fine-tune encoder + top decoder layers at low LR.
+  phase3:
+    lr_encoder: 1.0e-5
+    lr_decoder: 1.0e-5
+    warmup_steps: 100
+    max_steps: 5000
+    batch_size: 4
+    grad_accum_steps: 8
+    unfreeze_top_n_layers: 2
+
+
+data:
+  # Phase 1: large-scale pretraining corpus
+  pretrain_dataset: "HuggingFaceFW/fineweb"
+  pretrain_subset: "sample-10BT"
+  pretrain_max_tokens: 2000000000
+
+  # Phase 2: task-specific QA datasets
+  task_datasets:
+    - "zai-org/LongBench"
+    - "hotpot_qa"
+    - "narrativeqa"
+
+  # Common data settings
+  num_workers: 4
+  max_context_len: 4096
+  max_query_len: 512
+  max_answer_len: 256
